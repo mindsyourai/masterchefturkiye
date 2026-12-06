@@ -3,6 +3,36 @@
 // Kartlar: brand/ig-posts/post-NN.png dosyalarının web/images/ altındaki kopyaları + Instagram bağlantısı.
 const ELEME_NIGHTS = [
   {
+    "date": "29 Kasım 2026",
+    "dateISO": "2026-11-29",
+    "title": "29 Kasım eleme gecesi",
+    "pot": ["Bahar Kaya", "Ayşe Nur İnal", "Eyüp Can Güneş", "Şadi Altınay"],
+    "eliminated": "Şadi Altınay",
+    "note": "Şef başına puan dağılımı MK'den geldi (29 Kasım 2026). Şadi, Bahar'ın sadece 0,5 puan gerisinde elendi.",
+    "rounds": [
+      {
+        "name": "1. tur",
+        "product": "Ayva",
+        "scores": [
+          {"name": "Ayşe Nur İnal", "mehmet": 7, "danilo": 8, "somer": 8, "total": 23},
+          {"name": "Şadi Altınay", "mehmet": 6.5, "danilo": 7, "somer": 7, "total": 20.5},
+          {"name": "Bahar Kaya", "mehmet": 6, "danilo": 7, "somer": 7, "total": 20},
+          {"name": "Eyüp Can Güneş", "mehmet": 5, "danilo": 5.5, "somer": 6, "total": 16.5}
+        ]
+      },
+      {
+        "name": "2. tur",
+        "product": "Kereviz Katmeri",
+        "scores": [
+          {"name": "Eyüp Can Güneş", "mehmet": 6.5, "danilo": 7.5, "somer": 7, "total": 21},
+          {"name": "Ayşe Nur İnal", "mehmet": 6, "danilo": 6.5, "somer": 7, "total": 19.5},
+          {"name": "Bahar Kaya", "mehmet": 5.5, "danilo": 6, "somer": 5.5, "total": 17},
+          {"name": "Şadi Altınay", "mehmet": 5, "danilo": 5.5, "somer": 5.5, "total": 16}
+        ]
+      }
+    ]
+  },
+  {
     "date": "22 Kasım 2026",
     "dateISO": "2026-11-22",
     "title": "22 Kasım eleme gecesi",
