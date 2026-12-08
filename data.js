@@ -735,7 +735,7 @@ const EPISODES = [
   "Düello sonuçları (MK): Lutelisca Bahar>Enes, Simiti poğaçacı Tolga>Armağan, Kaçamak Nilay>Bahar, Misoriz Ayşe>Nilay, Pijecavica Muhammed>Tolgahan, Türli tava Enes>Eyüp Can, Kaymacina Armağan>Tolga",
   "Bahar, Nilay, Tolga, Armağan, Enes 2'şer tabak yaptı (1 galibiyet + 1 mağlubiyet)",
   "Bireysel dokunulmazlık: Nilay kazandı (Kırmızı) — 9. dokunulmazlığı, +3 puan (73 → 76)",
-  "Nilay: 'Yardım ettiğin tabağa el kaldırsam 3-2 olurdu'",
+  "Tolgahan: 'Yardım ettiğim her yemeğe el kaldırsam 3'te 2 olurdu'",
   "Pota adayı: Tolgahan (1. aday) — tüm arkadaşlarının oyuyla potada (oybirliği)",
   "Mavi 4-3 kazandığı için Kırmızı dokunulmazlık oyunu oynadı",
   "Yarın (9 Aralık): sakatatlar"
