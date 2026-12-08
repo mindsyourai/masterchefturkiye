@@ -256,7 +256,8 @@ const CONTESTANTS = [
    "10 Kas — bireysel dokunulmazlık (balıklı ekmek)",
    "17 Kas — bireysel dokunulmazlık (Hatay Mortadella)",
    "21 Kas — bireysel dokunulmazlık",
-   "2 Ara — bireysel dokunulmazlık (donut)"
+   "2 Ara — bireysel dokunulmazlık (donut)",
+   "8 Ara — bireysel dokunulmazlık (arkadaşlarının oyu ile)"
   ]
  },
  {
@@ -676,7 +677,9 @@ const CONTESTANTS = [
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
 {
- "candidates": [],
+ "candidates": [
+  "Tolgahan Özden"
+ ],
  "captains": {
   "blue": "Tolga Çakuş",
   "red": "Enes Vardar"
@@ -722,14 +725,23 @@ const EPISODES = [
   }
  ],
  "id": "2026-12-08",
- "immunity": null,
+ "immunity": {
+  "detail": "Bireysel dokunulmazlık: Nilay kazandı — tüm arkadaşlarının oyu ile (Kırmızı)",
+  "name": "Bireysel dokunulmazlık",
+  "winner": "Elif Nilay Özgen"
+ },
  "notes": [
   "18. hafta 1. takım oyunu: Balkan yemekleri — Mavi 4-3 kazandı",
   "Düello sonuçları (MK): Lutelisca Bahar>Enes, Simiti poğaçacı Tolga>Armağan, Kaçamak Nilay>Bahar, Misoriz Ayşe>Nilay, Pijecavica Muhammed>Tolgahan, Türli tava Enes>Eyüp Can, Kaymacina Armağan>Tolga",
   "Bahar, Nilay, Tolga, Armağan, Enes 2'şer tabak yaptı (1 galibiyet + 1 mağlubiyet)",
-  "Bireysel dokunulmazlık ve pota adayı henüz bildirilmedi"
+  "Bireysel dokunulmazlık: Nilay kazandı (tüm arkadaşlarının oyu ile, Kırmızı) — 9. dokunulmazlığı, +3 puan (73 → 76)",
+  "Nilay: 'Yardım ettiğin tabağa el kaldırsam 3-2 olurdu' — takım arkadaşları oylarını ona verdi",
+  "Pota adayı: Tolgahan (1. aday)",
+  "Yarın (9 Aralık): sakatatlar"
  ],
- "pot": [],
+ "pot": [
+  "Tolgahan Özden"
+ ],
  "source": "MK",
  "summary": "8 Aralık 1. takım oyunu (Balkan yemekleri): Mavi 4-3 kazandı. Düellolar: Bahar>Enes (Lutelisca), Tolga>Armağan (Simiti poğaçacı), Nilay>Bahar (Kaçamak), Ayşe>Nilay (Misoriz), Muhammed>Tolgahan (Pijecavica), Enes>Eyüp Can (Türli tava), Armağan>Tolga (Kaymacina).",
  "teams": {
