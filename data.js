@@ -705,8 +705,8 @@ const EPISODES = [
    "winner": "Elif Nilay Özgen"
   },
   {
-   "detail": "Velkado şırdan: Armağan (Kırmızı) Tolga'yı (Mavi) yendi",
-   "name": "Velkado şırdan",
+   "detail": "Panino Al Lampredotto (şırdan): Armağan (Kırmızı) Eyüp Can + Tolga'yı (Mavi) yendi",
+   "name": "Panino Al Lampredotto (şırdan)",
    "winner": "Armağan Kırant"
   },
   {
@@ -733,18 +733,18 @@ const EPISODES = [
  },
  "notes": [
   "18. hafta 2. takım oyunu: Sakatat yemekleri — Kırmızı 4-3 kazandı (haftada durum 1-1)",
-  "Düello sonuçları (MK): Paça çorbası Enes>Tolga, Koç yumurtası Armağan>Bahar+Muhammed, Beyinli kebab Nilay>Ayşe, Velkado şırdan Armağan>Tolga, Kuurdak Muhammed>Tolgahan, Cartlak kebabı Eyüp Can>Nilay+Enes, Nohutlu işkembe Bahar>Enes",
+  "Düello sonuçları (MK): Paça çorbası Enes>Tolga, Koç yumurtası Armağan>Bahar+Muhammed, Beyinli kebab Nilay>Ayşe, Panino Al Lampredotto (şırdan) Armağan>Eyüp Can+Tolga, Kuurdak Muhammed>Tolgahan, Cartlak kebabı Eyüp Can>Nilay+Enes, Nohutlu işkembe Bahar>Enes",
   "Armağan 2 düello kazandı (+2, 75 → 77); Nilay +1 (76 → 77); Muhammed +1 (84 → 85); Bahar +1 (63 → 64); Eyüp Can +1 (52 → 53); Enes +1 (46 → 47)",
   "Bireysel dokunulmazlık: Ayşe kazandı (Mavi, acı biber) — 4. dokunulmazlığı, +3 puan (41 → 44)",
   "Pota adayı: Eyüp Can (2. aday) — pota: Tolgahan + Eyüp Can",
-  "NOT: 4. yemek adı MK'dan 'Velkado şırdan' — basın/TV8 tanıtımı aynı yemeği 'Panino Al Lampredotto' olarak yazıyor; MK'ya sorulacak"
+  "DÜZELTME (MK 9 Ara 17:33): 4. yemek 'Panino Al Lampredotto (şırdan)' — Mavi tarafı Eyüp Can + Tolga (yalnız Tolga değil); Armağan kazandı. Puanlar değişmedi (Eyüp Can 1-1, Tolga 0-2, Armağan 2-0)"
  ],
  "pot": [
   "Tolgahan Özden",
   "Eyüp Can Güneş"
  ],
  "source": "MK",
- "summary": "9 Aralık 2. takım oyunu (sakatat yemekleri): Kırmızı 4-3 kazandı — haftada durum 1-1. Düellolar: Enes>Tolga (Paça çorbası), Armağan>Bahar+Muhammed (Koç yumurtası), Nilay>Ayşe (Beyinli kebab), Armağan>Tolga (Velkado şırdan), Muhammed>Tolgahan (Kuurdak), Eyüp Can>Nilay+Enes (Cartlak kebabı), Bahar>Enes (Nohutlu işkembe).",
+ "summary": "9 Aralık 2. takım oyunu (sakatat yemekleri): Kırmızı 4-3 kazandı — haftada durum 1-1. Düellolar: Enes>Tolga (Paça çorbası), Armağan>Bahar+Muhammed (Koç yumurtası), Nilay>Ayşe (Beyinli kebab), Armağan>Eyüp Can+Tolga (Panino Al Lampredotto (şırdan)), Muhammed>Tolgahan (Kuurdak), Eyüp Can>Nilay+Enes (Cartlak kebabı), Bahar>Enes (Nohutlu işkembe).",
  "teams": {
   "blue": [
    "Tolga Çakuş",
