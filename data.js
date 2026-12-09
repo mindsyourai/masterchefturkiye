@@ -429,7 +429,8 @@ const CONTESTANTS = [
    "3 Eyl — bireysel dokunulmazlık (Cubano sandviç)",
    "14 Kas — bireysel dokunulmazlık",
    "14 Eki — ödül oyunu (Pastel de Choclo (2. etap), 100.000 TL)",
-   "16 Kas — kaptanlık (Kuru fasulye pilav, Mavi kaptan)"
+   "16 Kas — kaptanlık (Kuru fasulye pilav, Mavi kaptan)",
+   "9 Ara — bireysel dokunulmazlık (acı biber)"
   ]
  },
  {
@@ -677,7 +678,9 @@ const CONTESTANTS = [
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
 {
- "candidates": [],
+ "candidates": [
+  "Eyüp Can Güneş"
+ ],
  "captains": {
   "blue": "Tolga Çakuş",
   "red": "Enes Vardar"
@@ -685,22 +688,63 @@ const EPISODES = [
  "captainRedPoint": false,
  "date": "9 Aralık 2026",
  "eliminated": null,
- "games": [],
+ "games": [
+  {
+   "detail": "Paça çorbası: Enes (Kırmızı) Tolga'yı (Mavi) yendi",
+   "name": "Paça çorbası",
+   "winner": "Enes Vardar"
+  },
+  {
+   "detail": "Koç yumurtası: Armağan (Kırmızı) Bahar + Muhammed'i (Mavi) yendi",
+   "name": "Koç yumurtası",
+   "winner": "Armağan Kırant"
+  },
+  {
+   "detail": "Beyinli kebab: Nilay (Kırmızı) Ayşe'yi (Mavi) yendi",
+   "name": "Beyinli kebab",
+   "winner": "Elif Nilay Özgen"
+  },
+  {
+   "detail": "Velkado şırdan: Armağan (Kırmızı) Tolga'yı (Mavi) yendi",
+   "name": "Velkado şırdan",
+   "winner": "Armağan Kırant"
+  },
+  {
+   "detail": "Kuurdak: Muhammed (Mavi) Tolgahan'ı (Kırmızı) yendi",
+   "name": "Kuurdak",
+   "winner": "Muhammed Yahya Haliloğlu"
+  },
+  {
+   "detail": "Cartlak kebabı: Eyüp Can (Mavi) Nilay + Enes'i (Kırmızı) yendi",
+   "name": "Cartlak kebabı",
+   "winner": "Eyüp Can Güneş"
+  },
+  {
+   "detail": "Nohutlu işkembe: Bahar (Mavi) Enes'i (Kırmızı) yendi",
+   "name": "Nohutlu işkembe",
+   "winner": "Bahar Kaya"
+  }
+ ],
  "id": "2026-12-09",
- "immunity": null,
+ "immunity": {
+  "detail": "Bireysel dokunulmazlık: Ayşe kazandı (Mavi, acı biber)",
+  "name": "Bireysel dokunulmazlık",
+  "winner": "Ayşe Nur İnal"
+ },
  "notes": [
-  "18. hafta 2. takım oyunu: Sakatat yemekleri — Kırmızı kazandı (haftada durum 1-1)",
-  "Menü (basın): Ayak Paça Çorbası, Koç Yumurtası, Beyinli Beykoz Kebabı, Panino Al Lampredotto, Kuurdak, Cartlak Kebabı, Nohutlu İşkembe",
-  "Tabak tabak skor henüz yayınlanmadı — düello sonuçları bilinmiyor, puan değişikliği yok",
-  "Bireysel dokunulmazlık: Kaybeden Mavi oynadı (konu: acı biber) — kazanan henüz açıklanmadı",
-  "2. pota adayı henüz belli değil",
-  "Kaynak: pusholder.app + haberlesende.com (Kırmızı galibiyetinde hemfikir)"
+  "18. hafta 2. takım oyunu: Sakatat yemekleri — Kırmızı 4-3 kazandı (haftada durum 1-1)",
+  "Düello sonuçları (MK): Paça çorbası Enes>Tolga, Koç yumurtası Armağan>Bahar+Muhammed, Beyinli kebab Nilay>Ayşe, Velkado şırdan Armağan>Tolga, Kuurdak Muhammed>Tolgahan, Cartlak kebabı Eyüp Can>Nilay+Enes, Nohutlu işkembe Bahar>Enes",
+  "Armağan 2 düello kazandı (+2, 75 → 77); Nilay +1 (76 → 77); Muhammed +1 (84 → 85); Bahar +1 (63 → 64); Eyüp Can +1 (52 → 53); Enes +1 (46 → 47)",
+  "Bireysel dokunulmazlık: Ayşe kazandı (Mavi, acı biber) — 4. dokunulmazlığı, +3 puan (41 → 44)",
+  "Pota adayı: Eyüp Can (2. aday) — pota: Tolgahan + Eyüp Can",
+  "NOT: 4. yemek adı MK'dan 'Velkado şırdan' — basın/TV8 tanıtımı aynı yemeği 'Panino Al Lampredotto' olarak yazıyor; MK'ya sorulacak"
  ],
  "pot": [
-  "Tolgahan Özden"
+  "Tolgahan Özden",
+  "Eyüp Can Güneş"
  ],
- "source": "web",
- "summary": "9 Aralık 2. takım oyunu (sakatat yemekleri): Kırmızı kazandı — haftada durum 1-1. Menü: Ayak Paça Çorbası, Koç Yumurtası, Beyinli Beykoz Kebabı, Panino Al Lampredotto, Kuurdak, Cartlak Kebabı, Nohutlu İşkembe.",
+ "source": "MK",
+ "summary": "9 Aralık 2. takım oyunu (sakatat yemekleri): Kırmızı 4-3 kazandı — haftada durum 1-1. Düellolar: Enes>Tolga (Paça çorbası), Armağan>Bahar+Muhammed (Koç yumurtası), Nilay>Ayşe (Beyinli kebab), Armağan>Tolga (Velkado şırdan), Muhammed>Tolgahan (Kuurdak), Eyüp Can>Nilay+Enes (Cartlak kebabı), Bahar>Enes (Nohutlu işkembe).",
  "teams": {
   "blue": [
    "Tolga Çakuş",
@@ -716,7 +760,7 @@ const EPISODES = [
    "Tolgahan Özden"
   ]
  },
- "title": "2. takım oyunu: Sakatat yemekleri — Kırmızı kazandı",
+ "title": "2. takım oyunu: Sakatat yemekleri — Kırmızı 4-3 kazandı",
  "week": "18. Hafta",
  "weekday": "Çarşamba"
 },
