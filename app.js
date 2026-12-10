@@ -41,15 +41,9 @@
      ISO'ya çevirir, dateRangeLabel aralık yazar ("17–21 Kasım 2026"). */
   var TR_MONTHS_FULL = ["", "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
   var TR_MONTHS = { "Ocak": 1, "Şubat": 2, "Mart": 3, "Nisan": 4, "Mayıs": 5, "Haziran": 6, "Temmuz": 7, "Ağustos": 8, "Eylül": 9, "Ekim": 10, "Kasım": 11, "Aralık": 12 };
-  function parseTrDate(str) {
-    var p = (str || "").trim().split(/\s+/);
-    if (p.length < 3) return null;
-    var m = TR_MONTHS[p[1]];
-    if (!m) return null;
-    var d = parseInt(p[0], 10), y = parseInt(p[2], 10);
-    if (!d || !y) return null;
-    return y + "-" + (m < 10 ? "0" : "") + m + "-" + (d < 10 ? "0" : "") + d;
-  }
+  // (9 Ara 2026 düzeltmesi: buradaki ikinci parseTrDate tanımı ilkinin
+  // üzerine yazıyor ve "3 Ara" gibi kısa tarihleri okuyamadığı için
+  // dokunulmazlıklar form pencerelerine hiç girmiyordu; kaldırıldı.)
   function trDateFull(iso) {
     if (!iso) return "";
     var p = iso.split("-");
