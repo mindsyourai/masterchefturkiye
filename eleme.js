@@ -3,6 +3,36 @@
 // Kartlar: brand/ig-posts/post-NN.png dosyalarının web/images/ altındaki kopyaları + Instagram bağlantısı.
 const ELEME_NIGHTS = [
   {
+    "date": "13 Aralık 2026",
+    "dateISO": "2026-12-13",
+    "title": "13 Aralık eleme gecesi",
+    "pot": ["Tolgahan Özden", "Eyüp Can Güneş", "Enes Vardar", "Muhammed Yahya Haliloğlu"],
+    "eliminated": "Eyüp Can Güneş",
+    "note": "Şef başına puan dağılımı MK'den geldi (13 Aralık 2026). 2. tur: Somer Şef'in Kapadokya tabağı. Enes 1. turda sonuncuydu (17), 2. turda 22,5 alarak geceyi birinci bitirdi (39,5). Eyüp Can 32,5 ile Muhammed'in 4 puan gerisinde elendi.",
+    "rounds": [
+      {
+        "name": "1. tur",
+        "product": "Bilinmiyor",
+        "scores": [
+          {"name": "Tolgahan Özden", "mehmet": 6.5, "danilo": 7.5, "somer": 7, "total": 21},
+          {"name": "Muhammed Yahya Haliloğlu", "mehmet": 6, "danilo": 6.5, "somer": 6.5, "total": 19},
+          {"name": "Eyüp Can Güneş", "mehmet": 5.5, "danilo": 6, "somer": 6.5, "total": 18},
+          {"name": "Enes Vardar", "mehmet": 5.5, "danilo": 5.5, "somer": 6, "total": 17}
+        ]
+      },
+      {
+        "name": "2. tur",
+        "product": "Kapadokya (Somer Şef)",
+        "scores": [
+          {"name": "Enes Vardar", "mehmet": 7, "danilo": 8, "somer": 7.5, "total": 22.5},
+          {"name": "Muhammed Yahya Haliloğlu", "mehmet": 5.5, "danilo": 6, "somer": 6, "total": 17.5},
+          {"name": "Tolgahan Özden", "mehmet": 5.5, "danilo": 5.5, "somer": 5.5, "total": 16.5},
+          {"name": "Eyüp Can Güneş", "mehmet": 4.5, "danilo": 5.5, "somer": 4.5, "total": 14.5}
+        ]
+      }
+    ]
+  },
+  {
     "date": "6 Aralık 2026",
     "dateISO": "2026-12-06",
     "title": "6 Aralık eleme gecesi",
