@@ -7,7 +7,7 @@
 const SITE = {
  "title": "MasterChef Türkiye 2026",
  "subtitle": "Gün gün yemek listesi — kim ne pişirdi, kim kazandı",
- "updated": "12 Aralık 2026",
+ "updated": "13 Aralık 2026",
  "note": "Tam sezon transkript dosyası çıkarıldı (132 bölüm + 27 Ekim): 147 bölüm, 2.803 yemek kaydı. 6 Kasım artık transkriptten (Kırmızı kazandı, Tolgahan dokunulmazlık, Şadi + Kübra aday; Tolgahan potada kaldı). 7 Kasım son takım oyunu (Kırmızı 4-3, Armağan son dokunulmazlık); 8 Kasım eleme web doğrulamasıyla işlendi — Kübra elendi, 13 kaldı (transkript bekleniyor, tam yemekler gelince düzeltilecek). 9 Kasım 14. hafta kaptanlık web doğrulamasıyla işlendi — Tolga Mavi kaptan, Tolgahan Kırmızı kaptan (kaptanlık yemeği bilinmiyor, transkript bekleniyor; takım kadroları MK'den geldi (Enes Mavi, 10 Kas doğrulandı); yeni eleme sistemi duyuruldu (dokunulmazlık sadece kendini korur, Pazar potası 4 kişi). 10 Kasım web doğrulamasıyla işlendi — Mavi 4-3 kazandı (Atatürk'ün sevdiği yemekler), Nilay bireysel dokunulmazlık (balıklı ekmek), ilk aday Nurten. 11 Kasım transkript doğrulamasıyla işlendi — Kırmızı 4-3 kazandı (kebap gecesi; 7. kebap Altı Ezmeli), Armağan bireysel dokunulmazlık (cennet hurması; final ikilisi Armağan + Eyüp Can), ikinci aday Burçin. Pota: Nurten + Burçin. 12 Kasım MK'nin bildirdiği sonuçlarla işlendi — Mavi 5-2 kazandı (mantar gecesi), Tolgahan bireysel dokunulmazlık (Milyon Dolar Chicken Casserole), üçüncü aday Bahar. Pota: Nurten + Burçin + Bahar. 13 Kasım MK'nin bildirdiği sonuçlarla işlendi — ödül oyunu (ana takım yarışmasının parçası değil; 112 Acil Sağlık menüsü, seyirci jürisi 8 kişi 5 tabağı puanladı, Kırmızı 25-15), bireysel finalde Tolgahan Bahar'ı geçerek 100.000 TL kazandı; konsey yok, pota Nurten + Burçin + Bahar. 14 Kasım MK'nin bildirdiği sonuçlarla işlendi — dördüncü takım oyununu Kırmızı 12-8 kazandı (eski yarışmacılar jüri: Sergen & Hasan 3-2, Esra & Dilara 2-3, Metin & Kıvanç 1-4, Semih & Kerem 2-3); Ayşe bireysel dokunulmazlık kazandı, konsey 4. adayı belirledi: Enes, pota Nurten + Burçin + Bahar + Enes. Bilinmeyen yemek/kazanan uydurulmaz — 'bilinmiyor' yazılır. 15 Kasım MK'nin bildirdiği sonuçlarla işlendi — eleme gecesi (1. tur kereviz, 2. tur ravioli; şef puanları kartlarda): genel toplam Enes 40, Burçin 39, Bahar 36, Nurten 33 — Nurten elendi, 12 kaldı. 16 Kasım MK'nin bildirdiği sonuçlarla işlendi — 15. hafta kaptanlık (kuru fasulye pilav; son ikili Ayşe + Armağan, klasik kuru fasulyesiyle Ayşe kazandı, Mavi kaptan; Kırmızı kaptan olarak Şükran'ı seçti). Kaptan düellosu (Fransız omlet) Ayşe kazandı; ödül olarak Tolgahan'ı aldı, Burçin'i verdi (Burçin Mavi'de olmak istemediğini söyledi); Tolga Muhammed'i almadığı için kızdı. 17 Kasım MK'nin bildirdiği sonuçlarla işlendi — Mavi 5-2 kazandı (kiş/tart gecesi, 7 düello; Kırmızı takımda kiş hamurlarının tamamını Armağan yaptı, Şadi'ninki hariç), Nilay bireysel dokunulmazlık (Hatay Mortadella), ilk aday Şükran. Pota: Şükran. 18 Kasım MK'nin bildirdiği sonuçlarla işlendi — Kırmızı 5-2 kazandı (dolma gecesi, 7 düello; gecenin yemeği Şükran'ın Mumbar'ı; şefler Eyüp Can'ın Kaburga dolması kararını sorguladı). Mavi'nin bireysel dokunulmazlık oyununu (sıfır atık yaratıcı tabaklar, final ikilisi Enes + Bahar) Enes kazandı; oylamada ikinci aday Tolgahan oldu (Eyüp, Tolga'nın ona oy vermemesiyle kurtuldu). Pota: Şükran + Tolgahan. 19 Kasım MK'nin bildirdiği sonuçlarla işlendi — Mavi 4-3 kazandı (tatlı gecesi, 7 düello), Armağan bireysel dokunulmazlık (Kinoa), üçüncü aday Şadi (oybirliği). Pota: Şükran + Tolgahan + Şadi. 20 Kasım ödül oyunu takım oyunu değildi (Armağan kazandı, 100.000 TL); karta işlenmedi. 21 Kasım MK'nin bildirdiği sonuçlarla işlendi — Mavi 8-7 kazandı (misafir jüri: Kadir Ezildi 2-3, Yasemin Sakallıoğlu 4-1, Sibel Turnagöl 2-3; 5 tabak: Zeytinyağlı dolma Nilay, Çorba Bahar, Avcı böreği yarım puan, Patlıcan yemeği Eyüp Can, Tatlı Şadi), Nilay bireysel dokunulmazlık, dördüncü aday Armağan (konsey oylaması). Pota: Şükran + Tolgahan + Şadi + Armağan (4 kişi, yeni sistem). 22 Kasım web doğrulamasıyla işlendi — eleme gecesi (1. tur yer elması, 2. tur Somer Şef'in 'Ben Saksı Değilim'i; tur toplamları: Armağan 42, Şadi 39.5, Tolgahan 35, Şükran 34 — Şükran elendi, 11 kaldı; şef başına puan dağılımı MK transkriptinden geldi). 24 Kasım: Şef Karnesi'ne box plot ve tabak tabak şef karşılaştırma grafikleri eklendi; kartlarda hafta yerine tarih aralığı gösteriliyor; sayfanın altına eleme gecesi yorumu eklendi. 23 Kasım MK'nin bildirdiği sonuçlarla işlendi — 16. hafta kaptanlık (en iyi döneri Muhammed yaptı, Mavi kaptan; Kırmızı kaptan olarak Eyüp Can'ı seçti; +1'er puan: Muhammed 79, Eyüp Can 52). 24 Kasım Öğretmenler Günü ödül oyunu takım oyunu değildi (Armağan kazandı, 100.000 TL); puan değiştirmedi. 25 Kasım MK'nin bildirdiği sonuçlarla işlendi — 16. haftanın ilk takım oyununu Mavi 5-2 kazandı (Mavi'de Burçin hariç herkes düello kazandı, Kırmızı'da tek kazanan Eyüp Can 2 düello kazandı; düello yemek adları ve eşleşmeleri bilinmiyor, transkript bekleniyor). 26 Kasım web doğrulamasıyla işlendi — 16. haftanın ikinci takım oyununu Kırmızı kazandı (Fransız mutfağı gecesi; 7 yemek: Poireaux Vinaigrette, Salade Niçoise, Poulet Chasseur, Fricassée De Poulet, Poulet Au Vinaigre, Sole Meunière, Île Flottante; takım oyununun skoru yayımlanmadı), bireysel dokunulmazlığı Muhammed (Prik Nam Pla ve Çıtırlı Kai Jeow) kazandı, 8. dokunulmazlığı (+3, 76 → 79); oylarla potaya giren: Ayşe (2. aday). Pota: Bahar + Ayşe. Hafta 16'da durum 1-1. 27 Kasım web doğrulamasıyla işlendi — 16. haftanın üçüncü takım oyununu Mavi kazandı (haftada durum 2-1 Mavi lehine; menü: Sebzeli Bibimbap, Ali Nazik Kebabı, Levrek Provençale, Focaccia, Musakhan); Kırmızı'nın bireysel dokunulmazlık oyununu Armağan kazandı, 6. dokunulmazlığı (+3, 67 → 70; yemek: Zeytinyağlı Portakallı Yer Elması); üçüncü eleme adayı Eyüp Can (MK doğruladı). Pota: Bahar + Ayşe + Eyüp Can. 28 Kasım MK'nin bildirdiği sonuçlarla işlendi — 16. haftanın dördüncü ve son takım oyununu (eski oyuncular jüri: Eda & Rıfat 4-1, Eda & Nigar 1-4, Sefa & Furkan 2-3, Beyza & Erim 2-3; toplam Mavi 9 — Kırmızı 11) Kırmızı 11-9 kazandı; haftada durum 2-2. Kırmızı kaptan Eyüp Can oynamamasına rağmen 4 kişiyle kazandı. Mavi'nin bireysel dokunulmazlık oyununu Muhammed kazandı, 9. dokunulmazlığı (+3, 79 → 82); oylamada dördüncü eleme adayı Şadi oldu (Ayşe Şadi ve Tolga'ya oy vererek belirleyici oldu). Pota: Bahar + Ayşe + Eyüp Can + Şadi (4 kişi). 29 Kasım MK'nin bildirdiği sonuçlarla işlendi — eleme gecesi (1. tur ayva, 2. tur Mehmet Şef'in Kereviz Katmeri; tur toplamları: Ayşe 42.5, Eyüp Can 37.5, Bahar 37, Şadi 36.5 — Şadi elendi, 10 kaldı; şef başına puan dağılımı MK'den geldi). 10 Aralık ödül oyunu takım oyunu değildi (eski yarışmacılar jüri: Beril & Gamze 1-4, Alper & Mehmet Akif 3-2, Ayşe & Zeynep 3-2, Özkan & Hakan 3-2, Suna & Burak 1-4; Kırmızı 14-11, sinema ödülü); puan değiştirmedi. 11 Aralık MK'nin bildirdiği sonuçlarla işlendi — 18. haftanın üçüncü takım oyununu Mavi 6-1 kazandı (gala menüsü; düellolar: Ayşe>Enes, Ayşe>Tolgahan, Nilay>Bahar, Bahar+Ayşe>Armağan, Eyüp Can>Enes, Muhammed>Tolgahan, Tolga>Armağan); haftada durum 2-1 Mavi lehine. Kırmızı'nın bireysel dokunulmazlık oyununu Armağan kazandı, 8. dokunulmazlığı (+3, 77 → 80); üçüncü eleme adayı Enes (takım oyunu sırasında Tolgahan'la kavga etti). Pota: Tolgahan + Eyüp Can + Enes. Yarın son takım oyunu: ev yemekleri. 12 Aralık son takım oyunu (ev yemekleri, 4 misafir jüri): Kırmızı 11-9 kazandı, haftada durum 2-2. Yemekler: Pizza Eyüp Can 3-1, Çorba Bahar 3-1, Beğendi 2-2 berabere, Yaprak sarma Nilay 4-0, Ayva tatlısı Enes 3-1. Bireysel dokunulmazlığı Bahar kazandı (4. dokunulmazlığı, 66 → 69); 4. aday Muhammed (tüm takım arkadaşlarının oylarıyla, 5 hafta aradan sonra ilk potası). Eleme potası: Tolgahan + Eyüp Can + Enes + Muhammed.",
  "remaining": [
   "Armağan Kırant",
@@ -16,7 +16,6 @@ const SITE = {
   "Tolgahan Özden",
   "Ayşe Nur İnal",
   "Bahar Kaya",
-  "Eyüp Can Güneş",
   "Elif Nilay Özgen",
   "Enes Vardar"
  ],
@@ -88,6 +87,10 @@ const SITE = {
   {
    "name": "Burçin Oğuz",
    "date": "6 Aralık 2026"
+  },
+  {
+   "name": "Eyüp Can Güneş",
+   "date": "13 Aralık 2026"
   }
  ],
  "transcriptComplete": [
@@ -314,7 +317,8 @@ const CONTESTANTS = [
   "photo": "images/eyup-can-gunes.jpg",
   "apron": 6,
   "group": "2. Grup",
-  "status": "yarışıyor",
+  "status": "elendi",
+  "elimDate": "13 Aralık 2026",
   "wins": [
    "23 Tem — önlük (Altı Ezmeli Kebap)",
    "13 Ağu — bireysel dokunulmazlık (Bıçak arası)",
@@ -683,6 +687,59 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
+{
+ "candidates": [],
+ "captainRedPoint": false,
+ "captains": {
+  "blue": "Tolga Çakuş",
+  "red": "Enes Vardar"
+ },
+ "date": "13 Aralık 2026",
+ "eliminated": "Eyüp Can Güneş",
+ "games": [
+  {
+   "detail": "1. tur: Tolgahan 21, Muhammed 19, Eyüp Can 18, Enes 17. 2. tur: Somer Şef'in Kapadokya tabağı — Enes 22,5, Muhammed 17,5, Tolgahan 16,5, Eyüp Can 14,5. Toplam: Enes 39,5, Tolgahan 37,5, Muhammed 36,5, Eyüp Can 32,5. Eyüp Can elendi (4 puan fark).",
+   "name": "Eleme gecesi",
+   "winner": null
+  }
+ ],
+ "id": "2026-12-13",
+ "immunity": null,
+ "notes": [
+  "Eleme gecesi: Eyüp Can elendi (toplam 32,5; Muhammed'in 4 puan gerisinde)",
+  "1. tur: Tolgahan 21, Muhammed 19, Eyüp Can 18, Enes 17 — Enes sonuncuydu",
+  "2. tur (Somer Şef'in Kapadokya tabağı): Enes 22,5, Muhammed 17,5, Tolgahan 16,5, Eyüp Can 14,5 — Enes geceyi birinci bitirdi (39,5)",
+  "Mehmet Şef 8/8 tabakta en düşük (veya en düşükle eşit) puanı verdi",
+  "Model: Tolgahan %36 ve Enes %29 potada kaldı; Eyüp Can %23 ile elendi, lider Muhammed %12 ile 36,5 puanla kurtuldu",
+  "8 yarışmacı kaldı"
+ ],
+ "pot": [
+  "Tolgahan Özden",
+  "Eyüp Can Güneş",
+  "Enes Vardar",
+  "Muhammed Yahya Haliloğlu"
+ ],
+ "source": "MK",
+ "summary": "13 Aralık eleme gecesi: Eyüp Can elendi (toplam 32,5). 1. tur: Tolgahan 21, Muhammed 19, Eyüp Can 18, Enes 17. 2. tur Somer Şef'in Kapadokya tabağı: Enes 22,5, Muhammed 17,5, Tolgahan 16,5, Eyüp Can 14,5. Toplam: Enes 39,5, Tolgahan 37,5, Muhammed 36,5, Eyüp Can 32,5 — 1. tur sonuncusu Enes geceyi birinci bitirdi, Eyüp Can 4 puan farkla elendi. 8 yarışmacı kaldı.",
+ "teams": {
+  "blue": [
+   "Tolga Çakuş",
+   "Muhammed Yahya Haliloğlu",
+   "Bahar Kaya",
+   "Eyüp Can Güneş",
+   "Ayşe Nur İnal"
+  ],
+  "red": [
+   "Enes Vardar",
+   "Armağan Kırant",
+   "Elif Nilay Özgen",
+   "Tolgahan Özden"
+  ]
+ },
+ "title": "Eleme gecesi: Eyüp Can elendi (32,5), Enes geceyi birinci bitirdi (39,5)",
+ "week": "18. Hafta",
+ "weekday": "Pazar"
+},
 {
  "candidates": [
   "Muhammed Yahya Haliloğlu"
