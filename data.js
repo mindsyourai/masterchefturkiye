@@ -7,7 +7,7 @@
 const SITE = {
  "title": "MasterChef Türkiye 2026",
  "subtitle": "Gün gün yemek listesi — kim ne pişirdi, kim kazandı",
- "updated": "13 Aralık 2026",
+ "updated": "14 Aralık 2026",
  "note": "Tam sezon transkript dosyası çıkarıldı (132 bölüm + 27 Ekim): 147 bölüm, 2.803 yemek kaydı. 6 Kasım artık transkriptten (Kırmızı kazandı, Tolgahan dokunulmazlık, Şadi + Kübra aday; Tolgahan potada kaldı). 7 Kasım son takım oyunu (Kırmızı 4-3, Armağan son dokunulmazlık); 8 Kasım eleme web doğrulamasıyla işlendi — Kübra elendi, 13 kaldı (transkript bekleniyor, tam yemekler gelince düzeltilecek). 9 Kasım 14. hafta kaptanlık web doğrulamasıyla işlendi — Tolga Mavi kaptan, Tolgahan Kırmızı kaptan (kaptanlık yemeği bilinmiyor, transkript bekleniyor; takım kadroları MK'den geldi (Enes Mavi, 10 Kas doğrulandı); yeni eleme sistemi duyuruldu (dokunulmazlık sadece kendini korur, Pazar potası 4 kişi). 10 Kasım web doğrulamasıyla işlendi — Mavi 4-3 kazandı (Atatürk'ün sevdiği yemekler), Nilay bireysel dokunulmazlık (balıklı ekmek), ilk aday Nurten. 11 Kasım transkript doğrulamasıyla işlendi — Kırmızı 4-3 kazandı (kebap gecesi; 7. kebap Altı Ezmeli), Armağan bireysel dokunulmazlık (cennet hurması; final ikilisi Armağan + Eyüp Can), ikinci aday Burçin. Pota: Nurten + Burçin. 12 Kasım MK'nin bildirdiği sonuçlarla işlendi — Mavi 5-2 kazandı (mantar gecesi), Tolgahan bireysel dokunulmazlık (Milyon Dolar Chicken Casserole), üçüncü aday Bahar. Pota: Nurten + Burçin + Bahar. 13 Kasım MK'nin bildirdiği sonuçlarla işlendi — ödül oyunu (ana takım yarışmasının parçası değil; 112 Acil Sağlık menüsü, seyirci jürisi 8 kişi 5 tabağı puanladı, Kırmızı 25-15), bireysel finalde Tolgahan Bahar'ı geçerek 100.000 TL kazandı; konsey yok, pota Nurten + Burçin + Bahar. 14 Kasım MK'nin bildirdiği sonuçlarla işlendi — dördüncü takım oyununu Kırmızı 12-8 kazandı (eski yarışmacılar jüri: Sergen & Hasan 3-2, Esra & Dilara 2-3, Metin & Kıvanç 1-4, Semih & Kerem 2-3); Ayşe bireysel dokunulmazlık kazandı, konsey 4. adayı belirledi: Enes, pota Nurten + Burçin + Bahar + Enes. Bilinmeyen yemek/kazanan uydurulmaz — 'bilinmiyor' yazılır. 15 Kasım MK'nin bildirdiği sonuçlarla işlendi — eleme gecesi (1. tur kereviz, 2. tur ravioli; şef puanları kartlarda): genel toplam Enes 40, Burçin 39, Bahar 36, Nurten 33 — Nurten elendi, 12 kaldı. 16 Kasım MK'nin bildirdiği sonuçlarla işlendi — 15. hafta kaptanlık (kuru fasulye pilav; son ikili Ayşe + Armağan, klasik kuru fasulyesiyle Ayşe kazandı, Mavi kaptan; Kırmızı kaptan olarak Şükran'ı seçti). Kaptan düellosu (Fransız omlet) Ayşe kazandı; ödül olarak Tolgahan'ı aldı, Burçin'i verdi (Burçin Mavi'de olmak istemediğini söyledi); Tolga Muhammed'i almadığı için kızdı. 17 Kasım MK'nin bildirdiği sonuçlarla işlendi — Mavi 5-2 kazandı (kiş/tart gecesi, 7 düello; Kırmızı takımda kiş hamurlarının tamamını Armağan yaptı, Şadi'ninki hariç), Nilay bireysel dokunulmazlık (Hatay Mortadella), ilk aday Şükran. Pota: Şükran. 18 Kasım MK'nin bildirdiği sonuçlarla işlendi — Kırmızı 5-2 kazandı (dolma gecesi, 7 düello; gecenin yemeği Şükran'ın Mumbar'ı; şefler Eyüp Can'ın Kaburga dolması kararını sorguladı). Mavi'nin bireysel dokunulmazlık oyununu (sıfır atık yaratıcı tabaklar, final ikilisi Enes + Bahar) Enes kazandı; oylamada ikinci aday Tolgahan oldu (Eyüp, Tolga'nın ona oy vermemesiyle kurtuldu). Pota: Şükran + Tolgahan. 19 Kasım MK'nin bildirdiği sonuçlarla işlendi — Mavi 4-3 kazandı (tatlı gecesi, 7 düello), Armağan bireysel dokunulmazlık (Kinoa), üçüncü aday Şadi (oybirliği). Pota: Şükran + Tolgahan + Şadi. 20 Kasım ödül oyunu takım oyunu değildi (Armağan kazandı, 100.000 TL); karta işlenmedi. 21 Kasım MK'nin bildirdiği sonuçlarla işlendi — Mavi 8-7 kazandı (misafir jüri: Kadir Ezildi 2-3, Yasemin Sakallıoğlu 4-1, Sibel Turnagöl 2-3; 5 tabak: Zeytinyağlı dolma Nilay, Çorba Bahar, Avcı böreği yarım puan, Patlıcan yemeği Eyüp Can, Tatlı Şadi), Nilay bireysel dokunulmazlık, dördüncü aday Armağan (konsey oylaması). Pota: Şükran + Tolgahan + Şadi + Armağan (4 kişi, yeni sistem). 22 Kasım web doğrulamasıyla işlendi — eleme gecesi (1. tur yer elması, 2. tur Somer Şef'in 'Ben Saksı Değilim'i; tur toplamları: Armağan 42, Şadi 39.5, Tolgahan 35, Şükran 34 — Şükran elendi, 11 kaldı; şef başına puan dağılımı MK transkriptinden geldi). 24 Kasım: Şef Karnesi'ne box plot ve tabak tabak şef karşılaştırma grafikleri eklendi; kartlarda hafta yerine tarih aralığı gösteriliyor; sayfanın altına eleme gecesi yorumu eklendi. 23 Kasım MK'nin bildirdiği sonuçlarla işlendi — 16. hafta kaptanlık (en iyi döneri Muhammed yaptı, Mavi kaptan; Kırmızı kaptan olarak Eyüp Can'ı seçti; +1'er puan: Muhammed 79, Eyüp Can 52). 24 Kasım Öğretmenler Günü ödül oyunu takım oyunu değildi (Armağan kazandı, 100.000 TL); puan değiştirmedi. 25 Kasım MK'nin bildirdiği sonuçlarla işlendi — 16. haftanın ilk takım oyununu Mavi 5-2 kazandı (Mavi'de Burçin hariç herkes düello kazandı, Kırmızı'da tek kazanan Eyüp Can 2 düello kazandı; düello yemek adları ve eşleşmeleri bilinmiyor, transkript bekleniyor). 26 Kasım web doğrulamasıyla işlendi — 16. haftanın ikinci takım oyununu Kırmızı kazandı (Fransız mutfağı gecesi; 7 yemek: Poireaux Vinaigrette, Salade Niçoise, Poulet Chasseur, Fricassée De Poulet, Poulet Au Vinaigre, Sole Meunière, Île Flottante; takım oyununun skoru yayımlanmadı), bireysel dokunulmazlığı Muhammed (Prik Nam Pla ve Çıtırlı Kai Jeow) kazandı, 8. dokunulmazlığı (+3, 76 → 79); oylarla potaya giren: Ayşe (2. aday). Pota: Bahar + Ayşe. Hafta 16'da durum 1-1. 27 Kasım web doğrulamasıyla işlendi — 16. haftanın üçüncü takım oyununu Mavi kazandı (haftada durum 2-1 Mavi lehine; menü: Sebzeli Bibimbap, Ali Nazik Kebabı, Levrek Provençale, Focaccia, Musakhan); Kırmızı'nın bireysel dokunulmazlık oyununu Armağan kazandı, 6. dokunulmazlığı (+3, 67 → 70; yemek: Zeytinyağlı Portakallı Yer Elması); üçüncü eleme adayı Eyüp Can (MK doğruladı). Pota: Bahar + Ayşe + Eyüp Can. 28 Kasım MK'nin bildirdiği sonuçlarla işlendi — 16. haftanın dördüncü ve son takım oyununu (eski oyuncular jüri: Eda & Rıfat 4-1, Eda & Nigar 1-4, Sefa & Furkan 2-3, Beyza & Erim 2-3; toplam Mavi 9 — Kırmızı 11) Kırmızı 11-9 kazandı; haftada durum 2-2. Kırmızı kaptan Eyüp Can oynamamasına rağmen 4 kişiyle kazandı. Mavi'nin bireysel dokunulmazlık oyununu Muhammed kazandı, 9. dokunulmazlığı (+3, 79 → 82); oylamada dördüncü eleme adayı Şadi oldu (Ayşe Şadi ve Tolga'ya oy vererek belirleyici oldu). Pota: Bahar + Ayşe + Eyüp Can + Şadi (4 kişi). 29 Kasım MK'nin bildirdiği sonuçlarla işlendi — eleme gecesi (1. tur ayva, 2. tur Mehmet Şef'in Kereviz Katmeri; tur toplamları: Ayşe 42.5, Eyüp Can 37.5, Bahar 37, Şadi 36.5 — Şadi elendi, 10 kaldı; şef başına puan dağılımı MK'den geldi). 10 Aralık ödül oyunu takım oyunu değildi (eski yarışmacılar jüri: Beril & Gamze 1-4, Alper & Mehmet Akif 3-2, Ayşe & Zeynep 3-2, Özkan & Hakan 3-2, Suna & Burak 1-4; Kırmızı 14-11, sinema ödülü); puan değiştirmedi. 11 Aralık MK'nin bildirdiği sonuçlarla işlendi — 18. haftanın üçüncü takım oyununu Mavi 6-1 kazandı (gala menüsü; düellolar: Ayşe>Enes, Ayşe>Tolgahan, Nilay>Bahar, Bahar+Ayşe>Armağan, Eyüp Can>Enes, Muhammed>Tolgahan, Tolga>Armağan); haftada durum 2-1 Mavi lehine. Kırmızı'nın bireysel dokunulmazlık oyununu Armağan kazandı, 8. dokunulmazlığı (+3, 77 → 80); üçüncü eleme adayı Enes (takım oyunu sırasında Tolgahan'la kavga etti). Pota: Tolgahan + Eyüp Can + Enes. Yarın son takım oyunu: ev yemekleri. 12 Aralık son takım oyunu (ev yemekleri, 4 misafir jüri): Kırmızı 11-9 kazandı, haftada durum 2-2. Yemekler: Pizza Eyüp Can 3-1, Çorba Bahar 3-1, Beğendi 2-2 berabere, Yaprak sarma Nilay 4-0, Ayva tatlısı Enes 3-1. Bireysel dokunulmazlığı Bahar kazandı (4. dokunulmazlığı, 66 → 69); 4. aday Muhammed (tüm takım arkadaşlarının oylarıyla, 5 hafta aradan sonra ilk potası). Eleme potası: Tolgahan + Eyüp Can + Enes + Muhammed.",
  "remaining": [
   "Armağan Kırant",
@@ -687,1963 +687,2015 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
-{
- "candidates": [],
- "captainRedPoint": false,
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Enes Vardar"
- },
- "date": "13 Aralık 2026",
- "eliminated": "Eyüp Can Güneş",
- "games": [
-  {
-   "detail": "1. tur: Tolgahan 21, Muhammed 19, Eyüp Can 18, Enes 17. 2. tur: Somer Şef'in Kapadokya tabağı — Enes 22,5, Muhammed 17,5, Tolgahan 16,5, Eyüp Can 14,5. Toplam: Enes 39,5, Tolgahan 37,5, Muhammed 36,5, Eyüp Can 32,5. Eyüp Can elendi (4 puan fark).",
-   "name": "Eleme gecesi",
-   "winner": null
-  }
- ],
- "id": "2026-12-13",
- "immunity": null,
- "notes": [
-  "Eleme gecesi: Eyüp Can elendi (toplam 32,5; Muhammed'in 4 puan gerisinde)",
-  "1. tur: Tolgahan 21, Muhammed 19, Eyüp Can 18, Enes 17 — Enes sonuncuydu",
-  "2. tur (Somer Şef'in Kapadokya tabağı): Enes 22,5, Muhammed 17,5, Tolgahan 16,5, Eyüp Can 14,5 — Enes geceyi birinci bitirdi (39,5)",
-  "Mehmet Şef 8/8 tabakta en düşük (veya en düşükle eşit) puanı verdi",
-  "Model: Tolgahan %36 ve Enes %29 potada kaldı; Eyüp Can %23 ile elendi, lider Muhammed %12 ile 36,5 puanla kurtuldu",
-  "8 yarışmacı kaldı"
- ],
- "pot": [
-  "Tolgahan Özden",
-  "Eyüp Can Güneş",
-  "Enes Vardar",
-  "Muhammed Yahya Haliloğlu"
- ],
- "source": "MK",
- "summary": "13 Aralık eleme gecesi: Eyüp Can elendi (toplam 32,5). 1. tur: Tolgahan 21, Muhammed 19, Eyüp Can 18, Enes 17. 2. tur Somer Şef'in Kapadokya tabağı: Enes 22,5, Muhammed 17,5, Tolgahan 16,5, Eyüp Can 14,5. Toplam: Enes 39,5, Tolgahan 37,5, Muhammed 36,5, Eyüp Can 32,5 — 1. tur sonuncusu Enes geceyi birinci bitirdi, Eyüp Can 4 puan farkla elendi. 8 yarışmacı kaldı.",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Eyüp Can Güneş",
-   "Ayşe Nur İnal"
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": {
+   "blue": "Ayşe Nur İnal",
+   "red": "Elif Nilay Özgen"
+  },
+  "date": "14 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Sezonun son kaptanlık oyunu (konuk şef Türev Uludağ'ın tabağı): Ayşe kazandı → Mavi kaptan. Ayşe, Kırmızı kaptan olarak Nilay'ı seçti.",
+    "name": "Kaptanlık oyunu",
+    "winner": "Ayşe Nur İnal"
+   },
+   {
+    "detail": "Kaptanlar düellosu (avantaj oyunu, crêpe Suzette): Nilay daha iyi yaptı, avantaj Kırmızı takımda.",
+    "name": "Kaptanlar düellosu — crêpe Suzette",
+    "winner": "Elif Nilay Özgen"
+   }
   ],
-  "red": [
-   "Enes Vardar",
-   "Armağan Kırant",
-   "Elif Nilay Özgen",
-   "Tolgahan Özden"
-  ]
- },
- "title": "Eleme gecesi: Eyüp Can elendi (32,5), Enes geceyi birinci bitirdi (39,5)",
- "week": "18. Hafta",
- "weekday": "Pazar"
-},
-{
- "candidates": [
-  "Muhammed Yahya Haliloğlu"
- ],
- "captainRedPoint": false,
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Enes Vardar"
- },
- "date": "12 Aralık 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Pizza: Eyüp Can (Mavi) Armağan'ı (Kırmızı) 3-1 yendi (jüri seçimleri)",
-   "name": "Pizza",
-   "winner": "Eyüp Can Güneş"
-  },
-  {
-   "detail": "Çorba: Bahar (Mavi) Armağan'ı (Kırmızı) 3-1 yendi (jüri seçimleri)",
-   "name": "Çorba",
-   "winner": "Bahar Kaya"
-  },
-  {
-   "detail": "Beğendi: Muhammed (Mavi) ile Tolgahan (Kırmızı) 2-2 berabere kaldı (jüri seçimleri)",
-   "name": "Beğendi",
-   "winner": null
-  },
-  {
-   "detail": "Yaprak sarma: Nilay (Kırmızı) Tolga'yı (Mavi) 4-0 yendi (jüri seçimleri)",
-   "name": "Yaprak sarma",
-   "winner": "Elif Nilay Özgen"
-  },
-  {
-   "detail": "Ayva tatlısı: Enes (Kırmızı) Ayşe'yi (Mavi) 3-1 yendi (jüri seçimleri)",
-   "name": "Ayva tatlısı",
-   "winner": "Enes Vardar"
-  }
- ],
- "id": "2026-12-12",
- "immunity": {
-  "detail": "Bireysel dokunulmazlık: Bahar kazandı (Mavi)",
-  "name": "Bireysel dokunulmazlık",
-  "winner": "Bahar Kaya"
- },
- "notes": [
-  "18. hafta son takım oyunu: Ev yemekleri, 4 misafir jüri (Derya, Erdal, Onur, Pelin) 5 yemeği değerlendirdi — Kırmızı 11-9 kazandı (haftada durum 2-2)",
-  "Jüri seçimleri (MK): Derya Kırmızı 3-2, Erdal Kırmızı 5-0, Onur Mavi 4-1, Pelin Mavi 3-2",
-  "Yemek sonuçları: Pizza Eyüp Can 3-1 Armağan, Çorba Bahar 3-1 Armağan, Beğendi Muhammed 2-2 Tolgahan (berabere, puan yok), Yaprak sarma Nilay 4-0 Tolga, Ayva tatlısı Enes 3-1 Ayşe",
-  "Düello puanları yemek başına +1 (21 Kasım emsali): Eyüp Can +1 (54 → 55), Bahar +1 (65 → 66), Nilay +1 (78 → 79), Enes +1 (47 → 48)",
-  "Mavi'de bu hafta kaybedilen tabak: Tolga 4, Bahar 3, Eyüp Can 2, Ayşe 2, Muhammed 1 (ortalama 2,4)",
-  "Bireysel dokunulmazlık: Bahar kazandı (Mavi) — 4. dokunulmazlığı, +3 puan (66 → 69)",
-  "Pota adayı: Muhammed (4. aday) — tüm takım arkadaşlarının oylarıyla; 5 hafta aradan sonra ilk potası (son adaylığı 7 Kasım)",
-  "Eleme potası: Tolgahan + Eyüp Can + Enes + Muhammed (dördü de erkek)"
- ],
- "pot": [
-  "Tolgahan Özden",
-  "Eyüp Can Güneş",
-  "Enes Vardar",
-  "Muhammed Yahya Haliloğlu"
- ],
- "source": "MK",
- "summary": "12 Aralık son takım oyunu (ev yemekleri, 4 misafir jüri): Kırmızı 11-9 kazandı — haftada durum 2-2. Yemekler: Pizza Eyüp Can 3-1 Armağan, Çorba Bahar 3-1 Armağan, Beğendi Muhammed 2-2 Tolgahan, Yaprak sarma Nilay 4-0 Tolga, Ayva tatlısı Enes 3-1 Ayşe. Bireysel dokunulmazlığı Bahar kazandı (4. dokunulmazlığı); potaya Muhammed girdi (4. aday, tüm takım arkadaşlarının oylarıyla, 5 hafta aradan sonra ilk potası). Pota: Tolgahan + Eyüp Can + Enes + Muhammed.",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Eyüp Can Güneş",
-   "Ayşe Nur İnal"
+  "id": "2026-12-14",
+  "immunity": null,
+  "notes": [
+   "19. hafta — sezonun son kaptanlığı: Ayşe kaptanlığı aldı (Türev Uludağ Şef'in tabağı, +1 puan, 47 → 48)",
+   "Ayşe, Kırmızı kaptan olarak Nilay'ı seçti (Nilay kaptanlık puanı almaz — sadece seçildi)",
+   "Takımlar 4-4: Mavi (Ayşe, Tolga, Bahar, Tolgahan), Kırmızı (Nilay, Muhammed, Armağan, Enes)",
+   "Kaptanlar düellosu (crêpe Suzette): Nilay kazandı, avantaj Kırmızı'da",
+   "Bu hafta eski yarışmacılar da gelecek",
+   "8 yarışmacı kaldı"
   ],
-  "red": [
-   "Enes Vardar",
-   "Armağan Kırant",
-   "Elif Nilay Özgen",
-   "Tolgahan Özden"
-  ]
+  "pot": [],
+  "source": "MK",
+  "summary": "14 Aralık kaptanlık gecesi (sezonun son kaptanlığı): Ayşe, Türev Uludağ Şef'in tabağıyla kaptanlığı aldı ve Kırmızı kaptan olarak Nilay'ı seçti. Mavi: Ayşe, Tolga, Bahar, Tolgahan. Kırmızı: Nilay, Muhammed, Armağan, Enes. Kaptanlar düellosunda (crêpe Suzette) Nilay kazandı, avantaj Kırmızı'da. Ayşe +1 puan (47 → 48).",
+  "teams": {
+   "blue": [
+    "Ayşe Nur İnal",
+    "Tolga Çakuş",
+    "Bahar Kaya",
+    "Tolgahan Özden"
+   ],
+   "red": [
+    "Elif Nilay Özgen",
+    "Muhammed Yahya Haliloğlu",
+    "Armağan Kırant",
+    "Enes Vardar"
+   ]
+  },
+  "title": "Son kaptanlık: Ayşe kaptan oldu, Nilay'ı Kırmızı kaptan seçti",
+  "week": "19. Hafta",
+  "weekday": "Pazartesi"
  },
- "title": "Son takım oyunu: Ev yemekleri — Kırmızı 11-9 kazandı",
- "week": "18. Hafta",
- "weekday": "Cumartesi"
-},
-{
- "candidates": [],
- "captainRedPoint": false,
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Enes Vardar"
- },
- "date": "11 Aralık 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Amuse-Bouche (Zeytin): Ayşe (Mavi) Enes'i (Kırmızı) yendi",
-   "name": "Amuse-Bouche (Zeytin)",
-   "winner": "Ayşe Nur İnal"
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Enes Vardar"
   },
-  {
-   "detail": "Salata (Avokado): Ayşe (Mavi) Tolgahan'ı (Kırmızı) yendi",
-   "name": "Salata (Avokado)",
-   "winner": "Ayşe Nur İnal"
-  },
-  {
-   "detail": "Soğuk Başlangıç (Karides): Nilay (Kırmızı) Bahar'ı (Mavi) yendi",
-   "name": "Soğuk Başlangıç (Karides)",
-   "winner": "Elif Nilay Özgen"
-  },
-  {
-   "detail": "Çorba (Kestane): Bahar + Ayşe (Mavi) Armağan'ı (Kırmızı) yendi",
-   "name": "Çorba (Kestane)",
-   "winner": "Bahar Kaya + Ayşe Nur İnal"
-  },
-  {
-   "detail": "Ara Sıcak (Ricotta): Eyüp Can (Mavi) Enes'i (Kırmızı) yendi",
-   "name": "Ara Sıcak (Ricotta)",
-   "winner": "Eyüp Can Güneş"
-  },
-  {
-   "detail": "Ana Yemek (Tavuk): Muhammed (Mavi) Tolgahan'ı (Kırmızı) yendi",
-   "name": "Ana Yemek (Tavuk)",
-   "winner": "Muhammed Yahya Haliloğlu"
-  },
-  {
-   "detail": "Tatlı (Orman Meyvesi): Tolga (Mavi) Armağan'ı (Kırmızı) yendi",
-   "name": "Tatlı (Orman Meyvesi)",
-   "winner": "Tolga Çakuş"
-  }
- ],
- "id": "2026-12-11",
- "immunity": {
-  "detail": "Bireysel dokunulmazlık: Armağan kazandı (Kırmızı)",
-  "name": "Bireysel dokunulmazlık",
-  "winner": "Armağan Kırant"
- },
- "notes": [
-  "18. hafta 3. takım oyunu: Gala menüsü — Mavi 6-1 kazandı (haftada durum 2-1 Mavi lehine)",
-  "Düello sonuçları (MK): Amuse-Bouche (Zeytin) Ayşe>Enes, Salata (Avokado) Ayşe>Tolgahan, Soğuk Başlangıç (Karides) Nilay>Bahar, Çorba (Kestane) Bahar+Ayşe>Armağan, Ara Sıcak (Ricotta) Eyüp Can>Enes, Ana Yemek (Tavuk) Muhammed>Tolgahan, Tatlı (Orman Meyvesi) Tolga>Armağan",
-  "Ayşe 3 düello kazandı (+3, 44 → 47); Muhammed +1 (85 → 86); Nilay +1 (77 → 78); Tolga +1 (66 → 67); Bahar +1 (64 → 65); Eyüp Can +1 (53 → 54)",
-  "Bireysel dokunulmazlık: Armağan kazandı (Kırmızı) — 8. dokunulmazlığı, +3 puan (77 → 80)",
-  "Pota adayı: Enes (3. aday) — pota: Tolgahan + Eyüp Can + Enes",
-  "Enes takım oyunu sırasında Tolgahan ile kavga etti (MK)",
-  "Yarın son takım oyunu: ev yemekleri (MK)"
- ],
- "pot": [
-  "Tolgahan Özden",
-  "Eyüp Can Güneş",
-  "Enes Vardar"
- ],
- "source": "MK",
- "summary": "11 Aralık 3. takım oyunu (gala menüsü): Mavi 6-1 kazandı — haftada durum 2-1. Düellolar: Ayşe>Enes (Amuse-Bouche (Zeytin)), Ayşe>Tolgahan (Salata (Avokado)), Nilay>Bahar (Soğuk Başlangıç (Karides)), Bahar+Ayşe>Armağan (Çorba (Kestane)), Eyüp Can>Enes (Ara Sıcak (Ricotta)), Muhammed>Tolgahan (Ana Yemek (Tavuk)), Tolga>Armağan (Tatlı (Orman Meyvesi)). Bireysel dokunulmazlığı Armağan kazandı (8. dokunulmazlığı); potaya Enes girdi (3. aday). Pota: Tolgahan + Eyüp Can + Enes.",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Eyüp Can Güneş",
-   "Ayşe Nur İnal"
+  "date": "13 Aralık 2026",
+  "eliminated": "Eyüp Can Güneş",
+  "games": [
+   {
+    "detail": "1. tur: Tolgahan 21, Muhammed 19, Eyüp Can 18, Enes 17. 2. tur: Somer Şef'in Kapadokya tabağı — Enes 22,5, Muhammed 17,5, Tolgahan 16,5, Eyüp Can 14,5. Toplam: Enes 39,5, Tolgahan 37,5, Muhammed 36,5, Eyüp Can 32,5. Eyüp Can elendi (4 puan fark).",
+    "name": "Eleme gecesi",
+    "winner": null
+   }
   ],
-  "red": [
-   "Enes Vardar",
-   "Armağan Kırant",
-   "Elif Nilay Özgen",
-   "Tolgahan Özden"
-  ]
- },
- "title": "3. takım oyunu: Gala menüsü — Mavi 6-1 kazandı",
- "week": "18. Hafta",
- "weekday": "Cuma"
-},
-{
- "candidates": [
-  "Eyüp Can Güneş"
- ],
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Enes Vardar"
- },
- "captainRedPoint": false,
- "date": "9 Aralık 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Paça çorbası: Enes (Kırmızı) Tolga'yı (Mavi) yendi",
-   "name": "Paça çorbası",
-   "winner": "Enes Vardar"
-  },
-  {
-   "detail": "Koç yumurtası: Armağan (Kırmızı) Bahar + Muhammed'i (Mavi) yendi",
-   "name": "Koç yumurtası",
-   "winner": "Armağan Kırant"
-  },
-  {
-   "detail": "Beyinli kebab: Nilay (Kırmızı) Ayşe'yi (Mavi) yendi",
-   "name": "Beyinli kebab",
-   "winner": "Elif Nilay Özgen"
-  },
-  {
-   "detail": "Panino Al Lampredotto (şırdan): Armağan (Kırmızı) Eyüp Can + Tolga'yı (Mavi) yendi",
-   "name": "Panino Al Lampredotto (şırdan)",
-   "winner": "Armağan Kırant"
-  },
-  {
-   "detail": "Kuurdak: Muhammed (Mavi) Tolgahan'ı (Kırmızı) yendi",
-   "name": "Kuurdak",
-   "winner": "Muhammed Yahya Haliloğlu"
-  },
-  {
-   "detail": "Cartlak kebabı: Eyüp Can (Mavi) Nilay + Enes'i (Kırmızı) yendi",
-   "name": "Cartlak kebabı",
-   "winner": "Eyüp Can Güneş"
-  },
-  {
-   "detail": "Nohutlu işkembe: Bahar (Mavi) Enes'i (Kırmızı) yendi",
-   "name": "Nohutlu işkembe",
-   "winner": "Bahar Kaya"
-  }
- ],
- "id": "2026-12-09",
- "immunity": {
-  "detail": "Bireysel dokunulmazlık: Ayşe kazandı (Mavi, acı biber)",
-  "name": "Bireysel dokunulmazlık",
-  "winner": "Ayşe Nur İnal"
- },
- "notes": [
-  "18. hafta 2. takım oyunu: Sakatat yemekleri — Kırmızı 4-3 kazandı (haftada durum 1-1)",
-  "Düello sonuçları (MK): Paça çorbası Enes>Tolga, Koç yumurtası Armağan>Bahar+Muhammed, Beyinli kebab Nilay>Ayşe, Panino Al Lampredotto (şırdan) Armağan>Eyüp Can+Tolga, Kuurdak Muhammed>Tolgahan, Cartlak kebabı Eyüp Can>Nilay+Enes, Nohutlu işkembe Bahar>Enes",
-  "Armağan 2 düello kazandı (+2, 75 → 77); Nilay +1 (76 → 77); Muhammed +1 (84 → 85); Bahar +1 (63 → 64); Eyüp Can +1 (52 → 53); Enes +1 (46 → 47)",
-  "Bireysel dokunulmazlık: Ayşe kazandı (Mavi, acı biber) — 4. dokunulmazlığı, +3 puan (41 → 44)",
-  "Pota adayı: Eyüp Can (2. aday) — pota: Tolgahan + Eyüp Can",
-  "DÜZELTME (MK 9 Ara 17:33): 4. yemek 'Panino Al Lampredotto (şırdan)' — Mavi tarafı Eyüp Can + Tolga (yalnız Tolga değil); Armağan kazandı. Puanlar değişmedi (Eyüp Can 1-1, Tolga 0-2, Armağan 2-0)"
- ],
- "pot": [
-  "Tolgahan Özden",
-  "Eyüp Can Güneş"
- ],
- "source": "MK",
- "summary": "9 Aralık 2. takım oyunu (sakatat yemekleri): Kırmızı 4-3 kazandı — haftada durum 1-1. Düellolar: Enes>Tolga (Paça çorbası), Armağan>Bahar+Muhammed (Koç yumurtası), Nilay>Ayşe (Beyinli kebab), Armağan>Eyüp Can+Tolga (Panino Al Lampredotto (şırdan)), Muhammed>Tolgahan (Kuurdak), Eyüp Can>Nilay+Enes (Cartlak kebabı), Bahar>Enes (Nohutlu işkembe).",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Eyüp Can Güneş",
-   "Ayşe Nur İnal"
+  "id": "2026-12-13",
+  "immunity": null,
+  "notes": [
+   "Eleme gecesi: Eyüp Can elendi (toplam 32,5; Muhammed'in 4 puan gerisinde)",
+   "1. tur: Tolgahan 21, Muhammed 19, Eyüp Can 18, Enes 17 — Enes sonuncuydu",
+   "2. tur (Somer Şef'in Kapadokya tabağı): Enes 22,5, Muhammed 17,5, Tolgahan 16,5, Eyüp Can 14,5 — Enes geceyi birinci bitirdi (39,5)",
+   "Mehmet Şef 8/8 tabakta en düşük (veya en düşükle eşit) puanı verdi",
+   "Model: Tolgahan %36 ve Enes %29 potada kaldı; Eyüp Can %23 ile elendi, lider Muhammed %12 ile 36,5 puanla kurtuldu",
+   "8 yarışmacı kaldı"
   ],
-  "red": [
-   "Enes Vardar",
-   "Armağan Kırant",
-   "Elif Nilay Özgen",
-   "Tolgahan Özden"
-  ]
- },
- "title": "2. takım oyunu: Sakatat yemekleri — Kırmızı 4-3 kazandı",
- "week": "18. Hafta",
- "weekday": "Çarşamba"
-},
-{
- "candidates": [
-  "Tolgahan Özden"
- ],
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Enes Vardar"
- },
- "captainRedPoint": false,
- "date": "8 Aralık 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Lutelisca: Bahar (Mavi) Enes'i (Kırmızı) yendi",
-   "name": "Lutelisca",
-   "winner": "Bahar Kaya"
-  },
-  {
-   "detail": "Simiti poğaçacı: Tolga (Mavi) Armağan'ı (Kırmızı) yendi",
-   "name": "Simiti poğaçacı",
-   "winner": "Tolga Çakuş"
-  },
-  {
-   "detail": "Kaçamak: Nilay (Kırmızı) Bahar'ı (Mavi) yendi",
-   "name": "Kaçamak",
-   "winner": "Elif Nilay Özgen"
-  },
-  {
-   "detail": "Misoriz: Ayşe (Mavi) Nilay'ı (Kırmızı) yendi",
-   "name": "Misoriz",
-   "winner": "Ayşe Nur İnal"
-  },
-  {
-   "detail": "Pijecavica: Muhammed (Mavi) Tolgahan'ı (Kırmızı) yendi",
-   "name": "Pijecavica",
-   "winner": "Muhammed Yahya Haliloğlu"
-  },
-  {
-   "detail": "Türli tava: Enes (Kırmızı) Eyüp Can'ı (Mavi) yendi",
-   "name": "Türli tava",
-   "winner": "Enes Vardar"
-  },
-  {
-   "detail": "Kaymacina: Armağan (Kırmızı) Tolga'yı (Mavi) yendi",
-   "name": "Kaymacina",
-   "winner": "Armağan Kırant"
-  }
- ],
- "id": "2026-12-08",
- "immunity": {
-  "detail": "Bireysel dokunulmazlık: Nilay kazandı (Kırmızı)",
-  "name": "Bireysel dokunulmazlık",
-  "winner": "Elif Nilay Özgen"
- },
- "notes": [
-  "18. hafta 1. takım oyunu: Balkan yemekleri — Mavi 4-3 kazandı",
-  "Düello sonuçları (MK): Lutelisca Bahar>Enes, Simiti poğaçacı Tolga>Armağan, Kaçamak Nilay>Bahar, Misoriz Ayşe>Nilay, Pijecavica Muhammed>Tolgahan, Türli tava Enes>Eyüp Can, Kaymacina Armağan>Tolga",
-  "Bahar, Nilay, Tolga, Armağan, Enes 2'şer tabak yaptı (1 galibiyet + 1 mağlubiyet)",
-  "Bireysel dokunulmazlık: Nilay kazandı (Kırmızı) — 9. dokunulmazlığı, +3 puan (73 → 76)",
-  "Tolgahan: 'Yardım ettiğim her yemeğe el kaldırsam 3'te 2 olurdu'",
-  "Pota adayı: Tolgahan (1. aday) — tüm arkadaşlarının oyuyla potada (oybirliği)",
-  "Mavi 4-3 kazandığı için Kırmızı dokunulmazlık oyunu oynadı",
-  "Yarın (9 Aralık): sakatatlar"
- ],
- "pot": [
-  "Tolgahan Özden"
- ],
- "source": "MK",
- "summary": "8 Aralık 1. takım oyunu (Balkan yemekleri): Mavi 4-3 kazandı. Düellolar: Bahar>Enes (Lutelisca), Tolga>Armağan (Simiti poğaçacı), Nilay>Bahar (Kaçamak), Ayşe>Nilay (Misoriz), Muhammed>Tolgahan (Pijecavica), Enes>Eyüp Can (Türli tava), Armağan>Tolga (Kaymacina).",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Eyüp Can Güneş",
-   "Ayşe Nur İnal"
-  ],
-  "red": [
-   "Enes Vardar",
-   "Armağan Kırant",
-   "Elif Nilay Özgen",
-   "Tolgahan Özden"
-  ]
- },
- "title": "1. takım oyunu: Balkan yemekleri — Mavi 4-3 kazandı",
- "week": "18. Hafta",
- "weekday": "Salı"
-},
-{
- "candidates": [
-  "Enes Vardar"
- ],
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Enes Vardar"
- },
- "captainRedPoint": false,
- "date": "7 Aralık 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Kaptanlık oyunu (baklava hamurlu levrek): Tolga kazandı → Mavi kaptan. Tolga, Kırmızı kaptan olarak Enes'i seçti.",
-   "name": "Kaptanlık oyunu",
-   "winner": "Tolga Çakuş"
-  }
- ],
- "id": "2026-12-07",
- "immunity": null,
- "notes": [
-  "18. hafta kaptanlık gecesi: Tolga kaptanlığı aldı (baklava hamurlu levrek, +1 puan, 64 → 65)",
-  "Tolga, Kırmızı kaptan olarak Enes'i seçti (Enes kaptanlık puanı almaz — sadece seçildi)",
-  "Takımlar: Mavi 5 kişi (Tolga, Muhammed, Bahar, Eyüp Can, Ayşe), Kırmızı 4 kişi (Enes, Armağan, Nilay, Tolgahan)",
-  "9 yarışmacı kaldı"
- ],
- "pot": [],
- "source": "MK",
- "summary": "7 Aralık kaptanlık gecesi: Tolga kaptanlığı aldı (baklava hamurlu levrek) ve Kırmızı kaptan olarak Enes'i seçti. Mavi: Tolga, Muhammed, Bahar, Eyüp Can, Ayşe. Kırmızı: Enes, Armağan, Nilay, Tolgahan. Tolga +1 puan (64 → 65).",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Eyüp Can Güneş",
-   "Ayşe Nur İnal"
-  ],
-  "red": [
-   "Enes Vardar",
-   "Armağan Kırant",
-   "Elif Nilay Özgen",
-   "Tolgahan Özden"
-  ]
- },
- "title": "Kaptanlık gecesi: Tolga kaptan oldu, Enes'i Kırmızı kaptan seçti",
- "week": "18. Hafta",
- "weekday": "Pazartesi"
-},
-{
- "candidates": [],
- "captains": {
-  "blue": "Armağan Kırant",
-  "red": "Burçin Oğuz"
- },
- "captainRedPoint": false,
- "date": "6 Aralık 2026",
- "eliminated": "Burçin Oğuz",
- "games": [
-  {
-   "detail": "1. tur: Portakal — Tolga 21, Ayşe 20,5, Nilay 19, Burçin 19. 2. tur: Danilo Şef'in balık yemeği 'Topraktan Denize' — Tolga 22, Nilay 20, Ayşe 18, Burçin 11,5. Toplam: Tolga 43, Nilay 39, Ayşe 38,5, Burçin 30,5. Burçin elendi (8 puan fark).",
-   "name": "Eleme gecesi",
-   "winner": null
-  }
- ],
- "id": "2026-12-06",
- "immunity": null,
- "notes": [
-  "Eleme gecesi: Burçin elendi (toplam 30,5; Ayşe'nin 8 puan gerisinde — en büyük eleme farkı)",
-  "1. tur (Portakal): Tolga 21, Ayşe 20,5, Nilay 19, Burçin 19",
-  "2. tur (Topraktan Denize): Tolga 22, Nilay 20, Ayşe 18, Burçin 11,5 — Burçin 2. turda çöktü",
-  "Mehmet Şef 8/8 tabakta en düşük puanı verdi (4 eleme gecesinde 32/32)",
-  "Model doğru çıktı: Burçin %32 ile en yüksek eleme olasılığına sahipti (v2, balık ayarlı)",
-  "9 yarışmacı kaldı"
- ],
- "pot": [
-  "Ayşe Nur İnal",
-  "Tolga Çakuş",
-  "Elif Nilay Özgen",
-  "Burçin Oğuz"
- ],
- "source": "MK",
- "summary": "6 Aralık eleme gecesi: Burçin elendi (toplam 30,5). 1. tur Portakal: Tolga 21, Ayşe 20,5, Nilay 19, Burçin 19. 2. tur Danilo Şef'in balık yemeği 'Topraktan Denize': Tolga 22, Nilay 20, Ayşe 18, Burçin 11,5. Toplam: Tolga 43, Nilay 39, Ayşe 38,5, Burçin 30,5 — Burçin 8 puan farkla elendi. 9 yarışmacı kaldı.",
- "teams": {
-  "blue": [
-   "Armağan Kırant",
-   "Muhammed Yahya Haliloğlu",
-   "Elif Nilay Özgen",
-   "Tolga Çakuş",
-   "Bahar Kaya"
-  ],
-  "red": [
-   "Burçin Oğuz",
-   "Ayşe Nur İnal",
-   "Eyüp Can Güneş",
+  "pot": [
    "Tolgahan Özden",
-   "Enes Vardar"
-  ]
- },
- "title": "Eleme gecesi: Burçin elendi (30,5), Tolga geceyi birinci bitirdi (43)",
- "week": "17. Hafta",
- "weekday": "Pazar"
-},
-{
- "candidates": [
-  "Burçin Oğuz"
- ],
- "captains": {
-  "blue": "Armağan Kırant",
-  "red": "Burçin Oğuz"
- },
- "captainRedPoint": false,
- "date": "5 Aralık 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Eski oyuncular jüri oldu (4 çift): Emre & Furkan 3-2, Ayaz & Alican 3-2, Pelin & Azize 2-3, Eylül & Akın 3-2. Toplam Mavi 11 — Kırmızı 9, Mavi kazandı",
-   "name": "Takım oyunu",
-   "winner": "Mavi takım"
+   "Eyüp Can Güneş",
+   "Enes Vardar",
+   "Muhammed Yahya Haliloğlu"
+  ],
+  "source": "MK",
+  "summary": "13 Aralık eleme gecesi: Eyüp Can elendi (toplam 32,5). 1. tur: Tolgahan 21, Muhammed 19, Eyüp Can 18, Enes 17. 2. tur Somer Şef'in Kapadokya tabağı: Enes 22,5, Muhammed 17,5, Tolgahan 16,5, Eyüp Can 14,5. Toplam: Enes 39,5, Tolgahan 37,5, Muhammed 36,5, Eyüp Can 32,5 — 1. tur sonuncusu Enes geceyi birinci bitirdi, Eyüp Can 4 puan farkla elendi. 8 yarışmacı kaldı.",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Eyüp Can Güneş",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Enes Vardar",
+    "Armağan Kırant",
+    "Elif Nilay Özgen",
+    "Tolgahan Özden"
+   ]
   },
-  {
-   "detail": "Kaybeden Kırmızı takımda bireysel dokunulmazlığı Tolgahan kazandı (8. dokunulmazlığı). Yemeğin adı bilinmiyor.",
+  "title": "Eleme gecesi: Eyüp Can elendi (32,5), Enes geceyi birinci bitirdi (39,5)",
+  "week": "18. Hafta",
+  "weekday": "Pazar"
+ },
+ {
+  "candidates": [
+   "Muhammed Yahya Haliloğlu"
+  ],
+  "captainRedPoint": false,
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Enes Vardar"
+  },
+  "date": "12 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Pizza: Eyüp Can (Mavi) Armağan'ı (Kırmızı) 3-1 yendi (jüri seçimleri)",
+    "name": "Pizza",
+    "winner": "Eyüp Can Güneş"
+   },
+   {
+    "detail": "Çorba: Bahar (Mavi) Armağan'ı (Kırmızı) 3-1 yendi (jüri seçimleri)",
+    "name": "Çorba",
+    "winner": "Bahar Kaya"
+   },
+   {
+    "detail": "Beğendi: Muhammed (Mavi) ile Tolgahan (Kırmızı) 2-2 berabere kaldı (jüri seçimleri)",
+    "name": "Beğendi",
+    "winner": null
+   },
+   {
+    "detail": "Yaprak sarma: Nilay (Kırmızı) Tolga'yı (Mavi) 4-0 yendi (jüri seçimleri)",
+    "name": "Yaprak sarma",
+    "winner": "Elif Nilay Özgen"
+   },
+   {
+    "detail": "Ayva tatlısı: Enes (Kırmızı) Ayşe'yi (Mavi) 3-1 yendi (jüri seçimleri)",
+    "name": "Ayva tatlısı",
+    "winner": "Enes Vardar"
+   }
+  ],
+  "id": "2026-12-12",
+  "immunity": {
+   "detail": "Bireysel dokunulmazlık: Bahar kazandı (Mavi)",
+   "name": "Bireysel dokunulmazlık",
+   "winner": "Bahar Kaya"
+  },
+  "notes": [
+   "18. hafta son takım oyunu: Ev yemekleri, 4 misafir jüri (Derya, Erdal, Onur, Pelin) 5 yemeği değerlendirdi — Kırmızı 11-9 kazandı (haftada durum 2-2)",
+   "Jüri seçimleri (MK): Derya Kırmızı 3-2, Erdal Kırmızı 5-0, Onur Mavi 4-1, Pelin Mavi 3-2",
+   "Yemek sonuçları: Pizza Eyüp Can 3-1 Armağan, Çorba Bahar 3-1 Armağan, Beğendi Muhammed 2-2 Tolgahan (berabere, puan yok), Yaprak sarma Nilay 4-0 Tolga, Ayva tatlısı Enes 3-1 Ayşe",
+   "Düello puanları yemek başına +1 (21 Kasım emsali): Eyüp Can +1 (54 → 55), Bahar +1 (65 → 66), Nilay +1 (78 → 79), Enes +1 (47 → 48)",
+   "Mavi'de bu hafta kaybedilen tabak: Tolga 4, Bahar 3, Eyüp Can 2, Ayşe 2, Muhammed 1 (ortalama 2,4)",
+   "Bireysel dokunulmazlık: Bahar kazandı (Mavi) — 4. dokunulmazlığı, +3 puan (66 → 69)",
+   "Pota adayı: Muhammed (4. aday) — tüm takım arkadaşlarının oylarıyla; 5 hafta aradan sonra ilk potası (son adaylığı 7 Kasım)",
+   "Eleme potası: Tolgahan + Eyüp Can + Enes + Muhammed (dördü de erkek)"
+  ],
+  "pot": [
+   "Tolgahan Özden",
+   "Eyüp Can Güneş",
+   "Enes Vardar",
+   "Muhammed Yahya Haliloğlu"
+  ],
+  "source": "MK",
+  "summary": "12 Aralık son takım oyunu (ev yemekleri, 4 misafir jüri): Kırmızı 11-9 kazandı — haftada durum 2-2. Yemekler: Pizza Eyüp Can 3-1 Armağan, Çorba Bahar 3-1 Armağan, Beğendi Muhammed 2-2 Tolgahan, Yaprak sarma Nilay 4-0 Tolga, Ayva tatlısı Enes 3-1 Ayşe. Bireysel dokunulmazlığı Bahar kazandı (4. dokunulmazlığı); potaya Muhammed girdi (4. aday, tüm takım arkadaşlarının oylarıyla, 5 hafta aradan sonra ilk potası). Pota: Tolgahan + Eyüp Can + Enes + Muhammed.",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Eyüp Can Güneş",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Enes Vardar",
+    "Armağan Kırant",
+    "Elif Nilay Özgen",
+    "Tolgahan Özden"
+   ]
+  },
+  "title": "Son takım oyunu: Ev yemekleri — Kırmızı 11-9 kazandı",
+  "week": "18. Hafta",
+  "weekday": "Cumartesi"
+ },
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Enes Vardar"
+  },
+  "date": "11 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Amuse-Bouche (Zeytin): Ayşe (Mavi) Enes'i (Kırmızı) yendi",
+    "name": "Amuse-Bouche (Zeytin)",
+    "winner": "Ayşe Nur İnal"
+   },
+   {
+    "detail": "Salata (Avokado): Ayşe (Mavi) Tolgahan'ı (Kırmızı) yendi",
+    "name": "Salata (Avokado)",
+    "winner": "Ayşe Nur İnal"
+   },
+   {
+    "detail": "Soğuk Başlangıç (Karides): Nilay (Kırmızı) Bahar'ı (Mavi) yendi",
+    "name": "Soğuk Başlangıç (Karides)",
+    "winner": "Elif Nilay Özgen"
+   },
+   {
+    "detail": "Çorba (Kestane): Bahar + Ayşe (Mavi) Armağan'ı (Kırmızı) yendi",
+    "name": "Çorba (Kestane)",
+    "winner": "Bahar Kaya + Ayşe Nur İnal"
+   },
+   {
+    "detail": "Ara Sıcak (Ricotta): Eyüp Can (Mavi) Enes'i (Kırmızı) yendi",
+    "name": "Ara Sıcak (Ricotta)",
+    "winner": "Eyüp Can Güneş"
+   },
+   {
+    "detail": "Ana Yemek (Tavuk): Muhammed (Mavi) Tolgahan'ı (Kırmızı) yendi",
+    "name": "Ana Yemek (Tavuk)",
+    "winner": "Muhammed Yahya Haliloğlu"
+   },
+   {
+    "detail": "Tatlı (Orman Meyvesi): Tolga (Mavi) Armağan'ı (Kırmızı) yendi",
+    "name": "Tatlı (Orman Meyvesi)",
+    "winner": "Tolga Çakuş"
+   }
+  ],
+  "id": "2026-12-11",
+  "immunity": {
+   "detail": "Bireysel dokunulmazlık: Armağan kazandı (Kırmızı)",
+   "name": "Bireysel dokunulmazlık",
+   "winner": "Armağan Kırant"
+  },
+  "notes": [
+   "18. hafta 3. takım oyunu: Gala menüsü — Mavi 6-1 kazandı (haftada durum 2-1 Mavi lehine)",
+   "Düello sonuçları (MK): Amuse-Bouche (Zeytin) Ayşe>Enes, Salata (Avokado) Ayşe>Tolgahan, Soğuk Başlangıç (Karides) Nilay>Bahar, Çorba (Kestane) Bahar+Ayşe>Armağan, Ara Sıcak (Ricotta) Eyüp Can>Enes, Ana Yemek (Tavuk) Muhammed>Tolgahan, Tatlı (Orman Meyvesi) Tolga>Armağan",
+   "Ayşe 3 düello kazandı (+3, 44 → 47); Muhammed +1 (85 → 86); Nilay +1 (77 → 78); Tolga +1 (66 → 67); Bahar +1 (64 → 65); Eyüp Can +1 (53 → 54)",
+   "Bireysel dokunulmazlık: Armağan kazandı (Kırmızı) — 8. dokunulmazlığı, +3 puan (77 → 80)",
+   "Pota adayı: Enes (3. aday) — pota: Tolgahan + Eyüp Can + Enes",
+   "Enes takım oyunu sırasında Tolgahan ile kavga etti (MK)",
+   "Yarın son takım oyunu: ev yemekleri (MK)"
+  ],
+  "pot": [
+   "Tolgahan Özden",
+   "Eyüp Can Güneş",
+   "Enes Vardar"
+  ],
+  "source": "MK",
+  "summary": "11 Aralık 3. takım oyunu (gala menüsü): Mavi 6-1 kazandı — haftada durum 2-1. Düellolar: Ayşe>Enes (Amuse-Bouche (Zeytin)), Ayşe>Tolgahan (Salata (Avokado)), Nilay>Bahar (Soğuk Başlangıç (Karides)), Bahar+Ayşe>Armağan (Çorba (Kestane)), Eyüp Can>Enes (Ara Sıcak (Ricotta)), Muhammed>Tolgahan (Ana Yemek (Tavuk)), Tolga>Armağan (Tatlı (Orman Meyvesi)). Bireysel dokunulmazlığı Armağan kazandı (8. dokunulmazlığı); potaya Enes girdi (3. aday). Pota: Tolgahan + Eyüp Can + Enes.",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Eyüp Can Güneş",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Enes Vardar",
+    "Armağan Kırant",
+    "Elif Nilay Özgen",
+    "Tolgahan Özden"
+   ]
+  },
+  "title": "3. takım oyunu: Gala menüsü — Mavi 6-1 kazandı",
+  "week": "18. Hafta",
+  "weekday": "Cuma"
+ },
+ {
+  "candidates": [
+   "Eyüp Can Güneş"
+  ],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Enes Vardar"
+  },
+  "captainRedPoint": false,
+  "date": "9 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Paça çorbası: Enes (Kırmızı) Tolga'yı (Mavi) yendi",
+    "name": "Paça çorbası",
+    "winner": "Enes Vardar"
+   },
+   {
+    "detail": "Koç yumurtası: Armağan (Kırmızı) Bahar + Muhammed'i (Mavi) yendi",
+    "name": "Koç yumurtası",
+    "winner": "Armağan Kırant"
+   },
+   {
+    "detail": "Beyinli kebab: Nilay (Kırmızı) Ayşe'yi (Mavi) yendi",
+    "name": "Beyinli kebab",
+    "winner": "Elif Nilay Özgen"
+   },
+   {
+    "detail": "Panino Al Lampredotto (şırdan): Armağan (Kırmızı) Eyüp Can + Tolga'yı (Mavi) yendi",
+    "name": "Panino Al Lampredotto (şırdan)",
+    "winner": "Armağan Kırant"
+   },
+   {
+    "detail": "Kuurdak: Muhammed (Mavi) Tolgahan'ı (Kırmızı) yendi",
+    "name": "Kuurdak",
+    "winner": "Muhammed Yahya Haliloğlu"
+   },
+   {
+    "detail": "Cartlak kebabı: Eyüp Can (Mavi) Nilay + Enes'i (Kırmızı) yendi",
+    "name": "Cartlak kebabı",
+    "winner": "Eyüp Can Güneş"
+   },
+   {
+    "detail": "Nohutlu işkembe: Bahar (Mavi) Enes'i (Kırmızı) yendi",
+    "name": "Nohutlu işkembe",
+    "winner": "Bahar Kaya"
+   }
+  ],
+  "id": "2026-12-09",
+  "immunity": {
+   "detail": "Bireysel dokunulmazlık: Ayşe kazandı (Mavi, acı biber)",
+   "name": "Bireysel dokunulmazlık",
+   "winner": "Ayşe Nur İnal"
+  },
+  "notes": [
+   "18. hafta 2. takım oyunu: Sakatat yemekleri — Kırmızı 4-3 kazandı (haftada durum 1-1)",
+   "Düello sonuçları (MK): Paça çorbası Enes>Tolga, Koç yumurtası Armağan>Bahar+Muhammed, Beyinli kebab Nilay>Ayşe, Panino Al Lampredotto (şırdan) Armağan>Eyüp Can+Tolga, Kuurdak Muhammed>Tolgahan, Cartlak kebabı Eyüp Can>Nilay+Enes, Nohutlu işkembe Bahar>Enes",
+   "Armağan 2 düello kazandı (+2, 75 → 77); Nilay +1 (76 → 77); Muhammed +1 (84 → 85); Bahar +1 (63 → 64); Eyüp Can +1 (52 → 53); Enes +1 (46 → 47)",
+   "Bireysel dokunulmazlık: Ayşe kazandı (Mavi, acı biber) — 4. dokunulmazlığı, +3 puan (41 → 44)",
+   "Pota adayı: Eyüp Can (2. aday) — pota: Tolgahan + Eyüp Can",
+   "DÜZELTME (MK 9 Ara 17:33): 4. yemek 'Panino Al Lampredotto (şırdan)' — Mavi tarafı Eyüp Can + Tolga (yalnız Tolga değil); Armağan kazandı. Puanlar değişmedi (Eyüp Can 1-1, Tolga 0-2, Armağan 2-0)"
+  ],
+  "pot": [
+   "Tolgahan Özden",
+   "Eyüp Can Güneş"
+  ],
+  "source": "MK",
+  "summary": "9 Aralık 2. takım oyunu (sakatat yemekleri): Kırmızı 4-3 kazandı — haftada durum 1-1. Düellolar: Enes>Tolga (Paça çorbası), Armağan>Bahar+Muhammed (Koç yumurtası), Nilay>Ayşe (Beyinli kebab), Armağan>Eyüp Can+Tolga (Panino Al Lampredotto (şırdan)), Muhammed>Tolgahan (Kuurdak), Eyüp Can>Nilay+Enes (Cartlak kebabı), Bahar>Enes (Nohutlu işkembe).",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Eyüp Can Güneş",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Enes Vardar",
+    "Armağan Kırant",
+    "Elif Nilay Özgen",
+    "Tolgahan Özden"
+   ]
+  },
+  "title": "2. takım oyunu: Sakatat yemekleri — Kırmızı 4-3 kazandı",
+  "week": "18. Hafta",
+  "weekday": "Çarşamba"
+ },
+ {
+  "candidates": [
+   "Tolgahan Özden"
+  ],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Enes Vardar"
+  },
+  "captainRedPoint": false,
+  "date": "8 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Lutelisca: Bahar (Mavi) Enes'i (Kırmızı) yendi",
+    "name": "Lutelisca",
+    "winner": "Bahar Kaya"
+   },
+   {
+    "detail": "Simiti poğaçacı: Tolga (Mavi) Armağan'ı (Kırmızı) yendi",
+    "name": "Simiti poğaçacı",
+    "winner": "Tolga Çakuş"
+   },
+   {
+    "detail": "Kaçamak: Nilay (Kırmızı) Bahar'ı (Mavi) yendi",
+    "name": "Kaçamak",
+    "winner": "Elif Nilay Özgen"
+   },
+   {
+    "detail": "Misoriz: Ayşe (Mavi) Nilay'ı (Kırmızı) yendi",
+    "name": "Misoriz",
+    "winner": "Ayşe Nur İnal"
+   },
+   {
+    "detail": "Pijecavica: Muhammed (Mavi) Tolgahan'ı (Kırmızı) yendi",
+    "name": "Pijecavica",
+    "winner": "Muhammed Yahya Haliloğlu"
+   },
+   {
+    "detail": "Türli tava: Enes (Kırmızı) Eyüp Can'ı (Mavi) yendi",
+    "name": "Türli tava",
+    "winner": "Enes Vardar"
+   },
+   {
+    "detail": "Kaymacina: Armağan (Kırmızı) Tolga'yı (Mavi) yendi",
+    "name": "Kaymacina",
+    "winner": "Armağan Kırant"
+   }
+  ],
+  "id": "2026-12-08",
+  "immunity": {
+   "detail": "Bireysel dokunulmazlık: Nilay kazandı (Kırmızı)",
+   "name": "Bireysel dokunulmazlık",
+   "winner": "Elif Nilay Özgen"
+  },
+  "notes": [
+   "18. hafta 1. takım oyunu: Balkan yemekleri — Mavi 4-3 kazandı",
+   "Düello sonuçları (MK): Lutelisca Bahar>Enes, Simiti poğaçacı Tolga>Armağan, Kaçamak Nilay>Bahar, Misoriz Ayşe>Nilay, Pijecavica Muhammed>Tolgahan, Türli tava Enes>Eyüp Can, Kaymacina Armağan>Tolga",
+   "Bahar, Nilay, Tolga, Armağan, Enes 2'şer tabak yaptı (1 galibiyet + 1 mağlubiyet)",
+   "Bireysel dokunulmazlık: Nilay kazandı (Kırmızı) — 9. dokunulmazlığı, +3 puan (73 → 76)",
+   "Tolgahan: 'Yardım ettiğim her yemeğe el kaldırsam 3'te 2 olurdu'",
+   "Pota adayı: Tolgahan (1. aday) — tüm arkadaşlarının oyuyla potada (oybirliği)",
+   "Mavi 4-3 kazandığı için Kırmızı dokunulmazlık oyunu oynadı",
+   "Yarın (9 Aralık): sakatatlar"
+  ],
+  "pot": [
+   "Tolgahan Özden"
+  ],
+  "source": "MK",
+  "summary": "8 Aralık 1. takım oyunu (Balkan yemekleri): Mavi 4-3 kazandı. Düellolar: Bahar>Enes (Lutelisca), Tolga>Armağan (Simiti poğaçacı), Nilay>Bahar (Kaçamak), Ayşe>Nilay (Misoriz), Muhammed>Tolgahan (Pijecavica), Enes>Eyüp Can (Türli tava), Armağan>Tolga (Kaymacina).",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Eyüp Can Güneş",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Enes Vardar",
+    "Armağan Kırant",
+    "Elif Nilay Özgen",
+    "Tolgahan Özden"
+   ]
+  },
+  "title": "1. takım oyunu: Balkan yemekleri — Mavi 4-3 kazandı",
+  "week": "18. Hafta",
+  "weekday": "Salı"
+ },
+ {
+  "candidates": [
+   "Enes Vardar"
+  ],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Enes Vardar"
+  },
+  "captainRedPoint": false,
+  "date": "7 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Kaptanlık oyunu (baklava hamurlu levrek): Tolga kazandı → Mavi kaptan. Tolga, Kırmızı kaptan olarak Enes'i seçti.",
+    "name": "Kaptanlık oyunu",
+    "winner": "Tolga Çakuş"
+   }
+  ],
+  "id": "2026-12-07",
+  "immunity": null,
+  "notes": [
+   "18. hafta kaptanlık gecesi: Tolga kaptanlığı aldı (baklava hamurlu levrek, +1 puan, 64 → 65)",
+   "Tolga, Kırmızı kaptan olarak Enes'i seçti (Enes kaptanlık puanı almaz — sadece seçildi)",
+   "Takımlar: Mavi 5 kişi (Tolga, Muhammed, Bahar, Eyüp Can, Ayşe), Kırmızı 4 kişi (Enes, Armağan, Nilay, Tolgahan)",
+   "9 yarışmacı kaldı"
+  ],
+  "pot": [],
+  "source": "MK",
+  "summary": "7 Aralık kaptanlık gecesi: Tolga kaptanlığı aldı (baklava hamurlu levrek) ve Kırmızı kaptan olarak Enes'i seçti. Mavi: Tolga, Muhammed, Bahar, Eyüp Can, Ayşe. Kırmızı: Enes, Armağan, Nilay, Tolgahan. Tolga +1 puan (64 → 65).",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Eyüp Can Güneş",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Enes Vardar",
+    "Armağan Kırant",
+    "Elif Nilay Özgen",
+    "Tolgahan Özden"
+   ]
+  },
+  "title": "Kaptanlık gecesi: Tolga kaptan oldu, Enes'i Kırmızı kaptan seçti",
+  "week": "18. Hafta",
+  "weekday": "Pazartesi"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Armağan Kırant",
+   "red": "Burçin Oğuz"
+  },
+  "captainRedPoint": false,
+  "date": "6 Aralık 2026",
+  "eliminated": "Burçin Oğuz",
+  "games": [
+   {
+    "detail": "1. tur: Portakal — Tolga 21, Ayşe 20,5, Nilay 19, Burçin 19. 2. tur: Danilo Şef'in balık yemeği 'Topraktan Denize' — Tolga 22, Nilay 20, Ayşe 18, Burçin 11,5. Toplam: Tolga 43, Nilay 39, Ayşe 38,5, Burçin 30,5. Burçin elendi (8 puan fark).",
+    "name": "Eleme gecesi",
+    "winner": null
+   }
+  ],
+  "id": "2026-12-06",
+  "immunity": null,
+  "notes": [
+   "Eleme gecesi: Burçin elendi (toplam 30,5; Ayşe'nin 8 puan gerisinde — en büyük eleme farkı)",
+   "1. tur (Portakal): Tolga 21, Ayşe 20,5, Nilay 19, Burçin 19",
+   "2. tur (Topraktan Denize): Tolga 22, Nilay 20, Ayşe 18, Burçin 11,5 — Burçin 2. turda çöktü",
+   "Mehmet Şef 8/8 tabakta en düşük puanı verdi (4 eleme gecesinde 32/32)",
+   "Model doğru çıktı: Burçin %32 ile en yüksek eleme olasılığına sahipti (v2, balık ayarlı)",
+   "9 yarışmacı kaldı"
+  ],
+  "pot": [
+   "Ayşe Nur İnal",
+   "Tolga Çakuş",
+   "Elif Nilay Özgen",
+   "Burçin Oğuz"
+  ],
+  "source": "MK",
+  "summary": "6 Aralık eleme gecesi: Burçin elendi (toplam 30,5). 1. tur Portakal: Tolga 21, Ayşe 20,5, Nilay 19, Burçin 19. 2. tur Danilo Şef'in balık yemeği 'Topraktan Denize': Tolga 22, Nilay 20, Ayşe 18, Burçin 11,5. Toplam: Tolga 43, Nilay 39, Ayşe 38,5, Burçin 30,5 — Burçin 8 puan farkla elendi. 9 yarışmacı kaldı.",
+  "teams": {
+   "blue": [
+    "Armağan Kırant",
+    "Muhammed Yahya Haliloğlu",
+    "Elif Nilay Özgen",
+    "Tolga Çakuş",
+    "Bahar Kaya"
+   ],
+   "red": [
+    "Burçin Oğuz",
+    "Ayşe Nur İnal",
+    "Eyüp Can Güneş",
+    "Tolgahan Özden",
+    "Enes Vardar"
+   ]
+  },
+  "title": "Eleme gecesi: Burçin elendi (30,5), Tolga geceyi birinci bitirdi (43)",
+  "week": "17. Hafta",
+  "weekday": "Pazar"
+ },
+ {
+  "candidates": [
+   "Burçin Oğuz"
+  ],
+  "captains": {
+   "blue": "Armağan Kırant",
+   "red": "Burçin Oğuz"
+  },
+  "captainRedPoint": false,
+  "date": "5 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Eski oyuncular jüri oldu (4 çift): Emre & Furkan 3-2, Ayaz & Alican 3-2, Pelin & Azize 2-3, Eylül & Akın 3-2. Toplam Mavi 11 — Kırmızı 9, Mavi kazandı",
+    "name": "Takım oyunu",
+    "winner": "Mavi takım"
+   },
+   {
+    "detail": "Kaybeden Kırmızı takımda bireysel dokunulmazlığı Tolgahan kazandı (8. dokunulmazlığı). Yemeğin adı bilinmiyor.",
+    "name": "Bireysel dokunulmazlık",
+    "winner": "Tolgahan Özden"
+   }
+  ],
+  "id": "2026-12-05",
+  "immunity": {
+   "detail": "Kaybeden Kırmızı takımda bireysel dokunulmazlığı Tolgahan kazandı (8. dokunulmazlığı).",
    "name": "Bireysel dokunulmazlık",
    "winner": "Tolgahan Özden"
-  }
- ],
- "id": "2026-12-05",
- "immunity": {
-  "detail": "Kaybeden Kırmızı takımda bireysel dokunulmazlığı Tolgahan kazandı (8. dokunulmazlığı).",
-  "name": "Bireysel dokunulmazlık",
-  "winner": "Tolgahan Özden"
- },
- "notes": [
-  "Takım oyunu: Mavi 11-9 kazandı (hafta 17'de takım oyunları 2-2, ödül oyunu hariç)",
-  "Bireysel dokunulmazlık: Tolgahan, 8. dokunulmazlığı (+3, 46 → 49)",
-  "Haftanın 4. eleme adayı: Burçin — pota tamamlandı: Ayşe + Tolga + Nilay + Burçin",
-  "Jüri: eski oyuncular (Emre & Furkan 3-2, Ayaz & Alican 3-2, Pelin & Azize 2-3, Eylül & Akın 3-2)"
- ],
- "pot": [
-  "Ayşe Nur İnal",
-  "Tolga Çakuş",
-  "Elif Nilay Özgen",
-  "Burçin Oğuz"
- ],
- "source": "MK",
- "summary": "17. haftanın dördüncü ve son takım oyununu (eski oyuncular jüri) Mavi 11-9 kazandı; haftada takım oyunları 2-2 (ödül oyunu hariç). Kaybeden Kırmızı takımda bireysel dokunulmazlığı Tolgahan kazandı, 8. dokunulmazlığı (+3, 46 → 49); dördüncü eleme adayı Burçin oldu. Pota: Ayşe + Tolga + Nilay + Burçin (4 kişi).",
- "teams": {
-  "blue": [
-   "Armağan Kırant",
-   "Muhammed Yahya Haliloğlu",
-   "Elif Nilay Özgen",
-   "Tolga Çakuş",
-   "Bahar Kaya"
-  ],
-  "red": [
-   "Burçin Oğuz",
-   "Ayşe Nur İnal",
-   "Eyüp Can Güneş",
-   "Tolgahan Özden",
-   "Enes Vardar"
-  ]
- },
- "title": "4. takım oyunu: Mavi 11-9 kazandı, Tolgahan dokunulmazlık aldı, Burçin potada",
- "week": "17. Hafta",
- "weekday": "Cumartesi"
-},
-{
- "candidates": [
-  "Elif Nilay Özgen"
- ],
- "captains": {
-  "blue": "Armağan Kırant",
-  "red": "Burçin Oğuz"
- },
- "captainRedPoint": false,
- "date": "3 Aralık 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Birebir düellolar (skorlar MK'den): Kağıt Kebabı — Muhammed, Eyüp Can'ı 6-1 yendi; Oce — Nilay, Ayşe'yi 6-1 yendi; Sis börek çorba — Burçin, Bahar'ı 7-0 yendi; Muhammara — Enes, Armağan'ı 4-3 yendi; Kömbe tatlı — Tolgahan, Tolga'yı 6-1 yendi. Toplam Mavi 16 — Kırmızı 19, Kırmızı kazandı",
-   "name": "Takım oyunu",
-   "winner": "Kırmızı takım"
   },
-  {
-   "detail": "Kaybeden Mavi takımda bireysel dokunulmazlığı Armağan kazandı (7. dokunulmazlığı)",
+  "notes": [
+   "Takım oyunu: Mavi 11-9 kazandı (hafta 17'de takım oyunları 2-2, ödül oyunu hariç)",
+   "Bireysel dokunulmazlık: Tolgahan, 8. dokunulmazlığı (+3, 46 → 49)",
+   "Haftanın 4. eleme adayı: Burçin — pota tamamlandı: Ayşe + Tolga + Nilay + Burçin",
+   "Jüri: eski oyuncular (Emre & Furkan 3-2, Ayaz & Alican 3-2, Pelin & Azize 2-3, Eylül & Akın 3-2)"
+  ],
+  "pot": [
+   "Ayşe Nur İnal",
+   "Tolga Çakuş",
+   "Elif Nilay Özgen",
+   "Burçin Oğuz"
+  ],
+  "source": "MK",
+  "summary": "17. haftanın dördüncü ve son takım oyununu (eski oyuncular jüri) Mavi 11-9 kazandı; haftada takım oyunları 2-2 (ödül oyunu hariç). Kaybeden Kırmızı takımda bireysel dokunulmazlığı Tolgahan kazandı, 8. dokunulmazlığı (+3, 46 → 49); dördüncü eleme adayı Burçin oldu. Pota: Ayşe + Tolga + Nilay + Burçin (4 kişi).",
+  "teams": {
+   "blue": [
+    "Armağan Kırant",
+    "Muhammed Yahya Haliloğlu",
+    "Elif Nilay Özgen",
+    "Tolga Çakuş",
+    "Bahar Kaya"
+   ],
+   "red": [
+    "Burçin Oğuz",
+    "Ayşe Nur İnal",
+    "Eyüp Can Güneş",
+    "Tolgahan Özden",
+    "Enes Vardar"
+   ]
+  },
+  "title": "4. takım oyunu: Mavi 11-9 kazandı, Tolgahan dokunulmazlık aldı, Burçin potada",
+  "week": "17. Hafta",
+  "weekday": "Cumartesi"
+ },
+ {
+  "candidates": [
+   "Elif Nilay Özgen"
+  ],
+  "captains": {
+   "blue": "Armağan Kırant",
+   "red": "Burçin Oğuz"
+  },
+  "captainRedPoint": false,
+  "date": "3 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Birebir düellolar (skorlar MK'den): Kağıt Kebabı — Muhammed, Eyüp Can'ı 6-1 yendi; Oce — Nilay, Ayşe'yi 6-1 yendi; Sis börek çorba — Burçin, Bahar'ı 7-0 yendi; Muhammara — Enes, Armağan'ı 4-3 yendi; Kömbe tatlı — Tolgahan, Tolga'yı 6-1 yendi. Toplam Mavi 16 — Kırmızı 19, Kırmızı kazandı",
+    "name": "Takım oyunu",
+    "winner": "Kırmızı takım"
+   },
+   {
+    "detail": "Kaybeden Mavi takımda bireysel dokunulmazlığı Armağan kazandı (7. dokunulmazlığı)",
+    "name": "Bireysel dokunulmazlık",
+    "winner": "Armağan Kırant"
+   }
+  ],
+  "id": "2026-12-03",
+  "immunity": {
+   "detail": "Kaybeden Mavi takımda bireysel dokunulmazlığı Armağan kazandı (7. dokunulmazlığı).",
    "name": "Bireysel dokunulmazlık",
    "winner": "Armağan Kırant"
-  }
- ],
- "id": "2026-12-03",
- "immunity": {
-  "detail": "Kaybeden Mavi takımda bireysel dokunulmazlığı Armağan kazandı (7. dokunulmazlığı).",
-  "name": "Bireysel dokunulmazlık",
-  "winner": "Armağan Kırant"
- },
- "notes": [
-  "Takım oyunu: Kırmızı 16-19 kazandı (hafta 17'de durum 1-2, Kırmızı önde)",
-  "Bireysel dokunulmazlık: Armağan, 7. dokunulmazlığı (+3, 71 → 74)",
-  "Haftanın 3. eleme adayı Nilay — Armağan dokunulmazlığı kazanmasına rağmen Nilay'ı potaya gönderdi (Tolga'ya Nilay'ın yaptığına tepki olarak)",
-  "Düello puanları: Muhammed +1 (83), Nilay +1 (72), Burçin +1 (60), Enes +1 (45), Tolgahan +1 (46) — yemek ve eşleşmeler MK'den geldiği için skora eklendi"
- ],
- "pot": [
-  "Ayşe Nur İnal",
-  "Tolga Çakuş",
-  "Elif Nilay Özgen"
- ],
- "source": "MK",
- "summary": "17. hafta 3. takım oyunu: Kırmızı 19-16 kazandı (hafta 1-2). Düellolar: Muhammed 6-1, Nilay 6-1, Burçin 7-0, Enes 4-3, Tolgahan 6-1. Kaybeden Mavi'de bireysel dokunulmazlığı Armağan aldı, 7. dokunulmazlığı (+3, 71 → 74). Armağan, Tolga'ya Nilay'ın yaptığına tepki olarak Nilay'ı potaya gönderdi — haftanın 3. adayı Nilay. Potada: Ayşe + Tolga + Nilay.",
- "teams": {
-  "blue": [
-   "Armağan Kırant",
-   "Muhammed Yahya Haliloğlu",
-   "Elif Nilay Özgen",
-   "Tolga Çakuş",
-   "Bahar Kaya"
-  ],
-  "red": [
-   "Burçin Oğuz",
-   "Ayşe Nur İnal",
-   "Eyüp Can Güneş",
-   "Tolgahan Özden",
-   "Enes Vardar"
-  ]
- },
- "title": "3. takım oyunu: Kırmızı 19-16 kazandı, Armağan dokunulmazlık aldı, Nilay potada",
- "week": "17. Hafta",
- "weekday": "Perşembe"
-},
-{
- "candidates": [
-  "Tolga Çakuş"
- ],
- "captains": {
-  "blue": "Armağan Kırant",
-  "red": "Burçin Oğuz"
- },
- "captainRedPoint": false,
- "date": "2 Aralık 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Konuk şef Hüseyin Şef (Silivri balık restoranı). Yemek: fener balığı kemik suyuyla şamandıralı buğulama + yanında hamsili mısır ekmeği. Birebir düellolar: Mavi Tolga ve Muhammed'le 2-0 öne geçti; Armağan'ın tabağından kılçık çıktı, Nilay ve Bahar'ın yemekleri fazla tuzlu bulundu; Kırmızı oyunu 3-2 kazandı. Eyüp Can'ın fümeti çok beğenildi (düellosunu kazandı); eline kılçık battığı için iğne olmak zorunda kaldı. Kırmızı'nın diğer 2 düello galibi + eşleşmeler bilinmiyor (diziizle 169. bölüm özeti)",
-   "name": "Takım oyunu",
-   "winner": "Kırmızı takım"
   },
-  {
-   "detail": "Kaybeden Mavi takımda bireysel dokunulmazlığı Nilay kazandı (8. dokunulmazlığı) — 50 dakikada dört farklı kaplamalı donut; Muhammed'in donutu içi çiğ kaldı, Tolga'nınki fazla şişti (kremasız olduğu eleştirildi)",
+  "notes": [
+   "Takım oyunu: Kırmızı 16-19 kazandı (hafta 17'de durum 1-2, Kırmızı önde)",
+   "Bireysel dokunulmazlık: Armağan, 7. dokunulmazlığı (+3, 71 → 74)",
+   "Haftanın 3. eleme adayı Nilay — Armağan dokunulmazlığı kazanmasına rağmen Nilay'ı potaya gönderdi (Tolga'ya Nilay'ın yaptığına tepki olarak)",
+   "Düello puanları: Muhammed +1 (83), Nilay +1 (72), Burçin +1 (60), Enes +1 (45), Tolgahan +1 (46) — yemek ve eşleşmeler MK'den geldiği için skora eklendi"
+  ],
+  "pot": [
+   "Ayşe Nur İnal",
+   "Tolga Çakuş",
+   "Elif Nilay Özgen"
+  ],
+  "source": "MK",
+  "summary": "17. hafta 3. takım oyunu: Kırmızı 19-16 kazandı (hafta 1-2). Düellolar: Muhammed 6-1, Nilay 6-1, Burçin 7-0, Enes 4-3, Tolgahan 6-1. Kaybeden Mavi'de bireysel dokunulmazlığı Armağan aldı, 7. dokunulmazlığı (+3, 71 → 74). Armağan, Tolga'ya Nilay'ın yaptığına tepki olarak Nilay'ı potaya gönderdi — haftanın 3. adayı Nilay. Potada: Ayşe + Tolga + Nilay.",
+  "teams": {
+   "blue": [
+    "Armağan Kırant",
+    "Muhammed Yahya Haliloğlu",
+    "Elif Nilay Özgen",
+    "Tolga Çakuş",
+    "Bahar Kaya"
+   ],
+   "red": [
+    "Burçin Oğuz",
+    "Ayşe Nur İnal",
+    "Eyüp Can Güneş",
+    "Tolgahan Özden",
+    "Enes Vardar"
+   ]
+  },
+  "title": "3. takım oyunu: Kırmızı 19-16 kazandı, Armağan dokunulmazlık aldı, Nilay potada",
+  "week": "17. Hafta",
+  "weekday": "Perşembe"
+ },
+ {
+  "candidates": [
+   "Tolga Çakuş"
+  ],
+  "captains": {
+   "blue": "Armağan Kırant",
+   "red": "Burçin Oğuz"
+  },
+  "captainRedPoint": false,
+  "date": "2 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Konuk şef Hüseyin Şef (Silivri balık restoranı). Yemek: fener balığı kemik suyuyla şamandıralı buğulama + yanında hamsili mısır ekmeği. Birebir düellolar: Mavi Tolga ve Muhammed'le 2-0 öne geçti; Armağan'ın tabağından kılçık çıktı, Nilay ve Bahar'ın yemekleri fazla tuzlu bulundu; Kırmızı oyunu 3-2 kazandı. Eyüp Can'ın fümeti çok beğenildi (düellosunu kazandı); eline kılçık battığı için iğne olmak zorunda kaldı. Kırmızı'nın diğer 2 düello galibi + eşleşmeler bilinmiyor (diziizle 169. bölüm özeti)",
+    "name": "Takım oyunu",
+    "winner": "Kırmızı takım"
+   },
+   {
+    "detail": "Kaybeden Mavi takımda bireysel dokunulmazlığı Nilay kazandı (8. dokunulmazlığı) — 50 dakikada dört farklı kaplamalı donut; Muhammed'in donutu içi çiğ kaldı, Tolga'nınki fazla şişti (kremasız olduğu eleştirildi)",
+    "name": "Bireysel dokunulmazlık",
+    "winner": "Elif Nilay Özgen"
+   }
+  ],
+  "id": "2026-12-02",
+  "immunity": {
+   "detail": "Kaybeden Mavi takımda bireysel dokunulmazlığı Nilay kazandı (8. dokunulmazlığı) — dört farklı kaplamalı donut.",
    "name": "Bireysel dokunulmazlık",
    "winner": "Elif Nilay Özgen"
-  }
- ],
- "id": "2026-12-02",
- "immunity": {
-  "detail": "Kaybeden Mavi takımda bireysel dokunulmazlığı Nilay kazandı (8. dokunulmazlığı) — dört farklı kaplamalı donut.",
-  "name": "Bireysel dokunulmazlık",
-  "winner": "Elif Nilay Özgen"
- },
- "notes": [
-  "Takım oyunu: Kırmızı 3-2 kazandı (hafta 17'de durum 1-1)",
-  "Bireysel dokunulmazlık: Nilay, 8. dokunulmazlığı (+3, 68 → 71)",
-  "Haftanın 2. eleme adayı Tolga — Mavi takım oylaması (Muhammed, Tolga, Bahar arasında oylar eşitlendi; kaptan Armağan Tolga'yı seçti)",
-  "Düello galibiyetleri: Mavi'de Tolga ve Muhammed kazandı; Kırmızı'da Eyüp Can kazandı + 2 galip bilinmiyor — eşleşmeler bilinmediği için düello puanları kayıtta (skora eklenmedi)"
- ],
- "pot": [
-  "Ayşe Nur İnal",
-  "Tolga Çakuş"
- ],
- "source": "web",
- "summary": "17. hafta 2. takım oyunu: Kırmızı 3-2 kazandı (hafta 1-1). Şamandıralı buğulama düelloları: Mavi Tolga ve Muhammed'le 2-0 öne geçti, Kırmızı 3-2 çevirdi. Kaybeden Mavi'de bireysel dokunulmazlığı Nilay aldı, 8. dokunulmazlığı (+3, 68 → 71). Oylamada haftanın 2. eleme adayı Tolga oldu. Potada: Ayşe + Tolga.",
- "teams": {
-  "blue": [
-   "Armağan Kırant",
-   "Muhammed Yahya Haliloğlu",
-   "Elif Nilay Özgen",
-   "Tolga Çakuş",
-   "Bahar Kaya"
-  ],
-  "red": [
-   "Burçin Oğuz",
-   "Ayşe Nur İnal",
-   "Eyüp Can Güneş",
-   "Tolgahan Özden",
-   "Enes Vardar"
-  ]
- },
- "title": "2. takım oyunu: Kırmızı kazandı, Nilay dokunulmazlık aldı, Tolga potada",
- "week": "17. Hafta",
- "weekday": "Çarşamba"
-},
-{
- "candidates": [
-  "Ayşe Nur İnal"
- ],
- "captains": {
-  "blue": "Armağan Kırant",
-  "red": "Burçin Oğuz"
- },
- "captainRedPoint": false,
- "date": "1 Aralık 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "İtalyan mutfağı menüsü (7 yemek): Pizza Margherita, Trofie al Pesto Genovese, Fregola di Mare, Cotoletta a Orecchia d'Elefante, Ossobuco alla Milanese con Polenta, Torta della Nonna, Tiramisu. Skor: Mavi 4 — Kırmızı 3 (basında doğrulandı; son puanı kaptanların tiramisusu belirledi). Kırmızı'nın 3 galibiyetinden 2'si: Tolgahan ve Eyüp Can düellolarını kazandı (3. Kırmızı galibi ve hangi yemeği kazandıkları bilinmiyor; Mavi'nin 4 galibi bilinmiyor)",
-   "name": "Takım oyunu — İtalyan mutfağı",
-   "winner": "Mavi takım"
   },
-  {
-   "detail": "Kaybeden Kırmızı takımda bireysel dokunulmazlığı Enes kazandı (4. dokunulmazlığı) — asma yaprağında zargana (35 dk; finalde Ayşe ile kaldı)",
-   "name": "Bireysel dokunulmazlık",
-   "winner": "Enes Vardar"
-  }
- ],
- "id": "2026-12-01",
- "immunity": {
-  "detail": "Kaybeden Kırmızı takımda bireysel dokunulmazlığı Enes kazandı (4. dokunulmazlığı) — asma yaprağında zargana (35 dk; finalde Ayşe ile kaldı).",
-  "name": "Bireysel dokunulmazlık",
-  "winner": "Enes Vardar"
- },
- "notes": [
-  "Takım oyunu skoru: Mavi 4 — Kırmızı 3 (basında doğrulandı; MK'nın tahmini de 4-3'tü)",
-  "Kırmızı'nın 3 galibiyetinden 2'si: Tolgahan ve Eyüp Can düellolarını kazandı (MK) — hangi yemeği kazandıkları bilinmiyor, düello kaydı eklenmedi (25 Kasım örneği gibi kayıt-dışı)",
-  "Bireysel dokunulmazlık: Enes, 4. dokunulmazlığı (+3, 41 → 44)",
-  "Haftanın 1. eleme adayı Ayşe — oylama Ayşe/Burçin eşit, kaptan Burçin kendine yerine Ayşe'yi gönderdi",
-  "Bireysel dokunulmazlık yemeği: asma yaprağında zargana (Enes; finalde Ayşe ile kaldı)",
-  "Konuk jüri: Murat Bozok (Somer Şef yoktu)",
-  "Kırmızı Takım'ın bir tabağı çıkaramadığı yazıldı (dogayidinle)"
- ],
- "pot": [
-  "Ayşe Nur İnal"
- ],
- "source": "web + MK",
- "summary": "17. hafta 1. takım oyunu (İtalyan mutfağı): Mavi 4-3 kazandı. Kırmızı'nın 3 galibiyetinden 2'si Tolgahan ve Eyüp Can'ın düelloları. Kaybeden Kırmızı'da bireysel dokunulmazlığı Enes aldı, 4. dokunulmazlığı (+3, 41 → 44). Oylama Ayşe/Burçin eşit çıktı; kaptan Burçin kendine yerine Ayşe'yi potaya gönderdi — haftanın 1. eleme adayı Ayşe.",
- "teams": {
-  "blue": [
-   "Armağan Kırant",
-   "Muhammed Yahya Haliloğlu",
-   "Elif Nilay Özgen",
-   "Tolga Çakuş",
-   "Bahar Kaya"
+  "notes": [
+   "Takım oyunu: Kırmızı 3-2 kazandı (hafta 17'de durum 1-1)",
+   "Bireysel dokunulmazlık: Nilay, 8. dokunulmazlığı (+3, 68 → 71)",
+   "Haftanın 2. eleme adayı Tolga — Mavi takım oylaması (Muhammed, Tolga, Bahar arasında oylar eşitlendi; kaptan Armağan Tolga'yı seçti)",
+   "Düello galibiyetleri: Mavi'de Tolga ve Muhammed kazandı; Kırmızı'da Eyüp Can kazandı + 2 galip bilinmiyor — eşleşmeler bilinmediği için düello puanları kayıtta (skora eklenmedi)"
   ],
-  "red": [
-   "Burçin Oğuz",
+  "pot": [
    "Ayşe Nur İnal",
-   "Eyüp Can Güneş",
-   "Tolgahan Özden",
-   "Enes Vardar"
-  ]
- },
- "title": "1. takım oyunu: Mavi kazandı, Enes dokunulmazlık aldı, Ayşe potada",
- "week": "17. Hafta",
- "weekday": "Salı"
-},
-{
- "candidates": [],
- "captains": {
-  "blue": "Armağan Kırant",
-  "red": "Burçin Oğuz"
- },
- "captainRedPoint": false,
- "date": "30 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Kaptanlık oyununda en iyi croquembouche'u Armağan yaptı, Mavi kaptan oldu ve Kırmızı kaptan olarak Burçin'i seçti",
-   "name": "Kaptanlık oyunu — Croquembouche",
-   "winner": "Armağan Kırant — Mavi kaptan"
-  },
-  {
-   "detail": "Kaptanlık düellosunu Armağan kazandı; Kırmızı'dan Muhammed'i aldı, kendi takımından Tolgahan'ı Kırmızı'ya gönderdi",
-   "name": "Kaptanlık düellosu",
-   "winner": "Armağan Kırant"
-  }
- ],
- "id": "2026-11-30",
- "immunity": null,
- "notes": [
-  "Kaptanlık +1 puan: Armağan 70 → 71 (kaptanlık oyununu kazandı)",
-  "Burçin puan almadı — Kırmızı kaptan olarak sadece seçildi, bir şey kazanmadı (MK 30 Kasım)",
-  "Düello takası: Muhammed Kırmızı → Mavi, Tolgahan Mavi → Kırmızı"
- ],
- "pot": [],
- "source": "web",
- "summary": "17. hafta kaptanlık gecesi: en iyi croquembouche'u Armağan yaptı, Mavi kaptan oldu ve Kırmızı kaptan olarak Burçin'i seçti. Kaptanlık düellosunu da Armağan kazandı; Kırmızı'dan Muhammed'i aldı, Tolgahan'ı Kırmızı'ya gönderdi. Mavi: Armağan, Muhammed, Nilay, Tolga, Bahar; Kırmızı: Burçin, Ayşe, Eyüp Can, Tolgahan, Enes.",
- "teams": {
-  "blue": [
-   "Armağan Kırant",
-   "Muhammed Yahya Haliloğlu",
-   "Elif Nilay Özgen",
-   "Tolga Çakuş",
-   "Bahar Kaya"
+   "Tolga Çakuş"
   ],
-  "red": [
-   "Burçin Oğuz",
-   "Ayşe Nur İnal",
-   "Eyüp Can Güneş",
-   "Tolgahan Özden",
-   "Enes Vardar"
-  ]
- },
- "title": "Kaptanlık gecesi: Armağan Mavi kaptan, Burçin Kırmızı kaptan",
- "week": "17. Hafta",
- "weekday": "Pazartesi"
-},
-{
- "candidates": [],
- "captains": {
-  "blue": "Muhammed Yahya Haliloğlu",
-  "red": "Eyüp Can Güneş"
- },
- "date": "29 Kasım 2026",
- "eliminated": "Şadi Altınay",
- "games": [
-  {
-   "detail": "Ana ürün ayva; tur toplamları: Ayşe 23, Şadi 20.5, Bahar 20, Eyüp Can 16.5 (şef başına puan dağılımı MK'den geldi)",
-   "name": "Eleme 1. tur — Ayva",
-   "winner": null
+  "source": "web",
+  "summary": "17. hafta 2. takım oyunu: Kırmızı 3-2 kazandı (hafta 1-1). Şamandıralı buğulama düelloları: Mavi Tolga ve Muhammed'le 2-0 öne geçti, Kırmızı 3-2 çevirdi. Kaybeden Mavi'de bireysel dokunulmazlığı Nilay aldı, 8. dokunulmazlığı (+3, 68 → 71). Oylamada haftanın 2. eleme adayı Tolga oldu. Potada: Ayşe + Tolga.",
+  "teams": {
+   "blue": [
+    "Armağan Kırant",
+    "Muhammed Yahya Haliloğlu",
+    "Elif Nilay Özgen",
+    "Tolga Çakuş",
+    "Bahar Kaya"
+   ],
+   "red": [
+    "Burçin Oğuz",
+    "Ayşe Nur İnal",
+    "Eyüp Can Güneş",
+    "Tolgahan Özden",
+    "Enes Vardar"
+   ]
   },
-  {
-   "detail": "Mehmet Şef'in Kereviz Katmeri; tur toplamları: Eyüp Can 21, Ayşe 19.5, Bahar 17, Şadi 16 (şef başına puan dağılımı MK'den geldi). Genel toplam: Ayşe 42.5, Eyüp Can 37.5, Bahar 37, Şadi 36.5 — en düşük toplamla Şadi elendi",
-   "name": "Eleme 2. tur — Kereviz Katmeri",
-   "winner": null
-  }
- ],
- "id": "2026-11-29",
- "immunity": null,
- "notes": [
-  "Şef başına puan dağılımı MK'den geldi (29 Kasım 2026)",
-  "Şadi, Bahar'ın sadece 0,5 puan gerisinde elendi"
- ],
- "pot": [
-  "Bahar Kaya",
-  "Ayşe Nur İnal",
-  "Eyüp Can Güneş",
-  "Şadi Altınay"
- ],
- "source": "MK",
- "summary": "Eleme gecesi: 1. tur ayvada Ayşe 23 ile lider, Eyüp Can 16.5 ile son. 2. tur Mehmet Şef'in Kereviz Katmeri'nde Eyüp Can 21 ile turu kazandı. Genel toplam: Ayşe 42.5, Eyüp Can 37.5, Bahar 37, Şadi 36.5 — Şadi Altınay elendi. Kalan 10 yarışmacı.",
- "teams": {
-  "blue": [
-   "Muhammed Yahya Haliloğlu",
-   "Burçin Oğuz",
-   "Tolga Çakuş",
-   "Elif Nilay Özgen",
-   "Şadi Altınay",
+  "title": "2. takım oyunu: Kırmızı kazandı, Nilay dokunulmazlık aldı, Tolga potada",
+  "week": "17. Hafta",
+  "weekday": "Çarşamba"
+ },
+ {
+  "candidates": [
    "Ayşe Nur İnal"
   ],
-  "red": [
-   "Eyüp Can Güneş",
-   "Bahar Kaya",
-   "Armağan Kırant",
-   "Enes Vardar",
-   "Tolgahan Özden"
-  ]
- },
- "title": "Eleme: Şadi elendi",
- "week": "16. Hafta",
- "weekday": "Pazar"
-},
-{
- "candidates": [
-  "Şadi Altınay"
- ],
- "captains": {
-  "blue": "Muhammed Yahya Haliloğlu",
-  "red": "Eyüp Can Güneş"
- },
- "date": "28 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Haftanın dördüncü ve son takım oyunu — eski oyuncular jüri oldu (4 çift, her çift 5 tabak puanladı): Eda & Rıfat 4-1, Eda & Nigar 1-4, Sefa & Furkan 2-3, Beyza & Erim 2-3; toplam Mavi 9 — Kırmızı 11. Kırmızı kazandı. Kırmızı kaptan Eyüp Can oynamamasına rağmen takım 4 kişiyle oynadı. Menü (çikolata konsepti, 5 tatlı): Alman pastası, strawberry shortcake, spoonful, mini yaş pasta, peach cobbler.",
-   "name": "Takım oyunu — eski oyuncular jüri",
-   "winner": "Kırmızı"
+  "captains": {
+   "blue": "Armağan Kırant",
+   "red": "Burçin Oğuz"
   },
-  {
+  "captainRedPoint": false,
+  "date": "1 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "İtalyan mutfağı menüsü (7 yemek): Pizza Margherita, Trofie al Pesto Genovese, Fregola di Mare, Cotoletta a Orecchia d'Elefante, Ossobuco alla Milanese con Polenta, Torta della Nonna, Tiramisu. Skor: Mavi 4 — Kırmızı 3 (basında doğrulandı; son puanı kaptanların tiramisusu belirledi). Kırmızı'nın 3 galibiyetinden 2'si: Tolgahan ve Eyüp Can düellolarını kazandı (3. Kırmızı galibi ve hangi yemeği kazandıkları bilinmiyor; Mavi'nin 4 galibi bilinmiyor)",
+    "name": "Takım oyunu — İtalyan mutfağı",
+    "winner": "Mavi takım"
+   },
+   {
+    "detail": "Kaybeden Kırmızı takımda bireysel dokunulmazlığı Enes kazandı (4. dokunulmazlığı) — asma yaprağında zargana (35 dk; finalde Ayşe ile kaldı)",
+    "name": "Bireysel dokunulmazlık",
+    "winner": "Enes Vardar"
+   }
+  ],
+  "id": "2026-12-01",
+  "immunity": {
+   "detail": "Kaybeden Kırmızı takımda bireysel dokunulmazlığı Enes kazandı (4. dokunulmazlığı) — asma yaprağında zargana (35 dk; finalde Ayşe ile kaldı).",
+   "name": "Bireysel dokunulmazlık",
+   "winner": "Enes Vardar"
+  },
+  "notes": [
+   "Takım oyunu skoru: Mavi 4 — Kırmızı 3 (basında doğrulandı; MK'nın tahmini de 4-3'tü)",
+   "Kırmızı'nın 3 galibiyetinden 2'si: Tolgahan ve Eyüp Can düellolarını kazandı (MK) — hangi yemeği kazandıkları bilinmiyor, düello kaydı eklenmedi (25 Kasım örneği gibi kayıt-dışı)",
+   "Bireysel dokunulmazlık: Enes, 4. dokunulmazlığı (+3, 41 → 44)",
+   "Haftanın 1. eleme adayı Ayşe — oylama Ayşe/Burçin eşit, kaptan Burçin kendine yerine Ayşe'yi gönderdi",
+   "Bireysel dokunulmazlık yemeği: asma yaprağında zargana (Enes; finalde Ayşe ile kaldı)",
+   "Konuk jüri: Murat Bozok (Somer Şef yoktu)",
+   "Kırmızı Takım'ın bir tabağı çıkaramadığı yazıldı (dogayidinle)"
+  ],
+  "pot": [
+   "Ayşe Nur İnal"
+  ],
+  "source": "web + MK",
+  "summary": "17. hafta 1. takım oyunu (İtalyan mutfağı): Mavi 4-3 kazandı. Kırmızı'nın 3 galibiyetinden 2'si Tolgahan ve Eyüp Can'ın düelloları. Kaybeden Kırmızı'da bireysel dokunulmazlığı Enes aldı, 4. dokunulmazlığı (+3, 41 → 44). Oylama Ayşe/Burçin eşit çıktı; kaptan Burçin kendine yerine Ayşe'yi potaya gönderdi — haftanın 1. eleme adayı Ayşe.",
+  "teams": {
+   "blue": [
+    "Armağan Kırant",
+    "Muhammed Yahya Haliloğlu",
+    "Elif Nilay Özgen",
+    "Tolga Çakuş",
+    "Bahar Kaya"
+   ],
+   "red": [
+    "Burçin Oğuz",
+    "Ayşe Nur İnal",
+    "Eyüp Can Güneş",
+    "Tolgahan Özden",
+    "Enes Vardar"
+   ]
+  },
+  "title": "1. takım oyunu: Mavi kazandı, Enes dokunulmazlık aldı, Ayşe potada",
+  "week": "17. Hafta",
+  "weekday": "Salı"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Armağan Kırant",
+   "red": "Burçin Oğuz"
+  },
+  "captainRedPoint": false,
+  "date": "30 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Kaptanlık oyununda en iyi croquembouche'u Armağan yaptı, Mavi kaptan oldu ve Kırmızı kaptan olarak Burçin'i seçti",
+    "name": "Kaptanlık oyunu — Croquembouche",
+    "winner": "Armağan Kırant — Mavi kaptan"
+   },
+   {
+    "detail": "Kaptanlık düellosunu Armağan kazandı; Kırmızı'dan Muhammed'i aldı, kendi takımından Tolgahan'ı Kırmızı'ya gönderdi",
+    "name": "Kaptanlık düellosu",
+    "winner": "Armağan Kırant"
+   }
+  ],
+  "id": "2026-11-30",
+  "immunity": null,
+  "notes": [
+   "Kaptanlık +1 puan: Armağan 70 → 71 (kaptanlık oyununu kazandı)",
+   "Burçin puan almadı — Kırmızı kaptan olarak sadece seçildi, bir şey kazanmadı (MK 30 Kasım)",
+   "Düello takası: Muhammed Kırmızı → Mavi, Tolgahan Mavi → Kırmızı"
+  ],
+  "pot": [],
+  "source": "web",
+  "summary": "17. hafta kaptanlık gecesi: en iyi croquembouche'u Armağan yaptı, Mavi kaptan oldu ve Kırmızı kaptan olarak Burçin'i seçti. Kaptanlık düellosunu da Armağan kazandı; Kırmızı'dan Muhammed'i aldı, Tolgahan'ı Kırmızı'ya gönderdi. Mavi: Armağan, Muhammed, Nilay, Tolga, Bahar; Kırmızı: Burçin, Ayşe, Eyüp Can, Tolgahan, Enes.",
+  "teams": {
+   "blue": [
+    "Armağan Kırant",
+    "Muhammed Yahya Haliloğlu",
+    "Elif Nilay Özgen",
+    "Tolga Çakuş",
+    "Bahar Kaya"
+   ],
+   "red": [
+    "Burçin Oğuz",
+    "Ayşe Nur İnal",
+    "Eyüp Can Güneş",
+    "Tolgahan Özden",
+    "Enes Vardar"
+   ]
+  },
+  "title": "Kaptanlık gecesi: Armağan Mavi kaptan, Burçin Kırmızı kaptan",
+  "week": "17. Hafta",
+  "weekday": "Pazartesi"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Eyüp Can Güneş"
+  },
+  "date": "29 Kasım 2026",
+  "eliminated": "Şadi Altınay",
+  "games": [
+   {
+    "detail": "Ana ürün ayva; tur toplamları: Ayşe 23, Şadi 20.5, Bahar 20, Eyüp Can 16.5 (şef başına puan dağılımı MK'den geldi)",
+    "name": "Eleme 1. tur — Ayva",
+    "winner": null
+   },
+   {
+    "detail": "Mehmet Şef'in Kereviz Katmeri; tur toplamları: Eyüp Can 21, Ayşe 19.5, Bahar 17, Şadi 16 (şef başına puan dağılımı MK'den geldi). Genel toplam: Ayşe 42.5, Eyüp Can 37.5, Bahar 37, Şadi 36.5 — en düşük toplamla Şadi elendi",
+    "name": "Eleme 2. tur — Kereviz Katmeri",
+    "winner": null
+   }
+  ],
+  "id": "2026-11-29",
+  "immunity": null,
+  "notes": [
+   "Şef başına puan dağılımı MK'den geldi (29 Kasım 2026)",
+   "Şadi, Bahar'ın sadece 0,5 puan gerisinde elendi"
+  ],
+  "pot": [
+   "Bahar Kaya",
+   "Ayşe Nur İnal",
+   "Eyüp Can Güneş",
+   "Şadi Altınay"
+  ],
+  "source": "MK",
+  "summary": "Eleme gecesi: 1. tur ayvada Ayşe 23 ile lider, Eyüp Can 16.5 ile son. 2. tur Mehmet Şef'in Kereviz Katmeri'nde Eyüp Can 21 ile turu kazandı. Genel toplam: Ayşe 42.5, Eyüp Can 37.5, Bahar 37, Şadi 36.5 — Şadi Altınay elendi. Kalan 10 yarışmacı.",
+  "teams": {
+   "blue": [
+    "Muhammed Yahya Haliloğlu",
+    "Burçin Oğuz",
+    "Tolga Çakuş",
+    "Elif Nilay Özgen",
+    "Şadi Altınay",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Eyüp Can Güneş",
+    "Bahar Kaya",
+    "Armağan Kırant",
+    "Enes Vardar",
+    "Tolgahan Özden"
+   ]
+  },
+  "title": "Eleme: Şadi elendi",
+  "week": "16. Hafta",
+  "weekday": "Pazar"
+ },
+ {
+  "candidates": [
+   "Şadi Altınay"
+  ],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Eyüp Can Güneş"
+  },
+  "date": "28 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Haftanın dördüncü ve son takım oyunu — eski oyuncular jüri oldu (4 çift, her çift 5 tabak puanladı): Eda & Rıfat 4-1, Eda & Nigar 1-4, Sefa & Furkan 2-3, Beyza & Erim 2-3; toplam Mavi 9 — Kırmızı 11. Kırmızı kazandı. Kırmızı kaptan Eyüp Can oynamamasına rağmen takım 4 kişiyle oynadı. Menü (çikolata konsepti, 5 tatlı): Alman pastası, strawberry shortcake, spoonful, mini yaş pasta, peach cobbler.",
+    "name": "Takım oyunu — eski oyuncular jüri",
+    "winner": "Kırmızı"
+   },
+   {
+    "detail": "Mavi takımının bireysel dokunulmazlık oyunu (sıfır atık konsepti, 45 dk); kazanan Muhammed (9. dokunulmazlığı). Yemeğin adı bilinmiyor.",
+    "name": "Bireysel dokunulmazlık",
+    "winner": "Muhammed Yahya Haliloğlu"
+   }
+  ],
+  "id": "2026-11-28",
+  "immunity": {
    "detail": "Mavi takımının bireysel dokunulmazlık oyunu (sıfır atık konsepti, 45 dk); kazanan Muhammed (9. dokunulmazlığı). Yemeğin adı bilinmiyor.",
    "name": "Bireysel dokunulmazlık",
    "winner": "Muhammed Yahya Haliloğlu"
-  }
- ],
- "id": "2026-11-28",
- "immunity": {
-  "detail": "Mavi takımının bireysel dokunulmazlık oyunu (sıfır atık konsepti, 45 dk); kazanan Muhammed (9. dokunulmazlığı). Yemeğin adı bilinmiyor.",
-  "name": "Bireysel dokunulmazlık",
-  "winner": "Muhammed Yahya Haliloğlu"
- },
- "notes": [
-  "Bireysel dokunulmazlık: Muhammed, 9. dokunulmazlığı (+3, 79 → 82)",
-  "Oylamada dördüncü eleme adayı: Şadi; Ayşe Şadi ve Tolga'ya oy vererek belirleyici oldu (Tolga kazanmasına rağmen)",
-  "Kırmızı 4 kişi oynadı — kaptan Eyüp Can oynamadı",
-  "Hafta 16'da durum 2-2 (25 Kasım Mavi 5-2, 26 Kasım Kırmızı, 27 Kasım Mavi, 28 Kasım Kırmızı 11-9)"
- ],
- "pot": [
-  "Bahar Kaya",
-  "Ayşe Nur İnal",
-  "Eyüp Can Güneş",
-  "Şadi Altınay"
- ],
- "source": "MK",
- "summary": "16. haftanın dördüncü ve son takım oyununu (eski oyuncular jüri) Kırmızı 11-9 kazandı; haftada durum 2-2. Kırmızı kaptan Eyüp Can oynamamasına rağmen 4 kişiyle kazandı. Mavi'nin bireysel dokunulmazlık oyununu Muhammed kazandı, 9. dokunulmazlığı (+3, 79 → 82); oylamada dördüncü eleme adayı Şadi oldu. Pota: Bahar + Ayşe + Eyüp Can + Şadi (4 kişi).",
- "teams": {
-  "blue": [
-   "Muhammed Yahya Haliloğlu",
-   "Burçin Oğuz",
-   "Tolga Çakuş",
-   "Elif Nilay Özgen",
-   "Şadi Altınay",
-   "Ayşe Nur İnal"
-  ],
-  "red": [
-   "Eyüp Can Güneş",
-   "Bahar Kaya",
-   "Armağan Kırant",
-   "Enes Vardar",
-   "Tolgahan Özden"
-  ]
- },
- "title": "Takım oyunu: Kırmızı 11-9 kazandı; dokunulmazlık Muhammed'in",
- "week": "16. Hafta",
- "weekday": "Cumartesi"
-},
-{
- "candidates": [
-  "Eyüp Can Güneş"
- ],
- "captains": {
-  "blue": "Muhammed Yahya Haliloğlu",
-  "red": "Eyüp Can Güneş"
- },
- "date": "27 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Haftanın üçüncü takım dokunulmazlık oyunu — Mavi kazandı. Menü (5 yemek): Sebzeli Bibimbap, Ali Nazik Kebabı, Levrek Provençale, Focaccia, Musakhan; takım oyununun skoru (kaç kaç) yayımlanmadı.",
-   "name": "Takım oyunu",
-   "winner": "Mavi"
   },
-  {
+  "notes": [
+   "Bireysel dokunulmazlık: Muhammed, 9. dokunulmazlığı (+3, 79 → 82)",
+   "Oylamada dördüncü eleme adayı: Şadi; Ayşe Şadi ve Tolga'ya oy vererek belirleyici oldu (Tolga kazanmasına rağmen)",
+   "Kırmızı 4 kişi oynadı — kaptan Eyüp Can oynamadı",
+   "Hafta 16'da durum 2-2 (25 Kasım Mavi 5-2, 26 Kasım Kırmızı, 27 Kasım Mavi, 28 Kasım Kırmızı 11-9)"
+  ],
+  "pot": [
+   "Bahar Kaya",
+   "Ayşe Nur İnal",
+   "Eyüp Can Güneş",
+   "Şadi Altınay"
+  ],
+  "source": "MK",
+  "summary": "16. haftanın dördüncü ve son takım oyununu (eski oyuncular jüri) Kırmızı 11-9 kazandı; haftada durum 2-2. Kırmızı kaptan Eyüp Can oynamamasına rağmen 4 kişiyle kazandı. Mavi'nin bireysel dokunulmazlık oyununu Muhammed kazandı, 9. dokunulmazlığı (+3, 79 → 82); oylamada dördüncü eleme adayı Şadi oldu. Pota: Bahar + Ayşe + Eyüp Can + Şadi (4 kişi).",
+  "teams": {
+   "blue": [
+    "Muhammed Yahya Haliloğlu",
+    "Burçin Oğuz",
+    "Tolga Çakuş",
+    "Elif Nilay Özgen",
+    "Şadi Altınay",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Eyüp Can Güneş",
+    "Bahar Kaya",
+    "Armağan Kırant",
+    "Enes Vardar",
+    "Tolgahan Özden"
+   ]
+  },
+  "title": "Takım oyunu: Kırmızı 11-9 kazandı; dokunulmazlık Muhammed'in",
+  "week": "16. Hafta",
+  "weekday": "Cumartesi"
+ },
+ {
+  "candidates": [
+   "Eyüp Can Güneş"
+  ],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Eyüp Can Güneş"
+  },
+  "date": "27 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Haftanın üçüncü takım dokunulmazlık oyunu — Mavi kazandı. Menü (5 yemek): Sebzeli Bibimbap, Ali Nazik Kebabı, Levrek Provençale, Focaccia, Musakhan; takım oyununun skoru (kaç kaç) yayımlanmadı.",
+    "name": "Takım oyunu",
+    "winner": "Mavi"
+   },
+   {
+    "detail": "Kırmızı takımının bireysel dokunulmazlık oyunu; kazanan Armağan (6. dokunulmazlığı). Yemek: Zeytinyağlı Portakallı Yer Elması.",
+    "name": "Bireysel dokunulmazlık",
+    "winner": "Armağan Kırant"
+   }
+  ],
+  "id": "2026-11-27",
+  "immunity": {
    "detail": "Kırmızı takımının bireysel dokunulmazlık oyunu; kazanan Armağan (6. dokunulmazlığı). Yemek: Zeytinyağlı Portakallı Yer Elması.",
    "name": "Bireysel dokunulmazlık",
    "winner": "Armağan Kırant"
-  }
- ],
- "id": "2026-11-27",
- "immunity": {
-  "detail": "Kırmızı takımının bireysel dokunulmazlık oyunu; kazanan Armağan (6. dokunulmazlığı). Yemek: Zeytinyağlı Portakallı Yer Elması.",
-  "name": "Bireysel dokunulmazlık",
-  "winner": "Armağan Kırant"
+  },
+  "notes": [
+   "Bireysel dokunulmazlık: Armağan, 6. dokunulmazlığı (+3, 67 → 70)",
+   "Üçüncü eleme adayı: Eyüp Can (Kırmızı oylaması, MK doğruladı)",
+   "Hafta 16'da durum 2-1 Mavi lehine (25 Kasım Mavi 5-2, 26 Kasım Kırmızı, 27 Kasım Mavi)"
+  ],
+  "pot": [
+   "Bahar Kaya",
+   "Ayşe Nur İnal",
+   "Eyüp Can Güneş"
+  ],
+  "source": "web",
+  "summary": "16. haftanın üçüncü takım oyununu Mavi kazandı; haftada durum 2-1 Mavi lehine. Kırmızı'nın bireysel dokunulmazlık oyununu Armağan kazandı, 6. dokunulmazlığı (+3, 67 → 70). Oylamada üçüncü eleme adayı Eyüp Can oldu. Pota: Bahar + Ayşe + Eyüp Can.",
+  "teams": {
+   "blue": [
+    "Muhammed Yahya Haliloğlu",
+    "Burçin Oğuz",
+    "Tolga Çakuş",
+    "Elif Nilay Özgen",
+    "Şadi Altınay",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Eyüp Can Güneş",
+    "Bahar Kaya",
+    "Armağan Kırant",
+    "Enes Vardar",
+    "Tolgahan Özden"
+   ]
+  },
+  "title": "Takım oyunu: Mavi kazandı; dokunulmazlık Armağan'ın",
+  "week": "16. Hafta",
+  "weekday": "Cuma"
  },
- "notes": [
-  "Bireysel dokunulmazlık: Armağan, 6. dokunulmazlığı (+3, 67 → 70)",
-  "Üçüncü eleme adayı: Eyüp Can (Kırmızı oylaması, MK doğruladı)",
-  "Hafta 16'da durum 2-1 Mavi lehine (25 Kasım Mavi 5-2, 26 Kasım Kırmızı, 27 Kasım Mavi)"
- ],
- "pot": [
-  "Bahar Kaya",
-  "Ayşe Nur İnal",
-  "Eyüp Can Güneş"
- ],
- "source": "web",
- "summary": "16. haftanın üçüncü takım oyununu Mavi kazandı; haftada durum 2-1 Mavi lehine. Kırmızı'nın bireysel dokunulmazlık oyununu Armağan kazandı, 6. dokunulmazlığı (+3, 67 → 70). Oylamada üçüncü eleme adayı Eyüp Can oldu. Pota: Bahar + Ayşe + Eyüp Can.",
- "teams": {
-  "blue": [
-   "Muhammed Yahya Haliloğlu",
-   "Burçin Oğuz",
-   "Tolga Çakuş",
-   "Elif Nilay Özgen",
-   "Şadi Altınay",
+ {
+  "candidates": [
    "Ayşe Nur İnal"
   ],
-  "red": [
-   "Eyüp Can Güneş",
-   "Bahar Kaya",
-   "Armağan Kırant",
-   "Enes Vardar",
-   "Tolgahan Özden"
-  ]
- },
- "title": "Takım oyunu: Mavi kazandı; dokunulmazlık Armağan'ın",
- "week": "16. Hafta",
- "weekday": "Cuma"
-},
-{
- "candidates": [
-  "Ayşe Nur İnal"
- ],
- "captains": {
-  "blue": "Muhammed Yahya Haliloğlu",
-  "red": "Eyüp Can Güneş"
- },
- "date": "26 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Fransız mutfağı gecesi, 7 yemek: Poireaux Vinaigrette, Salade Niçoise, Poulet Chasseur, Fricassée De Poulet, Poulet Au Vinaigre, Sole Meunière, Île Flottante — Kırmızı kazandı; takım oyununun skoru (kaç kaç) yayımlanmadı.",
-   "name": "Takım oyunu — Fransız mutfağı",
-   "winner": "Kırmızı"
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Eyüp Can Güneş"
   },
-  {
-   "detail": "Mavi takımının bireysel dokunulmazlık oyunu — Prik Nam Pla ve Çıtırlı Kai Jeow; kazanan Muhammed (8. dokunulmazlığı)",
+  "date": "26 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Fransız mutfağı gecesi, 7 yemek: Poireaux Vinaigrette, Salade Niçoise, Poulet Chasseur, Fricassée De Poulet, Poulet Au Vinaigre, Sole Meunière, Île Flottante — Kırmızı kazandı; takım oyununun skoru (kaç kaç) yayımlanmadı.",
+    "name": "Takım oyunu — Fransız mutfağı",
+    "winner": "Kırmızı"
+   },
+   {
+    "detail": "Mavi takımının bireysel dokunulmazlık oyunu — Prik Nam Pla ve Çıtırlı Kai Jeow; kazanan Muhammed (8. dokunulmazlığı)",
+    "name": "Bireysel dokunulmazlık — Prik Nam Pla ve Çıtırlı Kai Jeow",
+    "winner": "Muhammed Yahya Haliloğlu"
+   }
+  ],
+  "id": "2026-11-26",
+  "immunity": {
+   "detail": "Prik Nam Pla ve Çıtırlı Kai Jeow; kazanan Muhammed (8. dokunulmazlığı)",
    "name": "Bireysel dokunulmazlık — Prik Nam Pla ve Çıtırlı Kai Jeow",
    "winner": "Muhammed Yahya Haliloğlu"
-  }
- ],
- "id": "2026-11-26",
- "immunity": {
-  "detail": "Prik Nam Pla ve Çıtırlı Kai Jeow; kazanan Muhammed (8. dokunulmazlığı)",
-  "name": "Bireysel dokunulmazlık — Prik Nam Pla ve Çıtırlı Kai Jeow",
-  "winner": "Muhammed Yahya Haliloğlu"
- },
- "notes": [
-  "Bireysel dokunulmazlık: Muhammed (Prik Nam Pla ve Çıtırlı Kai Jeow), 8. dokunulmazlığı (+3, 76 → 79); oylarla potaya giren: Ayşe",
-  "Takım oyununun skoru yayımlanmadı; düello eşleşmeleri ve kazananları bilinmiyor — transkript bekleniyor",
-  "Hafta 16'da durum 1-1 (25 Kasım Mavi 5-2, 26 Kasım Kırmızı)"
- ],
- "pot": [
-  "Bahar Kaya",
-  "Ayşe Nur İnal"
- ],
- "source": "web",
- "summary": "16. haftanın ikinci takım oyununu (Fransız mutfağı gecesi) Kırmızı kazandı; haftada durum 1-1. Mavi'nin bireysel dokunulmazlık oyununu (Prik Nam Pla ve Çıtırlı Kai Jeow) Muhammed kazandı, 8. dokunulmazlığı (+3, 76 → 79); oylamada ikinci eleme adayı Ayşe oldu. Pota: Bahar + Ayşe.",
- "teams": {
-  "blue": [
-   "Muhammed Yahya Haliloğlu",
-   "Burçin Oğuz",
-   "Tolga Çakuş",
-   "Elif Nilay Özgen",
-   "Şadi Altınay",
+  },
+  "notes": [
+   "Bireysel dokunulmazlık: Muhammed (Prik Nam Pla ve Çıtırlı Kai Jeow), 8. dokunulmazlığı (+3, 76 → 79); oylarla potaya giren: Ayşe",
+   "Takım oyununun skoru yayımlanmadı; düello eşleşmeleri ve kazananları bilinmiyor — transkript bekleniyor",
+   "Hafta 16'da durum 1-1 (25 Kasım Mavi 5-2, 26 Kasım Kırmızı)"
+  ],
+  "pot": [
+   "Bahar Kaya",
    "Ayşe Nur İnal"
   ],
-  "red": [
-   "Eyüp Can Güneş",
-   "Bahar Kaya",
-   "Armağan Kırant",
-   "Enes Vardar",
-   "Tolgahan Özden"
-  ]
- },
- "title": "İkinci takım oyunu: Fransız mutfağı — Kırmızı kazandı, Ayşe aday",
- "week": "16. Hafta",
- "weekday": "Perşembe"
-},
-{
- "candidates": [],
- "captains": {
-  "blue": "Muhammed Yahya Haliloğlu",
-  "red": "Eyüp Can Güneş"
- },
- "date": "25 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Mavi 5-2 kazandı. Kavun Dolması düellosunda Enes, Muhammed'i yendi (+1); Kırmızı'nın kazananları Enes ve Eyüp Can. Mavi'nin diğer düello eşleşmeleri ve kazananları bilinmiyor — transkript bekleniyor.",
-   "name": "Takım oyunu",
-   "winner": "Mavi 5-2"
+  "source": "web",
+  "summary": "16. haftanın ikinci takım oyununu (Fransız mutfağı gecesi) Kırmızı kazandı; haftada durum 1-1. Mavi'nin bireysel dokunulmazlık oyununu (Prik Nam Pla ve Çıtırlı Kai Jeow) Muhammed kazandı, 8. dokunulmazlığı (+3, 76 → 79); oylamada ikinci eleme adayı Ayşe oldu. Pota: Bahar + Ayşe.",
+  "teams": {
+   "blue": [
+    "Muhammed Yahya Haliloğlu",
+    "Burçin Oğuz",
+    "Tolga Çakuş",
+    "Elif Nilay Özgen",
+    "Şadi Altınay",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Eyüp Can Güneş",
+    "Bahar Kaya",
+    "Armağan Kırant",
+    "Enes Vardar",
+    "Tolgahan Özden"
+   ]
   },
-  {
+  "title": "İkinci takım oyunu: Fransız mutfağı — Kırmızı kazandı, Ayşe aday",
+  "week": "16. Hafta",
+  "weekday": "Perşembe"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Eyüp Can Güneş"
+  },
+  "date": "25 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Mavi 5-2 kazandı. Kavun Dolması düellosunda Enes, Muhammed'i yendi (+1); Kırmızı'nın kazananları Enes ve Eyüp Can. Mavi'nin diğer düello eşleşmeleri ve kazananları bilinmiyor — transkript bekleniyor.",
+    "name": "Takım oyunu",
+    "winner": "Mavi 5-2"
+   },
+   {
+    "detail": "Kırmızı takımının bireysel dokunulmazlık oyunu — kazanan Tolgahan (muşmula yemeğiyle; 7. dokunulmazlığı)",
+    "name": "Bireysel dokunulmazlık",
+    "winner": "Tolgahan Özden"
+   }
+  ],
+  "id": "2026-11-25",
+  "immunity": {
    "detail": "Kırmızı takımının bireysel dokunulmazlık oyunu — kazanan Tolgahan (muşmula yemeğiyle; 7. dokunulmazlığı)",
    "name": "Bireysel dokunulmazlık",
    "winner": "Tolgahan Özden"
-  }
- ],
- "id": "2026-11-25",
- "immunity": {
-  "detail": "Kırmızı takımının bireysel dokunulmazlık oyunu — kazanan Tolgahan (muşmula yemeğiyle; 7. dokunulmazlığı)",
-  "name": "Bireysel dokunulmazlık",
-  "winner": "Tolgahan Özden"
- },
- "notes": [
-  "24 Kasım Öğretmenler Günü ödül oyunu takım oyunu değildi (Armağan kazandı, 100.000 TL); puan değiştirmedi",
-  "25 Kasım düello yemek adları ve eşleşmeleri bilinmiyor — transkript bekleniyor; düello puanları snapshot'a MK'nın isteğiyle bu seferlik işlenmedi (yemekler siteye konmadı)",
-  "Bireysel dokunulmazlık: Tolgahan (muşmula), 7. dokunulmazlığı (+3, 42 → 45); oylarla potaya giren: Bahar"
- ],
- "pot": [
-  "Bahar Kaya"
- ],
- "source": "MK",
- "summary": "16. haftanın ilk takım oyununu Mavi 5-2 kazandı. Kavun Dolması düellosunda Enes, Muhammed'i yendi; bireysel dokunulmazlığı Tolgahan (muşmula) kazandı, Bahar oylarla potaya girdi.",
- "teams": {
-  "blue": [
-   "Muhammed Yahya Haliloğlu",
-   "Burçin Oğuz",
-   "Tolga Çakuş",
-   "Elif Nilay Özgen",
-   "Şadi Altınay",
-   "Ayşe Nur İnal"
-  ],
-  "red": [
-   "Eyüp Can Güneş",
-   "Bahar Kaya",
-   "Armağan Kırant",
-   "Enes Vardar",
-   "Tolgahan Özden"
-  ]
- },
- "title": "Takım oyunu: Mavi 5-2 kazandı; dokunulmazlık Tolgahan'ın, potada Bahar",
- "week": "16. Hafta",
- "weekday": "Çarşamba"
-},
-{
- "candidates": [],
- "captains": {
-  "blue": "Muhammed Yahya Haliloğlu",
-  "red": "Eyüp Can Güneş"
- },
- "date": "23 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Kaptanlık oyununda en iyi döneri Muhammed yaptı, Mavi kaptan oldu ve Kırmızı kaptan olarak Eyüp Can'ı seçti",
-   "name": "Kaptanlık oyunu",
-   "winner": "Muhammed Yahya Haliloğlu — Mavi kaptan"
-  }
- ],
- "id": "2026-11-23",
- "immunity": null,
- "notes": [
-  "Kaptanlık +1'er puan: Muhammed 78 → 79, Eyüp Can 51 → 52",
-  "Muhammed'in 3. kaptanlığı; sezon lideri"
- ],
- "pot": [],
- "source": "web + MK",
- "summary": "16. hafta kaptanlık gecesi: en iyi döneri Muhammed yaptı, Mavi kaptan oldu ve Kırmızı kaptan olarak Eyüp Can'ı seçti. Mavi: Muhammed, Burçin, Tolga, Nilay, Şadi, Ayşe; Kırmızı: Eyüp Can, Bahar, Armağan, Enes, Tolgahan.",
- "teams": {
-  "blue": [
-   "Muhammed Yahya Haliloğlu",
-   "Burçin Oğuz",
-   "Tolga Çakuş",
-   "Elif Nilay Özgen",
-   "Şadi Altınay",
-   "Ayşe Nur İnal"
-  ],
-  "red": [
-   "Eyüp Can Güneş",
-   "Bahar Kaya",
-   "Armağan Kırant",
-   "Enes Vardar",
-   "Tolgahan Özden"
-  ]
- },
- "title": "Kaptanlık gecesi: Muhammed Mavi kaptan, Eyüp Can Kırmızı kaptan",
- "week": "16. Hafta",
- "weekday": "Pazartesi"
-},
-{
- "candidates": [],
- "captains": {
-  "blue": "Ayşe Nur İnal",
-  "red": "Şükran Boyraz"
- },
- "date": "22 Kasım 2026",
- "eliminated": "Şükran Boyraz",
- "games": [
-  {
-   "detail": "Ana ürün yer elması; tur toplamları: Armağan 21.5, Şükran 21, Şadi 20.5, Tolgahan 17.5 (şef başına puan dağılımı MK transkriptinden)",
-   "name": "Eleme 1. tur — Yer elması",
-   "winner": null
   },
-  {
-   "detail": "Somer Şef'in imza tabağı 'Ben Saksı Değilim'; tur toplamları: Armağan 20.5, Şadi 19, Tolgahan 17.5, Şükran 13 (şef başına puan dağılımı MK transkriptinden). Genel toplam: Armağan 42, Şadi 39.5, Tolgahan 35, Şükran 34 — en düşük toplamla Şükran elendi",
-   "name": "Eleme 2. tur — Ben Saksı Değilim",
-   "winner": null
-  }
- ],
- "id": "2026-11-22",
- "immunity": null,
- "notes": [
-  "Şef başına puan dağılımı MK'nin transkriptinden geldi (24 Kasım 2026); Tolgahan 2. tur toplamı 17.5 (web kaynaklarındaki 18 hatalıydı)",
-  "Armağan potadan ilk çıkan, Şadi ikinci; son ikili Şükran + Tolgahan"
- ],
- "pot": [
-  "Şükran Boyraz",
-  "Tolgahan Özden",
-  "Şadi Altınay",
-  "Armağan Kırant"
- ],
- "source": "web + MK",
- "summary": "Eleme gecesi: 1. tur yer elmasında Armağan 21.5 ile lider, Tolgahan 17.5 ile son. 2. tur 'Ben Saksı Değilim'de Armağan 20.5 ile turu kazandı. Genel toplam: Armağan 42, Şadi 39.5, Tolgahan 35, Şükran 34 — Şükran Boyraz elendi. Kalan 11 yarışmacı.",
- "teams": {
-  "blue": [
-   "Ayşe Nur İnal",
-   "Tolga Çakuş",
-   "Bahar Kaya",
-   "Enes Vardar",
-   "Eyüp Can Güneş",
-   "Tolgahan Özden"
+  "notes": [
+   "24 Kasım Öğretmenler Günü ödül oyunu takım oyunu değildi (Armağan kazandı, 100.000 TL); puan değiştirmedi",
+   "25 Kasım düello yemek adları ve eşleşmeleri bilinmiyor — transkript bekleniyor; düello puanları snapshot'a MK'nın isteğiyle bu seferlik işlenmedi (yemekler siteye konmadı)",
+   "Bireysel dokunulmazlık: Tolgahan (muşmula), 7. dokunulmazlığı (+3, 42 → 45); oylarla potaya giren: Bahar"
   ],
-  "red": [
+  "pot": [
+   "Bahar Kaya"
+  ],
+  "source": "MK",
+  "summary": "16. haftanın ilk takım oyununu Mavi 5-2 kazandı. Kavun Dolması düellosunda Enes, Muhammed'i yendi; bireysel dokunulmazlığı Tolgahan (muşmula) kazandı, Bahar oylarla potaya girdi.",
+  "teams": {
+   "blue": [
+    "Muhammed Yahya Haliloğlu",
+    "Burçin Oğuz",
+    "Tolga Çakuş",
+    "Elif Nilay Özgen",
+    "Şadi Altınay",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Eyüp Can Güneş",
+    "Bahar Kaya",
+    "Armağan Kırant",
+    "Enes Vardar",
+    "Tolgahan Özden"
+   ]
+  },
+  "title": "Takım oyunu: Mavi 5-2 kazandı; dokunulmazlık Tolgahan'ın, potada Bahar",
+  "week": "16. Hafta",
+  "weekday": "Çarşamba"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Eyüp Can Güneş"
+  },
+  "date": "23 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Kaptanlık oyununda en iyi döneri Muhammed yaptı, Mavi kaptan oldu ve Kırmızı kaptan olarak Eyüp Can'ı seçti",
+    "name": "Kaptanlık oyunu",
+    "winner": "Muhammed Yahya Haliloğlu — Mavi kaptan"
+   }
+  ],
+  "id": "2026-11-23",
+  "immunity": null,
+  "notes": [
+   "Kaptanlık +1'er puan: Muhammed 78 → 79, Eyüp Can 51 → 52",
+   "Muhammed'in 3. kaptanlığı; sezon lideri"
+  ],
+  "pot": [],
+  "source": "web + MK",
+  "summary": "16. hafta kaptanlık gecesi: en iyi döneri Muhammed yaptı, Mavi kaptan oldu ve Kırmızı kaptan olarak Eyüp Can'ı seçti. Mavi: Muhammed, Burçin, Tolga, Nilay, Şadi, Ayşe; Kırmızı: Eyüp Can, Bahar, Armağan, Enes, Tolgahan.",
+  "teams": {
+   "blue": [
+    "Muhammed Yahya Haliloğlu",
+    "Burçin Oğuz",
+    "Tolga Çakuş",
+    "Elif Nilay Özgen",
+    "Şadi Altınay",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Eyüp Can Güneş",
+    "Bahar Kaya",
+    "Armağan Kırant",
+    "Enes Vardar",
+    "Tolgahan Özden"
+   ]
+  },
+  "title": "Kaptanlık gecesi: Muhammed Mavi kaptan, Eyüp Can Kırmızı kaptan",
+  "week": "16. Hafta",
+  "weekday": "Pazartesi"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Ayşe Nur İnal",
+   "red": "Şükran Boyraz"
+  },
+  "date": "22 Kasım 2026",
+  "eliminated": "Şükran Boyraz",
+  "games": [
+   {
+    "detail": "Ana ürün yer elması; tur toplamları: Armağan 21.5, Şükran 21, Şadi 20.5, Tolgahan 17.5 (şef başına puan dağılımı MK transkriptinden)",
+    "name": "Eleme 1. tur — Yer elması",
+    "winner": null
+   },
+   {
+    "detail": "Somer Şef'in imza tabağı 'Ben Saksı Değilim'; tur toplamları: Armağan 20.5, Şadi 19, Tolgahan 17.5, Şükran 13 (şef başına puan dağılımı MK transkriptinden). Genel toplam: Armağan 42, Şadi 39.5, Tolgahan 35, Şükran 34 — en düşük toplamla Şükran elendi",
+    "name": "Eleme 2. tur — Ben Saksı Değilim",
+    "winner": null
+   }
+  ],
+  "id": "2026-11-22",
+  "immunity": null,
+  "notes": [
+   "Şef başına puan dağılımı MK'nin transkriptinden geldi (24 Kasım 2026); Tolgahan 2. tur toplamı 17.5 (web kaynaklarındaki 18 hatalıydı)",
+   "Armağan potadan ilk çıkan, Şadi ikinci; son ikili Şükran + Tolgahan"
+  ],
+  "pot": [
    "Şükran Boyraz",
-   "Muhammed Yahya Haliloğlu",
-   "Armağan Kırant",
-   "Elif Nilay Özgen",
+   "Tolgahan Özden",
    "Şadi Altınay",
-   "Burçin Oğuz"
-  ]
- },
- "title": "Eleme: Şükran elendi",
- "week": "15. Hafta",
- "weekday": "Pazar"
-},
-{
- "candidates": [
-  "Armağan Kırant"
- ],
- "captains": {
-  "blue": "Ayşe Nur İnal",
-  "red": "Şükran Boyraz"
- },
- "date": "21 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Misafir jüri (Kadir Ezildi, Yasemin Sakallıoğlu, Sibel Turnagöl) 5 tabağı puanladı — toplam 15 puan: Mavi 8, Kırmızı 7 (Kadir 2-3, Yasemin 4-1, Sibel 2-3). Düellolar: Zeytinyağlı dolma (Nilay–Enes, kazanan Nilay), Çorba (Burçin–Bahar, kazanan Bahar), Avcı böreği (Şükran + Armağan–Tolga, yarım puan), Patlıcan yemeği (Muhammed–Eyüp Can, kazanan Eyüp Can), Tatlı (Şadi–Tolgahan, kazanan Şadi).",
-   "name": "Takım oyunu — Misafir jüri",
-   "winner": "Mavi 8-7"
+   "Armağan Kırant"
+  ],
+  "source": "web + MK",
+  "summary": "Eleme gecesi: 1. tur yer elmasında Armağan 21.5 ile lider, Tolgahan 17.5 ile son. 2. tur 'Ben Saksı Değilim'de Armağan 20.5 ile turu kazandı. Genel toplam: Armağan 42, Şadi 39.5, Tolgahan 35, Şükran 34 — Şükran Boyraz elendi. Kalan 11 yarışmacı.",
+  "teams": {
+   "blue": [
+    "Ayşe Nur İnal",
+    "Tolga Çakuş",
+    "Bahar Kaya",
+    "Enes Vardar",
+    "Eyüp Can Güneş",
+    "Tolgahan Özden"
+   ],
+   "red": [
+    "Şükran Boyraz",
+    "Muhammed Yahya Haliloğlu",
+    "Armağan Kırant",
+    "Elif Nilay Özgen",
+    "Şadi Altınay",
+    "Burçin Oğuz"
+   ]
   },
-  {
+  "title": "Eleme: Şükran elendi",
+  "week": "15. Hafta",
+  "weekday": "Pazar"
+ },
+ {
+  "candidates": [
+   "Armağan Kırant"
+  ],
+  "captains": {
+   "blue": "Ayşe Nur İnal",
+   "red": "Şükran Boyraz"
+  },
+  "date": "21 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Misafir jüri (Kadir Ezildi, Yasemin Sakallıoğlu, Sibel Turnagöl) 5 tabağı puanladı — toplam 15 puan: Mavi 8, Kırmızı 7 (Kadir 2-3, Yasemin 4-1, Sibel 2-3). Düellolar: Zeytinyağlı dolma (Nilay–Enes, kazanan Nilay), Çorba (Burçin–Bahar, kazanan Bahar), Avcı böreği (Şükran + Armağan–Tolga, yarım puan), Patlıcan yemeği (Muhammed–Eyüp Can, kazanan Eyüp Can), Tatlı (Şadi–Tolgahan, kazanan Şadi).",
+    "name": "Takım oyunu — Misafir jüri",
+    "winner": "Mavi 8-7"
+   },
+   {
+    "detail": "Kırmızı takımının bireysel dokunulmazlık oyunu — kazanan Nilay (yemek bilinmiyor; transkript bekleniyor)",
+    "name": "Bireysel dokunulmazlık",
+    "winner": "Elif Nilay Özgen"
+   }
+  ],
+  "id": "2026-11-21",
+  "immunity": {
    "detail": "Kırmızı takımının bireysel dokunulmazlık oyunu — kazanan Nilay (yemek bilinmiyor; transkript bekleniyor)",
    "name": "Bireysel dokunulmazlık",
    "winner": "Elif Nilay Özgen"
-  }
- ],
- "id": "2026-11-21",
- "immunity": {
-  "detail": "Kırmızı takımının bireysel dokunulmazlık oyunu — kazanan Nilay (yemek bilinmiyor; transkript bekleniyor)",
-  "name": "Bireysel dokunulmazlık",
-  "winner": "Elif Nilay Özgen"
- },
- "notes": [
-  "Misafir jüri: Kadir Ezildi (Mavi 2 – Kırmızı 3), Yasemin Sakallıoğlu (4-1), Sibel Turnagöl (2-3); genel skor Mavi 8 – Kırmızı 7",
-  "Avcı böreği Şükran + Armağan ikilisi Tolga'ya karşı oynandı; ikili kazandı (MK 'yarım puan' dedi)",
-  "Bireysel dokunulmazlık: Nilay (yemek bilinmiyor)",
-  "Armağan potaya girdi (4. aday, konsey oylaması — yeni sistem); pota 4 kişi tamamlandı",
-  "20 Kasım ödül oyunu takım oyunu değildi (Armağan kazandı, 100.000 TL); karta işlenmedi"
- ],
- "pot": [
-  "Şükran Boyraz",
-  "Tolgahan Özden",
-  "Şadi Altınay",
-  "Armağan Kırant"
- ],
- "source": "MK",
- "summary": "15. haftanın dördüncü ve son takım oyununu (misafir jüri) Mavi 8-7 kazandı; haftayı Mavi 3-1 aldı. Kırmızı'nın bireysel dokunulmazlık oyununu Nilay kazandı; oylamada dördüncü eleme adayı Armağan oldu. Pota: Şükran + Tolgahan + Şadi + Armağan (4 kişi, yeni sistem).",
- "teams": {
-  "blue": [
-   "Ayşe Nur İnal",
-   "Tolga Çakuş",
-   "Bahar Kaya",
-   "Enes Vardar",
-   "Eyüp Can Güneş",
-   "Tolgahan Özden"
-  ],
-  "red": [
-   "Şükran Boyraz",
-   "Muhammed Yahya Haliloğlu",
-   "Armağan Kırant",
-   "Elif Nilay Özgen",
-   "Şadi Altınay",
-   "Burçin Oğuz"
-  ]
- },
- "title": "Dördüncü takım oyunu: Misafir jüri — Mavi 8-7 kazandı, Armağan aday",
- "week": "15. Hafta",
- "weekday": "Cumartesi"
-},
-{
- "candidates": [
-  "Şadi Altınay"
- ],
- "captains": {
-  "blue": "Ayşe Nur İnal",
-  "red": "Şükran Boyraz"
- },
- "date": "19 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Tatlı gecesi, 7 düello: Kalburbastı (Burçin–Tolgahan, kazanan Burçin), Burma Kadayıf (Şükran–Ayşe, kazanan Şükran), Şambali (Muhammed–Enes, kazanan Muhammed; 3-0), Saç Arası (Nilay–Eyüp Can, kazanan Eyüp Can; 3-1), Taş Kadayıf (Armağan–Tolga, kazanan Tolga; 3-2), Yoğurt Tatlısı (Şadi–Bahar, kazanan Bahar; 3-3), Dilberdudağı (tüm takım, kazanan Tolga; 4-3).",
-   "name": "Takım oyunu — Tatlılar",
-   "winner": "Mavi 4-3"
   },
-  {
-   "detail": "Kırmızı takımının bireysel dokunulmazlık oyunu — Kinoa, kazanan Armağan",
+  "notes": [
+   "Misafir jüri: Kadir Ezildi (Mavi 2 – Kırmızı 3), Yasemin Sakallıoğlu (4-1), Sibel Turnagöl (2-3); genel skor Mavi 8 – Kırmızı 7",
+   "Avcı böreği Şükran + Armağan ikilisi Tolga'ya karşı oynandı; ikili kazandı (MK 'yarım puan' dedi)",
+   "Bireysel dokunulmazlık: Nilay (yemek bilinmiyor)",
+   "Armağan potaya girdi (4. aday, konsey oylaması — yeni sistem); pota 4 kişi tamamlandı",
+   "20 Kasım ödül oyunu takım oyunu değildi (Armağan kazandı, 100.000 TL); karta işlenmedi"
+  ],
+  "pot": [
+   "Şükran Boyraz",
+   "Tolgahan Özden",
+   "Şadi Altınay",
+   "Armağan Kırant"
+  ],
+  "source": "MK",
+  "summary": "15. haftanın dördüncü ve son takım oyununu (misafir jüri) Mavi 8-7 kazandı; haftayı Mavi 3-1 aldı. Kırmızı'nın bireysel dokunulmazlık oyununu Nilay kazandı; oylamada dördüncü eleme adayı Armağan oldu. Pota: Şükran + Tolgahan + Şadi + Armağan (4 kişi, yeni sistem).",
+  "teams": {
+   "blue": [
+    "Ayşe Nur İnal",
+    "Tolga Çakuş",
+    "Bahar Kaya",
+    "Enes Vardar",
+    "Eyüp Can Güneş",
+    "Tolgahan Özden"
+   ],
+   "red": [
+    "Şükran Boyraz",
+    "Muhammed Yahya Haliloğlu",
+    "Armağan Kırant",
+    "Elif Nilay Özgen",
+    "Şadi Altınay",
+    "Burçin Oğuz"
+   ]
+  },
+  "title": "Dördüncü takım oyunu: Misafir jüri — Mavi 8-7 kazandı, Armağan aday",
+  "week": "15. Hafta",
+  "weekday": "Cumartesi"
+ },
+ {
+  "candidates": [
+   "Şadi Altınay"
+  ],
+  "captains": {
+   "blue": "Ayşe Nur İnal",
+   "red": "Şükran Boyraz"
+  },
+  "date": "19 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Tatlı gecesi, 7 düello: Kalburbastı (Burçin–Tolgahan, kazanan Burçin), Burma Kadayıf (Şükran–Ayşe, kazanan Şükran), Şambali (Muhammed–Enes, kazanan Muhammed; 3-0), Saç Arası (Nilay–Eyüp Can, kazanan Eyüp Can; 3-1), Taş Kadayıf (Armağan–Tolga, kazanan Tolga; 3-2), Yoğurt Tatlısı (Şadi–Bahar, kazanan Bahar; 3-3), Dilberdudağı (tüm takım, kazanan Tolga; 4-3).",
+    "name": "Takım oyunu — Tatlılar",
+    "winner": "Mavi 4-3"
+   },
+   {
+    "detail": "Kırmızı takımının bireysel dokunulmazlık oyunu — Kinoa, kazanan Armağan",
+    "name": "Bireysel dokunulmazlık — Kinoa",
+    "winner": "Armağan Kırant"
+   }
+  ],
+  "id": "2026-11-19",
+  "immunity": {
+   "detail": "Kinoa, kazanan Armağan",
    "name": "Bireysel dokunulmazlık — Kinoa",
    "winner": "Armağan Kırant"
-  }
- ],
- "id": "2026-11-19",
- "immunity": {
-  "detail": "Kinoa, kazanan Armağan",
-  "name": "Bireysel dokunulmazlık — Kinoa",
-  "winner": "Armağan Kırant"
+  },
+  "notes": [
+   "Bireysel dokunulmazlık: Armağan (Kinoa)",
+   "Oylamada Şadi potaya gitti (oybirliği)"
+  ],
+  "pot": [
+   "Şükran Boyraz",
+   "Tolgahan Özden",
+   "Şadi Altınay"
+  ],
+  "source": "MK",
+  "summary": "15. haftanın üçüncü takım oyununu (tatlı gecesi) Mavi 4-3 kazandı; haftada 2-1 Mavi önde. Kırmızı'nın bireysel dokunulmazlık oyununu (Kinoa) Armağan kazandı; oylamada üçüncü eleme adayı Şadi oldu (oybirliği). Pota: Şükran + Tolgahan + Şadi.",
+  "teams": {
+   "blue": [
+    "Ayşe Nur İnal",
+    "Tolga Çakuş",
+    "Bahar Kaya",
+    "Enes Vardar",
+    "Eyüp Can Güneş",
+    "Tolgahan Özden"
+   ],
+   "red": [
+    "Şükran Boyraz",
+    "Muhammed Yahya Haliloğlu",
+    "Armağan Kırant",
+    "Elif Nilay Özgen",
+    "Şadi Altınay",
+    "Burçin Oğuz"
+   ]
+  },
+  "title": "Üçüncü takım oyunu: Tatlılar — Mavi 4-3 kazandı, Şadi aday",
+  "week": "15. Hafta",
+  "weekday": "Perşembe"
  },
- "notes": [
-  "Bireysel dokunulmazlık: Armağan (Kinoa)",
-  "Oylamada Şadi potaya gitti (oybirliği)"
- ],
- "pot": [
-  "Şükran Boyraz",
-  "Tolgahan Özden",
-  "Şadi Altınay"
- ],
- "source": "MK",
- "summary": "15. haftanın üçüncü takım oyununu (tatlı gecesi) Mavi 4-3 kazandı; haftada 2-1 Mavi önde. Kırmızı'nın bireysel dokunulmazlık oyununu (Kinoa) Armağan kazandı; oylamada üçüncü eleme adayı Şadi oldu (oybirliği). Pota: Şükran + Tolgahan + Şadi.",
- "teams": {
-  "blue": [
-   "Ayşe Nur İnal",
-   "Tolga Çakuş",
-   "Bahar Kaya",
-   "Enes Vardar",
-   "Eyüp Can Güneş",
+ {
+  "candidates": [
    "Tolgahan Özden"
   ],
-  "red": [
-   "Şükran Boyraz",
-   "Muhammed Yahya Haliloğlu",
-   "Armağan Kırant",
-   "Elif Nilay Özgen",
-   "Şadi Altınay",
-   "Burçin Oğuz"
-  ]
- },
- "title": "Üçüncü takım oyunu: Tatlılar — Mavi 4-3 kazandı, Şadi aday",
- "week": "15. Hafta",
- "weekday": "Perşembe"
-},
-{
- "candidates": [
-  "Tolgahan Özden"
- ],
- "captains": {
-  "blue": "Ayşe Nur İnal",
-  "red": "Şükran Boyraz"
- },
- "date": "18 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Dolma gecesi, 7 düello: Kaburga dolması (Eyüp Can–Muhammed, kazanan Muhammed; şefler Eyüp'ün kararını sorguladı, Eyüp'e kızdı), İşkembe dolması (Ayşe–Burçin, kazanan Burçin), Lahana dolması (Tolgahan–Nilay, kazanan Nilay; 3-0), Elma dolması (Bahar–Şükran, kazanan Bahar; 3-1), Taçkana (Enes–Armağan, kazanan Armağan; 4-1), Soğan dolması (Tolga–Şadi, kazanan Tolga; 4-2), Mumbar (Tolga–Şükran, kazanan Şükran — gecenin yemeği; 5-2).",
-   "name": "Takım oyunu — Dolmalar",
-   "winner": "Kırmızı 5-2"
+  "captains": {
+   "blue": "Ayşe Nur İnal",
+   "red": "Şükran Boyraz"
   },
-  {
-   "detail": "Mavi takımının bireysel dokunulmazlık oyunu — sıfır atık yaratıcı tabaklar; final ikilisi Enes + Bahar, kazanan Enes",
+  "date": "18 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Dolma gecesi, 7 düello: Kaburga dolması (Eyüp Can–Muhammed, kazanan Muhammed; şefler Eyüp'ün kararını sorguladı, Eyüp'e kızdı), İşkembe dolması (Ayşe–Burçin, kazanan Burçin), Lahana dolması (Tolgahan–Nilay, kazanan Nilay; 3-0), Elma dolması (Bahar–Şükran, kazanan Bahar; 3-1), Taçkana (Enes–Armağan, kazanan Armağan; 4-1), Soğan dolması (Tolga–Şadi, kazanan Tolga; 4-2), Mumbar (Tolga–Şükran, kazanan Şükran — gecenin yemeği; 5-2).",
+    "name": "Takım oyunu — Dolmalar",
+    "winner": "Kırmızı 5-2"
+   },
+   {
+    "detail": "Mavi takımının bireysel dokunulmazlık oyunu — sıfır atık yaratıcı tabaklar; final ikilisi Enes + Bahar, kazanan Enes",
+    "name": "Bireysel dokunulmazlık — Sıfır atık yaratıcı tabaklar",
+    "winner": "Enes Vardar"
+   }
+  ],
+  "id": "2026-11-18",
+  "immunity": {
+   "detail": "Sıfır atık yaratıcı tabaklar; final ikilisi Enes + Bahar, kazanan Enes",
    "name": "Bireysel dokunulmazlık — Sıfır atık yaratıcı tabaklar",
    "winner": "Enes Vardar"
-  }
- ],
- "id": "2026-11-18",
- "immunity": {
-  "detail": "Sıfır atık yaratıcı tabaklar; final ikilisi Enes + Bahar, kazanan Enes",
-  "name": "Bireysel dokunulmazlık — Sıfır atık yaratıcı tabaklar",
-  "winner": "Enes Vardar"
- },
- "notes": [
-  "Gecenin yemeği: Şükran'ın Mumbar'ı",
-  "Bireysel dokunulmazlık: Enes (sıfır atık yaratıcı tabaklar; final ikilisi Enes + Bahar)",
-  "Oylamada Tolgahan potaya gitti; Eyüp, Tolga'nın ona oy vermemesiyle kurtuldu"
- ],
- "pot": [
-  "Şükran Boyraz",
-  "Tolgahan Özden"
- ],
- "source": "MK",
- "summary": "15. haftanın ikinci takım oyununu (dolma gecesi) Kırmızı 5-2 kazandı. Gecenin yemeği Şükran'ın Mumbar'ı. Mavi'nin bireysel dokunulmazlık oyununu (sıfır atık yaratıcı tabaklar) Enes kazandı; oylamada ikinci eleme adayı Tolgahan oldu. Pota: Şükran + Tolgahan.",
- "teams": {
-  "blue": [
-   "Ayşe Nur İnal",
-   "Tolga Çakuş",
-   "Bahar Kaya",
-   "Enes Vardar",
-   "Eyüp Can Güneş",
+  },
+  "notes": [
+   "Gecenin yemeği: Şükran'ın Mumbar'ı",
+   "Bireysel dokunulmazlık: Enes (sıfır atık yaratıcı tabaklar; final ikilisi Enes + Bahar)",
+   "Oylamada Tolgahan potaya gitti; Eyüp, Tolga'nın ona oy vermemesiyle kurtuldu"
+  ],
+  "pot": [
+   "Şükran Boyraz",
    "Tolgahan Özden"
   ],
-  "red": [
-   "Şükran Boyraz",
-   "Muhammed Yahya Haliloğlu",
-   "Armağan Kırant",
-   "Elif Nilay Özgen",
-   "Şadi Altınay",
-   "Burçin Oğuz"
-  ]
- },
- "title": "İkinci takım oyunu: Dolmalar — Kırmızı 5-2 kazandı, Tolgahan aday",
- "week": "15. Hafta",
- "weekday": "Çarşamba"
-},
-{
- "candidates": [
-  "Şükran Boyraz"
- ],
- "captains": {
-  "blue": "Ayşe Nur İnal",
-  "red": "Şükran Boyraz"
- },
- "date": "17 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Kiş/tart gecesi, 7 düello: Kiş (Muhammed–Eyüp Can, kazanan Eyüp Can), Kiş (Burçin–Bahar, kazanan Burçin), Mantarlı Kiş (Şükran–Tolga/Bahar, kazanan Tolga; Kırmızı'nınki çok yanmış), Ahtapotlu Kiş (Nilay–Tolgahan, kazanan Nilay — gecenin yemeği), Armutlu Tart (Muhammed–Ayşe/Bahar, kazanan Mavi), Elmalı Tart (Enes–herkes, kazanan Enes), Meyveli Tart (Ayşe–Şadi, kazanan Ayşe).",
-   "name": "Takım oyunu — Kiş/Tart",
-   "winner": "Mavi 5-2"
+  "source": "MK",
+  "summary": "15. haftanın ikinci takım oyununu (dolma gecesi) Kırmızı 5-2 kazandı. Gecenin yemeği Şükran'ın Mumbar'ı. Mavi'nin bireysel dokunulmazlık oyununu (sıfır atık yaratıcı tabaklar) Enes kazandı; oylamada ikinci eleme adayı Tolgahan oldu. Pota: Şükran + Tolgahan.",
+  "teams": {
+   "blue": [
+    "Ayşe Nur İnal",
+    "Tolga Çakuş",
+    "Bahar Kaya",
+    "Enes Vardar",
+    "Eyüp Can Güneş",
+    "Tolgahan Özden"
+   ],
+   "red": [
+    "Şükran Boyraz",
+    "Muhammed Yahya Haliloğlu",
+    "Armağan Kırant",
+    "Elif Nilay Özgen",
+    "Şadi Altınay",
+    "Burçin Oğuz"
+   ]
   },
-  {
+  "title": "İkinci takım oyunu: Dolmalar — Kırmızı 5-2 kazandı, Tolgahan aday",
+  "week": "15. Hafta",
+  "weekday": "Çarşamba"
+ },
+ {
+  "candidates": [
+   "Şükran Boyraz"
+  ],
+  "captains": {
+   "blue": "Ayşe Nur İnal",
+   "red": "Şükran Boyraz"
+  },
+  "date": "17 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Kiş/tart gecesi, 7 düello: Kiş (Muhammed–Eyüp Can, kazanan Eyüp Can), Kiş (Burçin–Bahar, kazanan Burçin), Mantarlı Kiş (Şükran–Tolga/Bahar, kazanan Tolga; Kırmızı'nınki çok yanmış), Ahtapotlu Kiş (Nilay–Tolgahan, kazanan Nilay — gecenin yemeği), Armutlu Tart (Muhammed–Ayşe/Bahar, kazanan Mavi), Elmalı Tart (Enes–herkes, kazanan Enes), Meyveli Tart (Ayşe–Şadi, kazanan Ayşe).",
+    "name": "Takım oyunu — Kiş/Tart",
+    "winner": "Mavi 5-2"
+   },
+   {
+    "detail": "Hatay Mortadella; kazanan Nilay",
+    "name": "Bireysel dokunulmazlık — Hatay Mortadella",
+    "winner": "Elif Nilay Özgen"
+   }
+  ],
+  "id": "2026-11-17",
+  "immunity": {
    "detail": "Hatay Mortadella; kazanan Nilay",
    "name": "Bireysel dokunulmazlık — Hatay Mortadella",
    "winner": "Elif Nilay Özgen"
-  }
- ],
- "id": "2026-11-17",
- "immunity": {
-  "detail": "Hatay Mortadella; kazanan Nilay",
-  "name": "Bireysel dokunulmazlık — Hatay Mortadella",
-  "winner": "Elif Nilay Özgen"
- },
- "notes": [
-  "Kırmızı takımda tüm kiş hamurlarını Armağan yaptı (Şadi'ninki hariç) — Şadi hariç her tabakta Armağan var",
-  "Oylamada Nilay'ın adı yazılmadı (bireysel dokunulmazlık)",
-  "Pota: Şükran (17 Kas)"
- ],
- "pot": [
-  "Şükran Boyraz"
- ],
- "source": "MK",
- "summary": "15. haftanın ilk takım oyununu (kiş/tart gecesi) Mavi 5-2 kazandı. Bireysel dokunulmazlığı Nilay (Hatay Mortadella) aldı; Kırmızı oylamasında haftanın ilk eleme adayı Şükran oldu. Pota: Şükran.",
- "teams": {
-  "blue": [
-   "Ayşe Nur İnal",
-   "Tolga Çakuş",
-   "Bahar Kaya",
-   "Enes Vardar",
-   "Eyüp Can Güneş",
-   "Tolgahan Özden"
-  ],
-  "red": [
-   "Şükran Boyraz",
-   "Muhammed Yahya Haliloğlu",
-   "Armağan Kırant",
-   "Elif Nilay Özgen",
-   "Şadi Altınay",
-   "Burçin Oğuz"
-  ]
- },
- "title": "İlk takım oyunu: Kiş/Tart — Mavi 5-2 kazandı, Şükran aday",
- "week": "15. Hafta",
- "weekday": "Salı"
-},
-{
- "candidates": [],
- "captains": {
-  "blue": "Ayşe Nur İnal",
-  "red": "Şükran Boyraz"
- },
- "date": "16 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Kuru fasulye pilav; son ikiye Ayşe ve Armağan kaldı, klasik kuru fasulyesiyle Ayşe kazandı — Mavi kaptan oldu",
-   "name": "Kaptanlık oyunu",
-   "winner": "Ayşe Nur İnal — Mavi kaptan"
   },
-  {
-   "detail": "Kaptan düellosu (Fransız omlet): Ayşe, Şükran'ı geçti. Ödül olarak karşı takımdan Tolgahan'ı aldı, yerine Burçin'i verdi — gerekçe: Burçin Mavi takımda olmak istemediğini söyledi. Tolga, Muhammed'i almadığı için Ayşe'ye kızdı",
-   "name": "Kaptan düellosu — Fransız omlet",
-   "winner": "Ayşe Nur İnal"
-  }
- ],
- "id": "2026-11-16",
- "immunity": null,
- "notes": [
- ],
- "pot": [],
- "source": "MK",
- "summary": "15. hafta başladı: kaptanlık oyununda (kuru fasulye pilav) son ikiye Ayşe ve Armağan kaldı; klasik kuru fasulyesiyle Ayşe kazandı, Mavi kaptan oldu. Kırmızı kaptan olarak Şükran'ı seçti. Mavi: Tolga, Bahar, Burçin, Enes, Eyüp Can; Kırmızı: Muhammed, Armağan, Nilay, Tolgahan, Şadi. Kaptan düellosunda (Fransız omlet) Ayşe, Şükran'ı geçti; ödül olarak Tolgahan'ı karşı takımdan aldı, yerine Burçin'i verdi (Burçin Mavi'de olmak istemediğini söyledi). Tolga, Muhammed'i almadığı için Ayşe'ye kızdı. Son kadrolar: Mavi — Ayşe, Tolga, Bahar, Enes, Eyüp Can, Tolgahan; Kırmızı — Şükran, Muhammed, Armağan, Nilay, Şadi, Burçin.",
- "teams": {
-  "blue": [
-   "Ayşe Nur İnal",
-   "Tolga Çakuş",
-   "Bahar Kaya",
-   "Enes Vardar",
-   "Eyüp Can Güneş",
-   "Tolgahan Özden"
+  "notes": [
+   "Kırmızı takımda tüm kiş hamurlarını Armağan yaptı (Şadi'ninki hariç) — Şadi hariç her tabakta Armağan var",
+   "Oylamada Nilay'ın adı yazılmadı (bireysel dokunulmazlık)",
+   "Pota: Şükran (17 Kas)"
   ],
-  "red": [
-   "Şükran Boyraz",
-   "Muhammed Yahya Haliloğlu",
-   "Armağan Kırant",
-   "Elif Nilay Özgen",
-   "Şadi Altınay",
-   "Burçin Oğuz"
-  ]
- },
- "title": "Kaptanlık: Ayşe Mavi kaptan",
- "week": "15. Hafta",
- "weekday": "Pazartesi"
-},
-{
- "candidates": [],
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Tolgahan Özden"
- },
- "date": "15 Kasım 2026",
- "eliminated": "Nurten Ocak Tamer",
- "games": [
-  {
-   "detail": "Ana ürün kereviz; şef puanları: Enes 21 (6.5+7+7.5), Burçin 19 (5.5+6.5+7), Bahar 18 (5.5+6+6.5), Nurten 16.5 (5+5.5+6)",
-   "name": "Eleme 1. tur — Kereviz",
-   "winner": null
+  "pot": [
+   "Şükran Boyraz"
+  ],
+  "source": "MK",
+  "summary": "15. haftanın ilk takım oyununu (kiş/tart gecesi) Mavi 5-2 kazandı. Bireysel dokunulmazlığı Nilay (Hatay Mortadella) aldı; Kırmızı oylamasında haftanın ilk eleme adayı Şükran oldu. Pota: Şükran.",
+  "teams": {
+   "blue": [
+    "Ayşe Nur İnal",
+    "Tolga Çakuş",
+    "Bahar Kaya",
+    "Enes Vardar",
+    "Eyüp Can Güneş",
+    "Tolgahan Özden"
+   ],
+   "red": [
+    "Şükran Boyraz",
+    "Muhammed Yahya Haliloğlu",
+    "Armağan Kırant",
+    "Elif Nilay Özgen",
+    "Şadi Altınay",
+    "Burçin Oğuz"
+   ]
   },
-  {
-   "detail": "Ravioli; şef puanları: Burçin 20 (6+7.5+6.5), Enes 19 (6+7+6), Bahar 18 (5.5+6.5+6), Nurten 16.5 (4.5+6+6). Genel toplam: Enes 40, Burçin 39, Bahar 36, Nurten 33 — en düşük toplamla Nurten elendi",
-   "name": "Eleme 2. tur — Ravioli",
-   "winner": null
-  }
- ],
- "id": "2026-11-15",
- "immunity": null,
- "notes": [
- ],
- "pot": [
-  "Nurten Ocak Tamer",
-  "Burçin Oğuz",
-  "Bahar Kaya",
-  "Enes Vardar"
- ],
- "source": "MK",
- "summary": "Eleme gecesi: 1. tur kerevizde Enes 21 ile lider, Nurten 16.5 ile son. 2. tur raviolide Burçin 20 ile turu kazandı. Genel toplam: Enes 40, Burçin 39, Bahar 36, Nurten 33 — Nurten Ocak Tamer elendi. Kalan 12 yarışmacı.",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Eyüp Can Güneş",
-   "Armağan Kırant",
+  "title": "İlk takım oyunu: Kiş/Tart — Mavi 5-2 kazandı, Şükran aday",
+  "week": "15. Hafta",
+  "weekday": "Salı"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Ayşe Nur İnal",
+   "red": "Şükran Boyraz"
+  },
+  "date": "16 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Kuru fasulye pilav; son ikiye Ayşe ve Armağan kaldı, klasik kuru fasulyesiyle Ayşe kazandı — Mavi kaptan oldu",
+    "name": "Kaptanlık oyunu",
+    "winner": "Ayşe Nur İnal — Mavi kaptan"
+   },
+   {
+    "detail": "Kaptan düellosu (Fransız omlet): Ayşe, Şükran'ı geçti. Ödül olarak karşı takımdan Tolgahan'ı aldı, yerine Burçin'i verdi — gerekçe: Burçin Mavi takımda olmak istemediğini söyledi. Tolga, Muhammed'i almadığı için Ayşe'ye kızdı",
+    "name": "Kaptan düellosu — Fransız omlet",
+    "winner": "Ayşe Nur İnal"
+   }
+  ],
+  "id": "2026-11-16",
+  "immunity": null,
+  "notes": [],
+  "pot": [],
+  "source": "MK",
+  "summary": "15. hafta başladı: kaptanlık oyununda (kuru fasulye pilav) son ikiye Ayşe ve Armağan kaldı; klasik kuru fasulyesiyle Ayşe kazandı, Mavi kaptan oldu. Kırmızı kaptan olarak Şükran'ı seçti. Mavi: Tolga, Bahar, Burçin, Enes, Eyüp Can; Kırmızı: Muhammed, Armağan, Nilay, Tolgahan, Şadi. Kaptan düellosunda (Fransız omlet) Ayşe, Şükran'ı geçti; ödül olarak Tolgahan'ı karşı takımdan aldı, yerine Burçin'i verdi (Burçin Mavi'de olmak istemediğini söyledi). Tolga, Muhammed'i almadığı için Ayşe'ye kızdı. Son kadrolar: Mavi — Ayşe, Tolga, Bahar, Enes, Eyüp Can, Tolgahan; Kırmızı — Şükran, Muhammed, Armağan, Nilay, Şadi, Burçin.",
+  "teams": {
+   "blue": [
+    "Ayşe Nur İnal",
+    "Tolga Çakuş",
+    "Bahar Kaya",
+    "Enes Vardar",
+    "Eyüp Can Güneş",
+    "Tolgahan Özden"
+   ],
+   "red": [
+    "Şükran Boyraz",
+    "Muhammed Yahya Haliloğlu",
+    "Armağan Kırant",
+    "Elif Nilay Özgen",
+    "Şadi Altınay",
+    "Burçin Oğuz"
+   ]
+  },
+  "title": "Kaptanlık: Ayşe Mavi kaptan",
+  "week": "15. Hafta",
+  "weekday": "Pazartesi"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Tolgahan Özden"
+  },
+  "date": "15 Kasım 2026",
+  "eliminated": "Nurten Ocak Tamer",
+  "games": [
+   {
+    "detail": "Ana ürün kereviz; şef puanları: Enes 21 (6.5+7+7.5), Burçin 19 (5.5+6.5+7), Bahar 18 (5.5+6+6.5), Nurten 16.5 (5+5.5+6)",
+    "name": "Eleme 1. tur — Kereviz",
+    "winner": null
+   },
+   {
+    "detail": "Ravioli; şef puanları: Burçin 20 (6+7.5+6.5), Enes 19 (6+7+6), Bahar 18 (5.5+6.5+6), Nurten 16.5 (4.5+6+6). Genel toplam: Enes 40, Burçin 39, Bahar 36, Nurten 33 — en düşük toplamla Nurten elendi",
+    "name": "Eleme 2. tur — Ravioli",
+    "winner": null
+   }
+  ],
+  "id": "2026-11-15",
+  "immunity": null,
+  "notes": [],
+  "pot": [
+   "Nurten Ocak Tamer",
    "Burçin Oğuz",
-   "Şadi Altınay",
-   "Ayşe Nur İnal",
+   "Bahar Kaya",
    "Enes Vardar"
   ],
-  "red": [
-   "Tolgahan Özden",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Nurten Ocak Tamer",
-   "Şükran Boyraz",
-   "Elif Nilay Özgen"
-  ]
- },
- "title": "Eleme: Nurten elendi",
- "week": "14. Hafta",
- "weekday": "Pazar"
-},
-{
- "candidates": ["Enes Vardar"],
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Tolgahan Özden"
- },
- "date": "14 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Eski yarışmacılar jüri oldu (Sergen & Hasan, Esra & Dilara, Metin & Kıvanç, Semih & Kerem — her çift 5 tabağa 1'er puan verdi): Sergen & Hasan 3-2, Esra & Dilara 2-3, Metin & Kıvanç 1-4, Semih & Kerem 2-3; toplam Mavi 8, Kırmızı 12. Tabaklar: Çorba Armağan–Tolgahan (Mavi kazandı), Samosa Tolga–Şükran ve Nurten (berabere), Müceddere Şadi–Şükran (Kırmızı), Köfte Eyüp Can–Muhammed (Kırmızı), Tatlı Ayşe–Bahar (Kırmızı) — tabaklarda 3-1 Kırmızı, 1 berabere.",
-   "name": "Takım oyunu — eski yarışmacılar jüride",
-   "winner": "Kırmızı 12-8"
+  "source": "MK",
+  "summary": "Eleme gecesi: 1. tur kerevizde Enes 21 ile lider, Nurten 16.5 ile son. 2. tur raviolide Burçin 20 ile turu kazandı. Genel toplam: Enes 40, Burçin 39, Bahar 36, Nurten 33 — Nurten Ocak Tamer elendi. Kalan 12 yarışmacı.",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Eyüp Can Güneş",
+    "Armağan Kırant",
+    "Burçin Oğuz",
+    "Şadi Altınay",
+    "Ayşe Nur İnal",
+    "Enes Vardar"
+   ],
+   "red": [
+    "Tolgahan Özden",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Nurten Ocak Tamer",
+    "Şükran Boyraz",
+    "Elif Nilay Özgen"
+   ]
   },
-  {
-   "detail": "Mavi oynadı (takım oyununu kaybetti); kazanan Ayşe (yemek bilinmiyor)",
-   "name": "Bireysel dokunulmazlık",
-   "winner": "Ayşe Nur İnal"
-  }
- ],
- "id": "2026-11-14",
- "immunity": "Ayşe Nur İnal",
- "notes": [
-  "Tabak eşleşmeleri kesin değil: Çorba Armağan–Tolgahan, Samosa Tolga–Şükran/Nurten, Müceddere Şadi–Şükran, Köfte Eyüp Can–Muhammed, Tatlı Ayşe–Bahar",
-  "Bireysel dokunulmazlık: Ayşe kazandı (Mavi oynadı; yemek bilinmiyor); konsey 4. adayı belirledi: Enes — pota Nurten + Burçin + Bahar + Enes"
- ],
- "pot": [
-  "Nurten Ocak Tamer",
-  "Burçin Oğuz",
-  "Bahar Kaya",
-  "Enes Vardar"
- ],
- "source": "MK",
- "summary": "14. haftanın dördüncü takım oyununu Kırmızı 12-8 kazandı — eski yarışmacılar jüri oldu (Sergen & Hasan 3-2, Esra & Dilara 2-3, Metin & Kıvanç 1-4, Semih & Kerem 2-3). Tabaklarda 3-1 Kırmızı (Samosa berabere). Bireysel dokunulmazlığı Ayşe kazandı. Konsey 4. adayı belirledi: Enes — pota Nurten + Burçin + Bahar + Enes.",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Eyüp Can Güneş",
-   "Armağan Kırant",
-   "Burçin Oğuz",
-   "Şadi Altınay",
-   "Ayşe Nur İnal",
+  "title": "Eleme: Nurten elendi",
+  "week": "14. Hafta",
+  "weekday": "Pazar"
+ },
+ {
+  "candidates": [
    "Enes Vardar"
   ],
-  "red": [
-   "Tolgahan Özden",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Nurten Ocak Tamer",
-   "Şükran Boyraz",
-   "Elif Nilay Özgen"
-  ]
- },
- "title": "Dördüncü takım oyunu: Kırmızı 12-8 kazandı (eski yarışmacılar jüride)",
- "week": "14. Hafta",
- "weekday": "Cumartesi"
-},
-{
- "candidates": [],
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Tolgahan Özden"
- },
- "date": "13 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "112 Acil Sağlık ekipleri için hazırlanan menü: Ayran Aşı Çorbası, Pırasa Dolması, Dana Rosto ve Patates Püresi, İstanbul Pilavı, Şöbiyet. Seyircilerden seçilen 8 jüri 5 tabağı puanladı — toplam 40 puan: Kırmızı 25, Mavi 15. Mavi'den Eyüp Can ve Ayşe'nin tabakları kaybetmedi.",
-   "name": "Ödül oyunu — 112 Acil Sağlık menüsü (seyirci jürisi)",
-   "winner": "Kırmızı 25-15"
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Tolgahan Özden"
   },
-  {
-   "detail": "Bireysel finalde Tolgahan ve Bahar kaldı — kazanan Tolgahan, 100.000 TL",
-   "name": "Bireysel ödül finali — 100.000 TL",
-   "winner": "Tolgahan Özden"
-  }
- ],
- "id": "2026-11-13",
- "immunity": null,
- "notes": [
-  "Bireysel final: Tolgahan ve Bahar kaldı — Tolgahan 100.000 TL kazandı",
-  "Konsey yok, aday yok — pota Nurten + Burçin + Bahar olarak kaldı",
-  "Mavi'den Eyüp Can ve Ayşe'nin tabakları kaybetmedi; tabakların aşçıları bilinmiyor — yemek satırı eklenmedi"
- ],
- "pot": [
-  "Nurten Ocak Tamer",
-  "Burçin Oğuz",
-  "Bahar Kaya"
- ],
- "source": "MK",
- "summary": "14. haftanın ödül oyununu (112 Acil Sağlık menüsü) Kırmızı 25-15 kazandı — ana takım yarışmasının parçası değil; seyircilerden seçilen 8 jüri 5 tabağı puanladı. Bireysel finalde Tolgahan, Bahar'ı geçerek 100.000 TL kazandı. Konsey yok — pota Nurten + Burçin + Bahar.",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Eyüp Can Güneş",
-   "Armağan Kırant",
+  "date": "14 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Eski yarışmacılar jüri oldu (Sergen & Hasan, Esra & Dilara, Metin & Kıvanç, Semih & Kerem — her çift 5 tabağa 1'er puan verdi): Sergen & Hasan 3-2, Esra & Dilara 2-3, Metin & Kıvanç 1-4, Semih & Kerem 2-3; toplam Mavi 8, Kırmızı 12. Tabaklar: Çorba Armağan–Tolgahan (Mavi kazandı), Samosa Tolga–Şükran ve Nurten (berabere), Müceddere Şadi–Şükran (Kırmızı), Köfte Eyüp Can–Muhammed (Kırmızı), Tatlı Ayşe–Bahar (Kırmızı) — tabaklarda 3-1 Kırmızı, 1 berabere.",
+    "name": "Takım oyunu — eski yarışmacılar jüride",
+    "winner": "Kırmızı 12-8"
+   },
+   {
+    "detail": "Mavi oynadı (takım oyununu kaybetti); kazanan Ayşe (yemek bilinmiyor)",
+    "name": "Bireysel dokunulmazlık",
+    "winner": "Ayşe Nur İnal"
+   }
+  ],
+  "id": "2026-11-14",
+  "immunity": "Ayşe Nur İnal",
+  "notes": [
+   "Tabak eşleşmeleri kesin değil: Çorba Armağan–Tolgahan, Samosa Tolga–Şükran/Nurten, Müceddere Şadi–Şükran, Köfte Eyüp Can–Muhammed, Tatlı Ayşe–Bahar",
+   "Bireysel dokunulmazlık: Ayşe kazandı (Mavi oynadı; yemek bilinmiyor); konsey 4. adayı belirledi: Enes — pota Nurten + Burçin + Bahar + Enes"
+  ],
+  "pot": [
+   "Nurten Ocak Tamer",
    "Burçin Oğuz",
-   "Şadi Altınay",
-   "Ayşe Nur İnal",
+   "Bahar Kaya",
    "Enes Vardar"
   ],
-  "red": [
-   "Tolgahan Özden",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Nurten Ocak Tamer",
-   "Şükran Boyraz",
-   "Elif Nilay Özgen"
-  ]
- },
- "title": "Ödül oyunu: Kırmızı 25-15 kazandı; 100.000 TL Tolgahan'ın",
- "week": "14. Hafta",
- "weekday": "Cuma"
-},
-{
- "candidates": [
-  "Bahar Kaya"
- ],
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Tolgahan Özden"
- },
- "date": "12 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Mantar gecesi, 7 düello: Mantarlı Risotto (Ayşe–Nilay, kazanan Nilay), Mantarlı Miso Çorbası (Burçin–Bahar, kazanan Burçin), Ekşili Sintar (Şadi–Bahar, kazanan Şadi), Mantarlı Kiş (Armağan–Nurten/Şükran, kazanan Armağan; Kırmızı'nın kiş'i kalıptan çıkarılırken parçalandı), Mantarlı Baklava Börek (Tolga–Şükran/Nurten, kazanan Tolga; bu tabakta Mavi 4-1 öne geçti), Kuzugöbeği Mantar (Enes–Tolgahan, kazanan Enes; 5-1), Güveç (Eyüp Can–Muhammed, kazanan Muhammed; 5-2 — Mehmet Şef, Eyüp Can'ın yemeğinin sote olup olmadığı üzerine tartıştı)",
-   "name": "Takım oyunu — Mantar",
-   "winner": "Mavi 5-2"
+  "source": "MK",
+  "summary": "14. haftanın dördüncü takım oyununu Kırmızı 12-8 kazandı — eski yarışmacılar jüri oldu (Sergen & Hasan 3-2, Esra & Dilara 2-3, Metin & Kıvanç 1-4, Semih & Kerem 2-3). Tabaklarda 3-1 Kırmızı (Samosa berabere). Bireysel dokunulmazlığı Ayşe kazandı. Konsey 4. adayı belirledi: Enes — pota Nurten + Burçin + Bahar + Enes.",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Eyüp Can Güneş",
+    "Armağan Kırant",
+    "Burçin Oğuz",
+    "Şadi Altınay",
+    "Ayşe Nur İnal",
+    "Enes Vardar"
+   ],
+   "red": [
+    "Tolgahan Özden",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Nurten Ocak Tamer",
+    "Şükran Boyraz",
+    "Elif Nilay Özgen"
+   ]
   },
-  {
+  "title": "Dördüncü takım oyunu: Kırmızı 12-8 kazandı (eski yarışmacılar jüride)",
+  "week": "14. Hafta",
+  "weekday": "Cumartesi"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Tolgahan Özden"
+  },
+  "date": "13 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "112 Acil Sağlık ekipleri için hazırlanan menü: Ayran Aşı Çorbası, Pırasa Dolması, Dana Rosto ve Patates Püresi, İstanbul Pilavı, Şöbiyet. Seyircilerden seçilen 8 jüri 5 tabağı puanladı — toplam 40 puan: Kırmızı 25, Mavi 15. Mavi'den Eyüp Can ve Ayşe'nin tabakları kaybetmedi.",
+    "name": "Ödül oyunu — 112 Acil Sağlık menüsü (seyirci jürisi)",
+    "winner": "Kırmızı 25-15"
+   },
+   {
+    "detail": "Bireysel finalde Tolgahan ve Bahar kaldı — kazanan Tolgahan, 100.000 TL",
+    "name": "Bireysel ödül finali — 100.000 TL",
+    "winner": "Tolgahan Özden"
+   }
+  ],
+  "id": "2026-11-13",
+  "immunity": null,
+  "notes": [
+   "Bireysel final: Tolgahan ve Bahar kaldı — Tolgahan 100.000 TL kazandı",
+   "Konsey yok, aday yok — pota Nurten + Burçin + Bahar olarak kaldı",
+   "Mavi'den Eyüp Can ve Ayşe'nin tabakları kaybetmedi; tabakların aşçıları bilinmiyor — yemek satırı eklenmedi"
+  ],
+  "pot": [
+   "Nurten Ocak Tamer",
+   "Burçin Oğuz",
+   "Bahar Kaya"
+  ],
+  "source": "MK",
+  "summary": "14. haftanın ödül oyununu (112 Acil Sağlık menüsü) Kırmızı 25-15 kazandı — ana takım yarışmasının parçası değil; seyircilerden seçilen 8 jüri 5 tabağı puanladı. Bireysel finalde Tolgahan, Bahar'ı geçerek 100.000 TL kazandı. Konsey yok — pota Nurten + Burçin + Bahar.",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Eyüp Can Güneş",
+    "Armağan Kırant",
+    "Burçin Oğuz",
+    "Şadi Altınay",
+    "Ayşe Nur İnal",
+    "Enes Vardar"
+   ],
+   "red": [
+    "Tolgahan Özden",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Nurten Ocak Tamer",
+    "Şükran Boyraz",
+    "Elif Nilay Özgen"
+   ]
+  },
+  "title": "Ödül oyunu: Kırmızı 25-15 kazandı; 100.000 TL Tolgahan'ın",
+  "week": "14. Hafta",
+  "weekday": "Cuma"
+ },
+ {
+  "candidates": [
+   "Bahar Kaya"
+  ],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Tolgahan Özden"
+  },
+  "date": "12 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Mantar gecesi, 7 düello: Mantarlı Risotto (Ayşe–Nilay, kazanan Nilay), Mantarlı Miso Çorbası (Burçin–Bahar, kazanan Burçin), Ekşili Sintar (Şadi–Bahar, kazanan Şadi), Mantarlı Kiş (Armağan–Nurten/Şükran, kazanan Armağan; Kırmızı'nın kiş'i kalıptan çıkarılırken parçalandı), Mantarlı Baklava Börek (Tolga–Şükran/Nurten, kazanan Tolga; bu tabakta Mavi 4-1 öne geçti), Kuzugöbeği Mantar (Enes–Tolgahan, kazanan Enes; 5-1), Güveç (Eyüp Can–Muhammed, kazanan Muhammed; 5-2 — Mehmet Şef, Eyüp Can'ın yemeğinin sote olup olmadığı üzerine tartıştı)",
+    "name": "Takım oyunu — Mantar",
+    "winner": "Mavi 5-2"
+   },
+   {
+    "detail": "Milyon Dolar Chicken Casserole; en iyi iki tabak Tolgahan ve Nilay — kazanan Tolgahan",
+    "name": "Bireysel dokunulmazlık — Milyon Dolar Chicken Casserole",
+    "winner": "Tolgahan Özden"
+   }
+  ],
+  "id": "2026-11-12",
+  "immunity": {
    "detail": "Milyon Dolar Chicken Casserole; en iyi iki tabak Tolgahan ve Nilay — kazanan Tolgahan",
    "name": "Bireysel dokunulmazlık — Milyon Dolar Chicken Casserole",
    "winner": "Tolgahan Özden"
-  }
- ],
- "id": "2026-11-12",
- "immunity": {
-  "detail": "Milyon Dolar Chicken Casserole; en iyi iki tabak Tolgahan ve Nilay — kazanan Tolgahan",
-  "name": "Bireysel dokunulmazlık — Milyon Dolar Chicken Casserole",
-  "winner": "Tolgahan Özden"
- },
- "notes": [
-  "Konseyde herkes Şükran ve Bahar'a oy verdi; Bahar 2 boş oy kullandı, Şükran'a oy vermedi",
-  "Pota: Nurten (10 Kas) + Burçin (11 Kas) + Bahar (12 Kas)"
- ],
- "pot": [
-  "Nurten Ocak Tamer",
-  "Burçin Oğuz",
-  "Bahar Kaya"
- ],
- "source": "MK",
- "summary": "14. haftanın üçüncü takım oyununu (mantar gecesi) Mavi 5-2 kazandı. Bireysel dokunulmazlığı Tolgahan (Milyon Dolar Chicken Casserole) aldı; Kırmızı oylamasında haftanın üçüncü eleme adayı Bahar oldu. Pota: Nurten + Burçin + Bahar.",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Eyüp Can Güneş",
-   "Armağan Kırant",
-   "Burçin Oğuz",
-   "Şadi Altınay",
-   "Ayşe Nur İnal",
-   "Enes Vardar"
-  ],
-  "red": [
-   "Tolgahan Özden",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Nurten Ocak Tamer",
-   "Şükran Boyraz",
-   "Elif Nilay Özgen"
-  ]
- },
- "title": "Üçüncü takım oyunu: Mantar — Mavi 5-2 kazandı, Bahar aday",
- "week": "14. Hafta",
- "weekday": "Perşembe"
-},
-{
- "candidates": [
-  "Burçin Oğuz"
- ],
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Tolgahan Özden"
- },
- "date": "11 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Kebap gecesi: Basma Kebap, Uykuluk, Çöp Şiş, Ciğer, Kanat, Soğan Kebabı, Altı Ezmeli Kebap — Kırmızı 4-3 (transkript: son tabak öncesi 3-3, son tabağı Kırmızı kazandı)",
-   "name": "Takım oyunu — Kebap",
-   "winner": "Kırmızı 4-3"
   },
-  {
+  "notes": [
+   "Konseyde herkes Şükran ve Bahar'a oy verdi; Bahar 2 boş oy kullandı, Şükran'a oy vermedi",
+   "Pota: Nurten (10 Kas) + Burçin (11 Kas) + Bahar (12 Kas)"
+  ],
+  "pot": [
+   "Nurten Ocak Tamer",
+   "Burçin Oğuz",
+   "Bahar Kaya"
+  ],
+  "source": "MK",
+  "summary": "14. haftanın üçüncü takım oyununu (mantar gecesi) Mavi 5-2 kazandı. Bireysel dokunulmazlığı Tolgahan (Milyon Dolar Chicken Casserole) aldı; Kırmızı oylamasında haftanın üçüncü eleme adayı Bahar oldu. Pota: Nurten + Burçin + Bahar.",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Eyüp Can Güneş",
+    "Armağan Kırant",
+    "Burçin Oğuz",
+    "Şadi Altınay",
+    "Ayşe Nur İnal",
+    "Enes Vardar"
+   ],
+   "red": [
+    "Tolgahan Özden",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Nurten Ocak Tamer",
+    "Şükran Boyraz",
+    "Elif Nilay Özgen"
+   ]
+  },
+  "title": "Üçüncü takım oyunu: Mantar — Mavi 5-2 kazandı, Bahar aday",
+  "week": "14. Hafta",
+  "weekday": "Perşembe"
+ },
+ {
+  "candidates": [
+   "Burçin Oğuz"
+  ],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Tolgahan Özden"
+  },
+  "date": "11 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Kebap gecesi: Basma Kebap, Uykuluk, Çöp Şiş, Ciğer, Kanat, Soğan Kebabı, Altı Ezmeli Kebap — Kırmızı 4-3 (transkript: son tabak öncesi 3-3, son tabağı Kırmızı kazandı)",
+    "name": "Takım oyunu — Kebap",
+    "winner": "Kırmızı 4-3"
+   },
+   {
+    "detail": "Cennet hurmasıyla yemek; ilk 4: Armağan, Ayşe, Enes, Eyüp Can — 4. Ayşe, 3. Enes; son ikiye Armağan ve Eyüp Can kaldı",
+    "name": "Bireysel dokunulmazlık — Cennet hurması",
+    "winner": "Armağan Kırant"
+   }
+  ],
+  "id": "2026-11-11",
+  "immunity": {
    "detail": "Cennet hurmasıyla yemek; ilk 4: Armağan, Ayşe, Enes, Eyüp Can — 4. Ayşe, 3. Enes; son ikiye Armağan ve Eyüp Can kaldı",
    "name": "Bireysel dokunulmazlık — Cennet hurması",
    "winner": "Armağan Kırant"
-  }
- ],
- "id": "2026-11-11",
- "immunity": {
-  "detail": "Cennet hurmasıyla yemek; ilk 4: Armağan, Ayşe, Enes, Eyüp Can — 4. Ayşe, 3. Enes; son ikiye Armağan ve Eyüp Can kaldı",
-  "name": "Bireysel dokunulmazlık — Cennet hurması",
-  "winner": "Armağan Kırant"
- },
- "notes": [
-  "Bireysel dokunulmazlık ilk 4: Armağan, Ayşe, Enes, Eyüp Can — 4. Ayşe, 3. Enes, kazanan Armağan; final ikilisi Armağan + Eyüp Can (web haberlerindeki 'Armağan + Burçin' yanlış — Burçin ilk 4'te yok; 'son iki' anonsu transkriptte yok, sıralamadan çıkarım)",
-  "Web doğrulaması: gazetebirlik, yozgathakimiyet, tasinmazhaber, haberts, ilkses (11–12 Kas 2026) — Kırmızı kazandı, Armağan dokunulmazlık, Burçin ikinci aday",
-  "Pota: Nurten (10 Kas) + Burçin (11 Kas)"
- ],
- "pot": [
-  "Nurten Ocak Tamer",
-  "Burçin Oğuz"
- ],
- "source": "web",
- "summary": "14. haftanın ikinci takım oyununu (kebap gecesi) Kırmızı 4-3 kazandı. Bireysel dokunulmazlığı Armağan (cennet hurması) aldı (final ikilisi Armağan + Eyüp Can); Mavi oylamasında haftanın ikinci eleme adayı Burçin oldu. Pota: Nurten + Burçin.",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Eyüp Can Güneş",
-   "Armağan Kırant",
-   "Burçin Oğuz",
-   "Şadi Altınay",
-   "Ayşe Nur İnal",
-   "Enes Vardar"
-  ],
-  "red": [
-   "Tolgahan Özden",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Nurten Ocak Tamer",
-   "Şükran Boyraz",
-   "Elif Nilay Özgen"
-  ]
- },
- "title": "İkinci takım oyunu: Kebap — Kırmızı 4-3 kazandı, Burçin aday",
- "week": "14. Hafta",
- "weekday": "Çarşamba"
-},
-{
- "candidates": [
-  "Nurten Ocak Tamer"
- ],
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Tolgahan Özden"
- },
- "date": "10 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Atatürk'ü Anma Günü özel — Atatürk'ün ziyaret ettiği şehirlerin yemekleri: Peynirli Bougatsa, Çarşamba Keşkeği, Patlıcan Pehli, Şalgam Dolması, Divriği Pilavı, Ankara Tava, Müşebbek",
-   "name": "Takım oyunu — Atatürk'ün sevdiği yemekler",
-   "winner": "Mavi 4-3"
   },
-  {
+  "notes": [
+   "Bireysel dokunulmazlık ilk 4: Armağan, Ayşe, Enes, Eyüp Can — 4. Ayşe, 3. Enes, kazanan Armağan; final ikilisi Armağan + Eyüp Can (web haberlerindeki 'Armağan + Burçin' yanlış — Burçin ilk 4'te yok; 'son iki' anonsu transkriptte yok, sıralamadan çıkarım)",
+   "Web doğrulaması: gazetebirlik, yozgathakimiyet, tasinmazhaber, haberts, ilkses (11–12 Kas 2026) — Kırmızı kazandı, Armağan dokunulmazlık, Burçin ikinci aday",
+   "Pota: Nurten (10 Kas) + Burçin (11 Kas)"
+  ],
+  "pot": [
+   "Nurten Ocak Tamer",
+   "Burçin Oğuz"
+  ],
+  "source": "web",
+  "summary": "14. haftanın ikinci takım oyununu (kebap gecesi) Kırmızı 4-3 kazandı. Bireysel dokunulmazlığı Armağan (cennet hurması) aldı (final ikilisi Armağan + Eyüp Can); Mavi oylamasında haftanın ikinci eleme adayı Burçin oldu. Pota: Nurten + Burçin.",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Eyüp Can Güneş",
+    "Armağan Kırant",
+    "Burçin Oğuz",
+    "Şadi Altınay",
+    "Ayşe Nur İnal",
+    "Enes Vardar"
+   ],
+   "red": [
+    "Tolgahan Özden",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Nurten Ocak Tamer",
+    "Şükran Boyraz",
+    "Elif Nilay Özgen"
+   ]
+  },
+  "title": "İkinci takım oyunu: Kebap — Kırmızı 4-3 kazandı, Burçin aday",
+  "week": "14. Hafta",
+  "weekday": "Çarşamba"
+ },
+ {
+  "candidates": [
+   "Nurten Ocak Tamer"
+  ],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Tolgahan Özden"
+  },
+  "date": "10 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Atatürk'ü Anma Günü özel — Atatürk'ün ziyaret ettiği şehirlerin yemekleri: Peynirli Bougatsa, Çarşamba Keşkeği, Patlıcan Pehli, Şalgam Dolması, Divriği Pilavı, Ankara Tava, Müşebbek",
+    "name": "Takım oyunu — Atatürk'ün sevdiği yemekler",
+    "winner": "Mavi 4-3"
+   },
+   {
+    "detail": "Mehmet Şef'in yemeği balıklı ekmek (Karadeniz usulü); ilk 3: Şükran, Muhammed, Nilay",
+    "name": "Bireysel dokunulmazlık — Balıklı ekmek",
+    "winner": "Elif Nilay Özgen"
+   }
+  ],
+  "id": "2026-11-10",
+  "immunity": {
    "detail": "Mehmet Şef'in yemeği balıklı ekmek (Karadeniz usulü); ilk 3: Şükran, Muhammed, Nilay",
    "name": "Bireysel dokunulmazlık — Balıklı ekmek",
    "winner": "Elif Nilay Özgen"
-  }
- ],
- "id": "2026-11-10",
- "immunity": {
-  "detail": "Mehmet Şef'in yemeği balıklı ekmek (Karadeniz usulü); ilk 3: Şükran, Muhammed, Nilay",
-  "name": "Bireysel dokunulmazlık — Balıklı ekmek",
-  "winner": "Elif Nilay Özgen"
- },
- "notes": [
-  "Web doğrulaması: ahbmedya, yenicaggazetesi, bugunkocaeli, onedio, gzt, habertürk (10–11 Kas 2026) — Mavi 4-3, Nilay dokunulmazlık, Nurten ilk aday; transkript bekleniyor",
-  "Yeni eleme sistemi ilk kez uygulandı: dokunulmazlık kazananı sadece kendini korur, aday söylemez; aday kaybeden takımın oylamasıyla belirlenir",
-  "Bazı haberlerde 2. adayın da belirlendiği yazılsa da adı açıkça belirtilmiyor (2. aday 11 Kasım'da Burçin oldu)",
-  "Bir yapay zekâ derlemesi (mertnews.net) Muhammed'in Kırmızı kaptan seçildiğini iddia ediyor; altı ayrıntılı haber ve canlı kart Tolgahan diyor — güvenilmez sayıldı"
- ],
- "pot": [
-  "Nurten Ocak Tamer"
- ],
- "source": "web",
- "summary": "14. haftanın ilk takım oyununu (Atatürk'ün sevdiği yemekler) Mavi 4-3 kazandı. Bireysel dokunulmazlığı Nilay (balıklı ekmek) aldı; Kırmızı oylamasında haftanın ilk eleme adayı Nurten oldu.",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Eyüp Can Güneş",
-   "Armağan Kırant",
-   "Burçin Oğuz",
-   "Şadi Altınay",
-   "Ayşe Nur İnal",
-   "Enes Vardar"
-  ],
-  "red": [
-   "Tolgahan Özden",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Nurten Ocak Tamer",
-   "Şükran Boyraz",
-   "Elif Nilay Özgen"
-  ]
- },
- "title": "İlk takım oyunu: Mavi 4-3 — Nilay dokunulmazlık, Nurten aday",
- "week": "14. Hafta",
- "weekday": "Salı"
-},
-{
- "candidates": [],
- "captains": {
-  "blue": "Tolga Çakuş",
-  "red": "Tolgahan Özden"
- },
- "date": "9 Kasım 2026",
- "eliminated": null,
- "games": [
-  {
-   "detail": "Kaptanlık yemeği web kaynaklarında belirtilmedi; transkript gelince eklenecek",
-   "name": "Kaptanlık oyunu",
-   "winner": "Tolga Çakuş — Mavi kaptan"
-  }
- ],
- "id": "2026-11-09",
- "immunity": null,
- "notes": [
-  "Web doğrulaması: haberlesende.com, bakirkoytv.com.tr (9 Kas 2026) — ikisi de Tolga'nın kaptanlığı kazandığını ve Tolgahan'ı Kırmızı kaptan seçtiğini yazıyor; transkript bekleniyor",
-  "Yeni eleme sistemi (Somer Şef, 9 Kas bölümünde duyurdu): dokunulmazlığı alan artık sadece kendini korur, aday söylemez; bir aday konsey oylarıyla belirlenir, Pazar potası 4 kişi olur (önceden 6–8 idi). Not: 3 Kasım'da da benzer bir 'pota 4 kişi' duyurusu olmuş ama 13. haftanın potası 6 kişi olmuştu — yeni kuralın uygulanışı izlenecek",
-  "Kaptanlık yemeği web kaynaklarında belirtilmedi; transkript gelince eklenecek"
- ],
- "pot": [],
- "source": "web",
- "summary": "14. hafta başladı: kaptanlık oyununu Tolga Çakuş kazandı, Mavi kaptan oldu; Kırmızı kaptan olarak Tolgahan Özden'i seçti. Kalan 13 yarışmacı.",
- "teams": {
-  "blue": [
-   "Tolga Çakuş",
-   "Eyüp Can Güneş",
-   "Armağan Kırant",
-   "Burçin Oğuz",
-   "Şadi Altınay",
-   "Ayşe Nur İnal",
-   "Enes Vardar"
-  ],
-  "red": [
-   "Tolgahan Özden",
-   "Muhammed Yahya Haliloğlu",
-   "Bahar Kaya",
-   "Nurten Ocak Tamer",
-   "Şükran Boyraz",
-   "Elif Nilay Özgen"
-  ]
- },
- "title": "Kaptanlık: Tolga Mavi kaptan",
- "week": "14. Hafta",
- "weekday": "Pazartesi"
-},
-{
- "candidates": [],
- "captains": {
-  "blue": "Armağan Kırant",
-  "red": "Şükran Boyraz"
- },
- "date": "8 Kasım 2026",
- "eliminated": "Kübra Satılmış",
- "games": [
-  {
-   "detail": "Ana ürün bal; Ayşe, Bahar, Tolga ve Şadi kurtuldu, Tolgahan, Eyüp Can, Kübra ve Muhammed 2. tura kaldı",
-   "name": "Eleme 1. tur — Bal yaratıcılık",
-   "winner": null
   },
-  {
-   "detail": "Mehmet Şef'in 'Kömür' tatlısı (pâte à choux, mus, püre, ganaj, aktif karbon); Eyüp Can ve Muhammed kurtuldu, son ikiye Kübra ve Tolgahan kaldı; şeflerin kararıyla teknik hatalar nedeniyle Kübra elendi",
-   "name": "Eleme 2. tur — Kömür (Mehmet Şef)",
-   "winner": null
-  }
- ],
- "id": "2026-11-08",
- "immunity": null,
- "notes": [
-  "Web doğrulaması: lezzet.com.tr, gazeteyenisoz.com, haberlesende.com (8–9 Kas 2026) — üçü de aynı isim ve tur detaylarında birleşiyor; transkript bekleniyor",
-  "Kübra 6 Kasım konseyinde en çok oyu (6) almıştı",
-  "Bireysel yemek adları web kaynaklarında yok; transkript gelince düzeltilecek"
- ],
- "pot": [
-  "Bahar Kaya",
-  "Kübra Satılmış",
-  "Ayşe Nur İnal",
-  "Tolgahan Özden",
-  "Eyüp Can Güneş",
-  "Şadi Altınay",
-  "Muhammed Yahya Haliloğlu",
-  "Tolga Çakuş"
- ],
- "source": "web",
- "summary": "Eleme gecesi: 1. turda ana ürün balda Ayşe, Bahar, Tolga ve Şadi kurtuldu. 2. turda Mehmet Şef'in 'Kömür' tatlısında Eyüp Can ve Muhammed kurtuldu; son ikiye Kübra ve Tolgahan kaldı, şeflerin kararıyla teknik hatalar nedeniyle Kübra Satılmış elendi. Kalan 13 yarışmacı.",
- "teams": {
-  "blue": [
-   "Armağan Kırant",
-   "Muhammed Yahya Haliloğlu",
-   "Tolga Çakuş",
-   "Kübra Satılmış",
-   "Şadi Altınay",
-   "Tolgahan Özden",
-   "Ayşe Nur İnal"
+  "notes": [
+   "Web doğrulaması: ahbmedya, yenicaggazetesi, bugunkocaeli, onedio, gzt, habertürk (10–11 Kas 2026) — Mavi 4-3, Nilay dokunulmazlık, Nurten ilk aday; transkript bekleniyor",
+   "Yeni eleme sistemi ilk kez uygulandı: dokunulmazlık kazananı sadece kendini korur, aday söylemez; aday kaybeden takımın oylamasıyla belirlenir",
+   "Bazı haberlerde 2. adayın da belirlendiği yazılsa da adı açıkça belirtilmiyor (2. aday 11 Kasım'da Burçin oldu)",
+   "Bir yapay zekâ derlemesi (mertnews.net) Muhammed'in Kırmızı kaptan seçildiğini iddia ediyor; altı ayrıntılı haber ve canlı kart Tolgahan diyor — güvenilmez sayıldı"
   ],
-  "red": [
-   "Şükran Boyraz",
-   "Bahar Kaya",
-   "Burçin Oğuz",
-   "Nurten Ocak Tamer",
-   "Eyüp Can Güneş",
-   "Elif Nilay Özgen",
-   "Enes Vardar"
-  ]
+  "pot": [
+   "Nurten Ocak Tamer"
+  ],
+  "source": "web",
+  "summary": "14. haftanın ilk takım oyununu (Atatürk'ün sevdiği yemekler) Mavi 4-3 kazandı. Bireysel dokunulmazlığı Nilay (balıklı ekmek) aldı; Kırmızı oylamasında haftanın ilk eleme adayı Nurten oldu.",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Eyüp Can Güneş",
+    "Armağan Kırant",
+    "Burçin Oğuz",
+    "Şadi Altınay",
+    "Ayşe Nur İnal",
+    "Enes Vardar"
+   ],
+   "red": [
+    "Tolgahan Özden",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Nurten Ocak Tamer",
+    "Şükran Boyraz",
+    "Elif Nilay Özgen"
+   ]
+  },
+  "title": "İlk takım oyunu: Mavi 4-3 — Nilay dokunulmazlık, Nurten aday",
+  "week": "14. Hafta",
+  "weekday": "Salı"
  },
- "title": "Eleme: Kübra elendi",
- "week": "13. Hafta",
- "weekday": "Pazar"
-},
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Tolgahan Özden"
+  },
+  "date": "9 Kasım 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Kaptanlık yemeği web kaynaklarında belirtilmedi; transkript gelince eklenecek",
+    "name": "Kaptanlık oyunu",
+    "winner": "Tolga Çakuş — Mavi kaptan"
+   }
+  ],
+  "id": "2026-11-09",
+  "immunity": null,
+  "notes": [
+   "Web doğrulaması: haberlesende.com, bakirkoytv.com.tr (9 Kas 2026) — ikisi de Tolga'nın kaptanlığı kazandığını ve Tolgahan'ı Kırmızı kaptan seçtiğini yazıyor; transkript bekleniyor",
+   "Yeni eleme sistemi (Somer Şef, 9 Kas bölümünde duyurdu): dokunulmazlığı alan artık sadece kendini korur, aday söylemez; bir aday konsey oylarıyla belirlenir, Pazar potası 4 kişi olur (önceden 6–8 idi). Not: 3 Kasım'da da benzer bir 'pota 4 kişi' duyurusu olmuş ama 13. haftanın potası 6 kişi olmuştu — yeni kuralın uygulanışı izlenecek",
+   "Kaptanlık yemeği web kaynaklarında belirtilmedi; transkript gelince eklenecek"
+  ],
+  "pot": [],
+  "source": "web",
+  "summary": "14. hafta başladı: kaptanlık oyununu Tolga Çakuş kazandı, Mavi kaptan oldu; Kırmızı kaptan olarak Tolgahan Özden'i seçti. Kalan 13 yarışmacı.",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Eyüp Can Güneş",
+    "Armağan Kırant",
+    "Burçin Oğuz",
+    "Şadi Altınay",
+    "Ayşe Nur İnal",
+    "Enes Vardar"
+   ],
+   "red": [
+    "Tolgahan Özden",
+    "Muhammed Yahya Haliloğlu",
+    "Bahar Kaya",
+    "Nurten Ocak Tamer",
+    "Şükran Boyraz",
+    "Elif Nilay Özgen"
+   ]
+  },
+  "title": "Kaptanlık: Tolga Mavi kaptan",
+  "week": "14. Hafta",
+  "weekday": "Pazartesi"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Armağan Kırant",
+   "red": "Şükran Boyraz"
+  },
+  "date": "8 Kasım 2026",
+  "eliminated": "Kübra Satılmış",
+  "games": [
+   {
+    "detail": "Ana ürün bal; Ayşe, Bahar, Tolga ve Şadi kurtuldu, Tolgahan, Eyüp Can, Kübra ve Muhammed 2. tura kaldı",
+    "name": "Eleme 1. tur — Bal yaratıcılık",
+    "winner": null
+   },
+   {
+    "detail": "Mehmet Şef'in 'Kömür' tatlısı (pâte à choux, mus, püre, ganaj, aktif karbon); Eyüp Can ve Muhammed kurtuldu, son ikiye Kübra ve Tolgahan kaldı; şeflerin kararıyla teknik hatalar nedeniyle Kübra elendi",
+    "name": "Eleme 2. tur — Kömür (Mehmet Şef)",
+    "winner": null
+   }
+  ],
+  "id": "2026-11-08",
+  "immunity": null,
+  "notes": [
+   "Web doğrulaması: lezzet.com.tr, gazeteyenisoz.com, haberlesende.com (8–9 Kas 2026) — üçü de aynı isim ve tur detaylarında birleşiyor; transkript bekleniyor",
+   "Kübra 6 Kasım konseyinde en çok oyu (6) almıştı",
+   "Bireysel yemek adları web kaynaklarında yok; transkript gelince düzeltilecek"
+  ],
+  "pot": [
+   "Bahar Kaya",
+   "Kübra Satılmış",
+   "Ayşe Nur İnal",
+   "Tolgahan Özden",
+   "Eyüp Can Güneş",
+   "Şadi Altınay",
+   "Muhammed Yahya Haliloğlu",
+   "Tolga Çakuş"
+  ],
+  "source": "web",
+  "summary": "Eleme gecesi: 1. turda ana ürün balda Ayşe, Bahar, Tolga ve Şadi kurtuldu. 2. turda Mehmet Şef'in 'Kömür' tatlısında Eyüp Can ve Muhammed kurtuldu; son ikiye Kübra ve Tolgahan kaldı, şeflerin kararıyla teknik hatalar nedeniyle Kübra Satılmış elendi. Kalan 13 yarışmacı.",
+  "teams": {
+   "blue": [
+    "Armağan Kırant",
+    "Muhammed Yahya Haliloğlu",
+    "Tolga Çakuş",
+    "Kübra Satılmış",
+    "Şadi Altınay",
+    "Tolgahan Özden",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Şükran Boyraz",
+    "Bahar Kaya",
+    "Burçin Oğuz",
+    "Nurten Ocak Tamer",
+    "Eyüp Can Güneş",
+    "Elif Nilay Özgen",
+    "Enes Vardar"
+   ]
+  },
+  "title": "Eleme: Kübra elendi",
+  "week": "13. Hafta",
+  "weekday": "Pazar"
+ },
  {
   "candidates": [
    "Muhammed Yahya Haliloğlu",
