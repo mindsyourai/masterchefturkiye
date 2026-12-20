@@ -5,9 +5,84 @@
    Bilinmeyen yemek/kazanan ASLA uydurulmaz — "bilinmiyor" olarak bırakılır.
    Yemek adları ORİJİNAL haliyle yazılır (Türkçe Türkçe, yabancı yabancı dilde). */
 const SITE = {
- "title": "MasterChef Türkiye 2026",
- "subtitle": "Gün gün yemek listesi — kim ne pişirdi, kim kazandı",
- "updated": "19 Aralık 2026",
+ "eliminated": [
+  {
+   "date": "16 Ağustos 2026",
+   "name": "Demirhan Ali Tekin"
+  },
+  {
+   "date": "23 Ağustos 2026",
+   "name": "Gülbahar Meşe"
+  },
+  {
+   "date": "30 Ağustos 2026",
+   "name": "Simge Çıtak"
+  },
+  {
+   "date": "6 Eylül 2026",
+   "name": "Koray Saygı"
+  },
+  {
+   "date": "13 Eylül 2026",
+   "name": "Cansu Şöhret"
+  },
+  {
+   "date": "20 Eylül 2026",
+   "name": "Faruk Garip"
+  },
+  {
+   "date": "27 Eylül 2026",
+   "name": "Recep Batur"
+  },
+  {
+   "date": "4 Ekim 2026",
+   "name": "Batuhan Nazikoğlu"
+  },
+  {
+   "date": "11 Ekim 2026",
+   "name": "Buse Baştan"
+  },
+  {
+   "date": "18 Ekim 2026",
+   "name": "Şiringül Kaya"
+  },
+  {
+   "date": "25 Ekim 2026",
+   "name": "Emre İrkilmez"
+  },
+  {
+   "date": "1 Kasım 2026",
+   "name": "Hasan Alp Karabacak"
+  },
+  {
+   "date": "8 Kasım 2026",
+   "name": "Kübra Satılmış"
+  },
+  {
+   "date": "15 Kasım 2026",
+   "name": "Nurten Ocak Tamer"
+  },
+  {
+   "date": "22 Kasım 2026",
+   "name": "Şükran Boyraz"
+  },
+  {
+   "date": "29 Kasım 2026",
+   "name": "Şadi Altınay"
+  },
+  {
+   "date": "6 Aralık 2026",
+   "name": "Burçin Oğuz"
+  },
+  {
+   "date": "13 Aralık 2026",
+   "name": "Eyüp Can Güneş"
+  },
+  {
+   "date": "20 Aralık 2026",
+   "name": "Elif Nilay Özgen"
+  }
+ ],
  "note": "Tam sezon transkript dosyası çıkarıldı (132 bölüm + 27 Ekim): 147 bölüm, 2.803 yemek kaydı. 6 Kasım artık transkriptten (Kırmızı kazandı, Tolgahan dokunulmazlık, Şadi + Kübra aday; Tolgahan potada kaldı). 7 Kasım son takım oyunu (Kırmızı 4-3, Armağan son dokunulmazlık); 8 Kasım eleme web doğrulamasıyla işlendi — Kübra elendi, 13 kaldı (transkript bekleniyor, tam yemekler gelince düzeltilecek). 9 Kasım 14. hafta kaptanlık web doğrulamasıyla işlendi — Tolga Mavi kaptan, Tolgahan Kırmızı kaptan (kaptanlık yemeği bilinmiyor, transkript bekleniyor; takım kadroları MK'den geldi (Enes Mavi, 10 Kas doğrulandı); yeni eleme sistemi duyuruldu (dokunulmazlık sadece kendini korur, Pazar potası 4 kişi). 10 Kasım web doğrulamasıyla işlendi — Mavi 4-3 kazandı (Atatürk'ün sevdiği yemekler), Nilay bireysel dokunulmazlık (balıklı ekmek), ilk aday Nurten. 11 Kasım transkript doğrulamasıyla işlendi — Kırmızı 4-3 kazandı (kebap gecesi; 7. kebap Altı Ezmeli), Armağan bireysel dokunulmazlık (cennet hurması; final ikilisi Armağan + Eyüp Can), ikinci aday Burçin. Pota: Nurten + Burçin. 12 Kasım MK'nin bildirdiği sonuçlarla işlendi — Mavi 5-2 kazandı (mantar gecesi), Tolgahan bireysel dokunulmazlık (Milyon Dolar Chicken Casserole), üçüncü aday Bahar. Pota: Nurten + Burçin + Bahar. 13 Kasım MK'nin bildirdiği sonuçlarla işlendi — ödül oyunu (ana takım yarışmasının parçası değil; 112 Acil Sağlık menüsü, seyirci jürisi 8 kişi 5 tabağı puanladı, Kırmızı 25-15), bireysel finalde Tolgahan Bahar'ı geçerek 100.000 TL kazandı; konsey yok, pota Nurten + Burçin + Bahar. 14 Kasım MK'nin bildirdiği sonuçlarla işlendi — dördüncü takım oyununu Kırmızı 12-8 kazandı (eski yarışmacılar jüri: Sergen & Hasan 3-2, Esra & Dilara 2-3, Metin & Kıvanç 1-4, Semih & Kerem 2-3); Ayşe bireysel dokunulmazlık kazandı, konsey 4. adayı belirledi: Enes, pota Nurten + Burçin + Bahar + Enes. Bilinmeyen yemek/kazanan uydurulmaz — 'bilinmiyor' yazılır. 15 Kasım MK'nin bildirdiği sonuçlarla işlendi — eleme gecesi (1. tur kereviz, 2. tur ravioli; şef puanları kartlarda): genel toplam Enes 40, Burçin 39, Bahar 36, Nurten 33 — Nurten elendi, 12 kaldı. 16 Kasım MK'nin bildirdiği sonuçlarla işlendi — 15. hafta kaptanlık (kuru fasulye pilav; son ikili Ayşe + Armağan, klasik kuru fasulyesiyle Ayşe kazandı, Mavi kaptan; Kırmızı kaptan olarak Şükran'ı seçti). Kaptan düellosu (Fransız omlet) Ayşe kazandı; ödül olarak Tolgahan'ı aldı, Burçin'i verdi (Burçin Mavi'de olmak istemediğini söyledi); Tolga Muhammed'i almadığı için kızdı. 17 Kasım MK'nin bildirdiği sonuçlarla işlendi — Mavi 5-2 kazandı (kiş/tart gecesi, 7 düello; Kırmızı takımda kiş hamurlarının tamamını Armağan yaptı, Şadi'ninki hariç), Nilay bireysel dokunulmazlık (Hatay Mortadella), ilk aday Şükran. Pota: Şükran. 18 Kasım MK'nin bildirdiği sonuçlarla işlendi — Kırmızı 5-2 kazandı (dolma gecesi, 7 düello; gecenin yemeği Şükran'ın Mumbar'ı; şefler Eyüp Can'ın Kaburga dolması kararını sorguladı). Mavi'nin bireysel dokunulmazlık oyununu (sıfır atık yaratıcı tabaklar, final ikilisi Enes + Bahar) Enes kazandı; oylamada ikinci aday Tolgahan oldu (Eyüp, Tolga'nın ona oy vermemesiyle kurtuldu). Pota: Şükran + Tolgahan. 19 Kasım MK'nin bildirdiği sonuçlarla işlendi — Mavi 4-3 kazandı (tatlı gecesi, 7 düello), Armağan bireysel dokunulmazlık (Kinoa), üçüncü aday Şadi (oybirliği). Pota: Şükran + Tolgahan + Şadi. 20 Kasım ödül oyunu takım oyunu değildi (Armağan kazandı, 100.000 TL); karta işlenmedi. 21 Kasım MK'nin bildirdiği sonuçlarla işlendi — Mavi 8-7 kazandı (misafir jüri: Kadir Ezildi 2-3, Yasemin Sakallıoğlu 4-1, Sibel Turnagöl 2-3; 5 tabak: Zeytinyağlı dolma Nilay, Çorba Bahar, Avcı böreği yarım puan, Patlıcan yemeği Eyüp Can, Tatlı Şadi), Nilay bireysel dokunulmazlık, dördüncü aday Armağan (konsey oylaması). Pota: Şükran + Tolgahan + Şadi + Armağan (4 kişi, yeni sistem). 22 Kasım web doğrulamasıyla işlendi — eleme gecesi (1. tur yer elması, 2. tur Somer Şef'in 'Ben Saksı Değilim'i; tur toplamları: Armağan 42, Şadi 39.5, Tolgahan 35, Şükran 34 — Şükran elendi, 11 kaldı; şef başına puan dağılımı MK transkriptinden geldi). 24 Kasım: Şef Karnesi'ne box plot ve tabak tabak şef karşılaştırma grafikleri eklendi; kartlarda hafta yerine tarih aralığı gösteriliyor; sayfanın altına eleme gecesi yorumu eklendi. 23 Kasım MK'nin bildirdiği sonuçlarla işlendi — 16. hafta kaptanlık (en iyi döneri Muhammed yaptı, Mavi kaptan; Kırmızı kaptan olarak Eyüp Can'ı seçti; +1'er puan: Muhammed 79, Eyüp Can 52). 24 Kasım Öğretmenler Günü ödül oyunu takım oyunu değildi (Armağan kazandı, 100.000 TL); puan değiştirmedi. 25 Kasım MK'nin bildirdiği sonuçlarla işlendi — 16. haftanın ilk takım oyununu Mavi 5-2 kazandı (Mavi'de Burçin hariç herkes düello kazandı, Kırmızı'da tek kazanan Eyüp Can 2 düello kazandı; düello yemek adları ve eşleşmeleri bilinmiyor, transkript bekleniyor). 26 Kasım web doğrulamasıyla işlendi — 16. haftanın ikinci takım oyununu Kırmızı kazandı (Fransız mutfağı gecesi; 7 yemek: Poireaux Vinaigrette, Salade Niçoise, Poulet Chasseur, Fricassée De Poulet, Poulet Au Vinaigre, Sole Meunière, Île Flottante; takım oyununun skoru yayımlanmadı), bireysel dokunulmazlığı Muhammed (Prik Nam Pla ve Çıtırlı Kai Jeow) kazandı, 8. dokunulmazlığı (+3, 76 → 79); oylarla potaya giren: Ayşe (2. aday). Pota: Bahar + Ayşe. Hafta 16'da durum 1-1. 27 Kasım web doğrulamasıyla işlendi — 16. haftanın üçüncü takım oyununu Mavi kazandı (haftada durum 2-1 Mavi lehine; menü: Sebzeli Bibimbap, Ali Nazik Kebabı, Levrek Provençale, Focaccia, Musakhan); Kırmızı'nın bireysel dokunulmazlık oyununu Armağan kazandı, 6. dokunulmazlığı (+3, 67 → 70; yemek: Zeytinyağlı Portakallı Yer Elması); üçüncü eleme adayı Eyüp Can (MK doğruladı). Pota: Bahar + Ayşe + Eyüp Can. 28 Kasım MK'nin bildirdiği sonuçlarla işlendi — 16. haftanın dördüncü ve son takım oyununu (eski oyuncular jüri: Eda & Rıfat 4-1, Eda & Nigar 1-4, Sefa & Furkan 2-3, Beyza & Erim 2-3; toplam Mavi 9 — Kırmızı 11) Kırmızı 11-9 kazandı; haftada durum 2-2. Kırmızı kaptan Eyüp Can oynamamasına rağmen 4 kişiyle kazandı. Mavi'nin bireysel dokunulmazlık oyununu Muhammed kazandı, 9. dokunulmazlığı (+3, 79 → 82); oylamada dördüncü eleme adayı Şadi oldu (Ayşe Şadi ve Tolga'ya oy vererek belirleyici oldu). Pota: Bahar + Ayşe + Eyüp Can + Şadi (4 kişi). 29 Kasım MK'nin bildirdiği sonuçlarla işlendi — eleme gecesi (1. tur ayva, 2. tur Mehmet Şef'in Kereviz Katmeri; tur toplamları: Ayşe 42.5, Eyüp Can 37.5, Bahar 37, Şadi 36.5 — Şadi elendi, 10 kaldı; şef başına puan dağılımı MK'den geldi). 10 Aralık ödül oyunu takım oyunu değildi (eski yarışmacılar jüri: Beril & Gamze 1-4, Alper & Mehmet Akif 3-2, Ayşe & Zeynep 3-2, Özkan & Hakan 3-2, Suna & Burak 1-4; Kırmızı 14-11, sinema ödülü); puan değiştirmedi. 11 Aralık MK'nin bildirdiği sonuçlarla işlendi — 18. haftanın üçüncü takım oyununu Mavi 6-1 kazandı (gala menüsü; düellolar: Ayşe>Enes, Ayşe>Tolgahan, Nilay>Bahar, Bahar+Ayşe>Armağan, Eyüp Can>Enes, Muhammed>Tolgahan, Tolga>Armağan); haftada durum 2-1 Mavi lehine. Kırmızı'nın bireysel dokunulmazlık oyununu Armağan kazandı, 8. dokunulmazlığı (+3, 77 → 80); üçüncü eleme adayı Enes (takım oyunu sırasında Tolgahan'la kavga etti). Pota: Tolgahan + Eyüp Can + Enes. Yarın son takım oyunu: ev yemekleri. 12 Aralık son takım oyunu (ev yemekleri, 4 misafir jüri): Kırmızı 11-9 kazandı, haftada durum 2-2. Yemekler: Pizza Eyüp Can 3-1, Çorba Bahar 3-1, Beğendi 2-2 berabere, Yaprak sarma Nilay 4-0, Ayva tatlısı Enes 3-1. Bireysel dokunulmazlığı Bahar kazandı (4. dokunulmazlığı, 66 → 69); 4. aday Muhammed (tüm takım arkadaşlarının oylarıyla, 5 hafta aradan sonra ilk potası). Eleme potası: Tolgahan + Eyüp Can + Enes + Muhammed. 16 Aralık 2. takım oyunu (açık ateş, eski yarışmacılar misafir — Mavi: Metin, Emre, Akın, Eray; Kırmızı: Esra, Barbaros, Gizem, Araz): Mavi kazandı, haftada 1-1 (5. yemek detayı bekleniyor). Armağan dokunulmazlık kazandı (9., +3 → 84); Nilay oylarla 2. aday (potada Bahar + Nilay). 17 Aralık 3. takım oyunu (eski yarışmacılar misafir — Mavi: Hasan, Nihan, Beyza, Eylül; Kırmızı: Kerem, Melih, Sefa, Ekin): Kırmızı 4-3 kazandı, haftada 2-1. Tolga dokunulmazlık kazandı (2., +3 → 74); Tolgahan 3. aday (potada Bahar + Nilay + Tolgahan). 18 Aralık ödül oyunu (eski yarışmacılar jüri): Kırmızı 18-7 kazandı, 200.000 TL ödülü Lezzet Baba Eren'in kızına hediye etti; puan ve pota değişmedi. 19 Aralık son takım oyunu: Kırmızı 21-14 kazandı, haftayı 3-1 aldı. Tolga dokunulmazlık kazandı (3., +3 → 77); Ayşe 4. aday (potada Bahar + Nilay + Tolgahan + Ayşe), eleme 20 Aralık.",
  "remaining": [
   "Armağan Kırant",
@@ -16,83 +91,10 @@ const SITE = {
   "Tolgahan Özden",
   "Ayşe Nur İnal",
   "Bahar Kaya",
-  "Elif Nilay Özgen",
   "Enes Vardar"
  ],
- "eliminated": [
-  {
-   "name": "Demirhan Ali Tekin",
-   "date": "16 Ağustos 2026"
-  },
-  {
-   "name": "Gülbahar Meşe",
-   "date": "23 Ağustos 2026"
-  },
-  {
-   "name": "Simge Çıtak",
-   "date": "30 Ağustos 2026"
-  },
-  {
-   "name": "Koray Saygı",
-   "date": "6 Eylül 2026"
-  },
-  {
-   "name": "Cansu Şöhret",
-   "date": "13 Eylül 2026"
-  },
-  {
-   "name": "Faruk Garip",
-   "date": "20 Eylül 2026"
-  },
-  {
-   "name": "Recep Batur",
-   "date": "27 Eylül 2026"
-  },
-  {
-   "name": "Batuhan Nazikoğlu",
-   "date": "4 Ekim 2026"
-  },
-  {
-   "name": "Buse Baştan",
-   "date": "11 Ekim 2026"
-  },
-  {
-   "name": "Şiringül Kaya",
-   "date": "18 Ekim 2026"
-  },
-  {
-   "name": "Emre İrkilmez",
-   "date": "25 Ekim 2026"
-  },
-  {
-   "name": "Hasan Alp Karabacak",
-   "date": "1 Kasım 2026"
-  },
-  {
-   "name": "Kübra Satılmış",
-   "date": "8 Kasım 2026"
-  },
-  {
-   "name": "Nurten Ocak Tamer",
-   "date": "15 Kasım 2026"
-  },
-  {
-   "name": "Şükran Boyraz",
-   "date": "22 Kasım 2026"
-  },
-  {
-   "name": "Şadi Altınay",
-   "date": "29 Kasım 2026"
-  },
-  {
-   "name": "Burçin Oğuz",
-   "date": "6 Aralık 2026"
-  },
-  {
-   "name": "Eyüp Can Güneş",
-   "date": "13 Aralık 2026"
-  }
- ],
+ "subtitle": "Gün gün yemek listesi — kim ne pişirdi, kim kazandı",
+ "title": "MasterChef Türkiye 2026",
  "transcriptComplete": [
   "13 Haziran 2026",
   "14 Haziran 2026",
@@ -227,31 +229,33 @@ const SITE = {
   "5 Kasım 2026",
   "6 Kasım 2026",
   "7 Kasım 2026"
- ]
+ ],
+ "updated": "20 Aralık 2026"
 };
 
 /* Yarışmacılar — wins: yalnızca kaynaklarda açıkça yazan galibiyetler.
    status: "yarışıyor" | "elendi" | "seçmelerde elendi" | "yedek" */
 const CONTESTANTS = [
  {
+  "apron": 1,
+  "elimDate": "4 Ekim 2026",
+  "group": "1. Grup",
   "name": "Batuhan Nazikoğlu",
   "short": "Batuhan",
-  "apron": 1,
-  "group": "1. Grup",
   "status": "elendi",
-  "elimDate": "4 Ekim 2026",
   "wins": [
    "17 Tem — Ali Nazik (1. önlük)",
    "11 Eyl — bireysel dokunulmazlık (patlıcan)"
   ]
  },
  {
-  "name": "Elif Nilay Özgen",
-  "short": "Nilay",
-  "photo": "images/elif-nilay-ozgen.jpg",
   "apron": 2,
+  "elimDate": "20 Aralık 2026",
   "group": "1. Grup",
-  "status": "yarışıyor",
+  "name": "Elif Nilay Özgen",
+  "photo": "images/elif-nilay-ozgen.jpg",
+  "short": "Nilay",
+  "status": "elendi",
   "wins": [
    "18 Tem — önlük (tavukla yaratıcı tabak)",
    "26 Eyl — bireysel dokunulmazlık",
@@ -267,12 +271,12 @@ const CONTESTANTS = [
   ]
  },
  {
+  "apron": 3,
+  "elimDate": "1 Kasım 2026",
+  "group": "1. Grup",
   "name": "Hasan Alp Karabacak",
   "short": "Hasan Alp",
-  "apron": 3,
-  "group": "1. Grup",
   "status": "elendi",
-  "elimDate": "1 Kasım 2026",
   "wins": [
    "19 Tem — önlük (yemek bilinmiyor)",
    "20 Ağu — bireysel dokunulmazlık (armutla yaratıcı tabak)",
@@ -284,23 +288,23 @@ const CONTESTANTS = [
   ]
  },
  {
+  "apron": 4,
+  "elimDate": "18 Ekim 2026",
+  "group": "1. Grup",
   "name": "Şiringül Kaya",
   "short": "Şiringül",
-  "apron": 4,
-  "group": "1. Grup",
   "status": "elendi",
-  "elimDate": "18 Ekim 2026",
   "wins": [
    "20 Tem — önlük (kuzu kulağını merkeze alan yaratıcı tabak)",
    "24 Eyl — bireysel dokunulmazlık (Şeftali tart tatin)"
   ]
  },
  {
-  "name": "Enes Vardar",
-  "short": "Enes",
-  "photo": "images/enes-vardar.jpg",
   "apron": 5,
   "group": "1. Grup",
+  "name": "Enes Vardar",
+  "photo": "images/enes-vardar.jpg",
+  "short": "Enes",
   "status": "yarışıyor",
   "wins": [
    "21 Tem — önlük (kazandibi)",
@@ -312,13 +316,13 @@ const CONTESTANTS = [
   ]
  },
  {
-  "name": "Eyüp Can Güneş",
-  "short": "Eyüp Can",
-  "photo": "images/eyup-can-gunes.jpg",
   "apron": 6,
-  "group": "2. Grup",
-  "status": "elendi",
   "elimDate": "13 Aralık 2026",
+  "group": "2. Grup",
+  "name": "Eyüp Can Güneş",
+  "photo": "images/eyup-can-gunes.jpg",
+  "short": "Eyüp Can",
+  "status": "elendi",
   "wins": [
    "23 Tem — önlük (Altı Ezmeli Kebap)",
    "13 Ağu — bireysel dokunulmazlık (Bıçak arası)",
@@ -327,37 +331,37 @@ const CONTESTANTS = [
   ]
  },
  {
+  "apron": 7,
+  "elimDate": "16 Ağustos 2026",
+  "group": "2. Grup",
   "name": "Demirhan Ali Tekin",
   "short": "Demirhan",
-  "apron": 7,
-  "group": "2. Grup",
   "status": "elendi",
-  "elimDate": "16 Ağustos 2026",
   "wins": [
    "24 Tem — önlük (yemek bilinmiyor)"
   ]
  },
  {
-  "name": "Nurten Ocak Tamer",
-  "short": "Nurten",
-  "photo": "images/nurten-ocak-tamer.jpg",
   "apron": 8,
-  "group": "2. Grup",
-  "status": "elendi",
   "elimDate": "15 Kasım 2026",
+  "group": "2. Grup",
+  "name": "Nurten Ocak Tamer",
+  "photo": "images/nurten-ocak-tamer.jpg",
+  "short": "Nurten",
+  "status": "elendi",
   "wins": [
    "25 Tem — önlük (su böreği)",
    "5 Kas — bireysel dokunulmazlık (zeytinyağlı kuru incir dolması, kariyerinde ilk)"
   ]
  },
  {
-  "name": "Şadi Altınay",
-  "short": "Şadi",
-  "photo": "images/sadi-altinay.jpg",
   "apron": 9,
-  "group": "2. Grup",
-  "status": "elendi",
   "elimDate": "29 Kasım 2026",
+  "group": "2. Grup",
+  "name": "Şadi Altınay",
+  "photo": "images/sadi-altinay.jpg",
+  "short": "Şadi",
+  "status": "elendi",
   "wins": [
    "26 Tem — önlük (yemek bilinmiyor)",
    "13 Eki — bireysel dokunulmazlık (Fesenjan)",
@@ -366,17 +370,17 @@ const CONTESTANTS = [
   ]
  },
  {
-  "name": "Burçin Oğuz",
-  "short": "Burçin",
-  "photo": "images/burcin-oguz.jpg",
   "apron": 10,
+  "elimDate": "6 Aralık 2026",
   "group": "2. Grup",
   "instagram": {
-   "handle": "burcinoguz",
-   "followers": "15 B"
+   "followers": "15 B",
+   "handle": "burcinoguz"
   },
+  "name": "Burçin Oğuz",
+  "photo": "images/burcin-oguz.jpg",
+  "short": "Burçin",
   "status": "elendi",
-  "elimDate": "6 Aralık 2026",
   "wins": [
    "27 Tem — önlük (tiramisu)",
    "22 Eyl — bireysel dokunulmazlık (köfteli İslim kebabı)",
@@ -386,15 +390,15 @@ const CONTESTANTS = [
   ]
  },
  {
-  "name": "Tolga Çakuş",
-  "short": "Tolga",
-  "photo": "images/tolga-cakus.jpg",
   "apron": 11,
   "group": "3. Grup",
   "instagram": {
-   "handle": "mastercheftolga",
-   "followers": "30 B"
+   "followers": "30 B",
+   "handle": "mastercheftolga"
   },
+  "name": "Tolga Çakuş",
+  "photo": "images/tolga-cakus.jpg",
+  "short": "Tolga",
   "status": "yarışıyor",
   "wins": [
    "29 Tem — önlük (Hatay usulü tepsi kebabı)",
@@ -408,15 +412,15 @@ const CONTESTANTS = [
   ]
  },
  {
-  "name": "Muhammed Yahya Haliloğlu",
-  "short": "Muhammed",
-  "photo": "images/muhammed-haliloglu.jpg",
   "apron": 12,
   "group": "3. Grup",
   "instagram": {
-   "handle": "muhammed.chefff",
-   "followers": "140 B"
+   "followers": "140 B",
+   "handle": "muhammed.chefff"
   },
+  "name": "Muhammed Yahya Haliloğlu",
+  "photo": "images/muhammed-haliloglu.jpg",
+  "short": "Muhammed",
   "status": "yarışıyor",
   "wins": [
    "30 Tem — önlük (yemek bilinmiyor)",
@@ -434,11 +438,11 @@ const CONTESTANTS = [
   ]
  },
  {
-  "name": "Ayşe Nur İnal",
-  "short": "Ayşe",
-  "photo": "images/ayse-nur-inal.jpg",
   "apron": 13,
   "group": "3. Grup",
+  "name": "Ayşe Nur İnal",
+  "photo": "images/ayse-nur-inal.jpg",
+  "short": "Ayşe",
   "status": "yarışıyor",
   "wins": [
    "31 Tem — önlük (Empanada — teyit edilecek)",
@@ -452,12 +456,12 @@ const CONTESTANTS = [
   ]
  },
  {
+  "apron": 14,
+  "elimDate": "8 Kasım 2026",
+  "group": "3. Grup",
   "name": "Kübra Satılmış",
   "short": "Kübra",
-  "apron": 14,
-  "group": "3. Grup",
   "status": "elendi",
-  "elimDate": "8 Kasım 2026",
   "wins": [
    "1 Ağu — önlük (sebze güveci)",
    "16 Eyl — bireysel dokunulmazlık",
@@ -467,38 +471,38 @@ const CONTESTANTS = [
   ]
  },
  {
+  "apron": 15,
+  "elimDate": "23 Ağustos 2026",
+  "group": "3. Grup",
   "name": "Gülbahar Meşe",
   "short": "Gülbahar",
-  "apron": 15,
-  "group": "3. Grup",
   "status": "elendi",
-  "elimDate": "23 Ağustos 2026",
   "wins": [
    "2 Ağu — önlük (ekler)"
   ]
  },
  {
+  "apron": 16,
+  "elimDate": "30 Ağustos 2026",
+  "group": "4. Grup",
   "name": "Simge Çıtak",
   "short": "Simge",
-  "apron": 16,
-  "group": "4. Grup",
   "status": "elendi",
-  "elimDate": "30 Ağustos 2026",
   "wins": [
    "4 Ağu — önlük (pideli köfte)",
    "25 Ağu — bireysel dokunulmazlık"
   ]
  },
  {
-  "name": "Bahar Kaya",
-  "short": "Bahar",
-  "photo": "images/bahar-kaya.jpg",
   "apron": 17,
   "group": "4. Grup",
   "instagram": {
-   "handle": "baharatplay",
-   "followers": "28 B"
+   "followers": "28 B",
+   "handle": "baharatplay"
   },
+  "name": "Bahar Kaya",
+  "photo": "images/bahar-kaya.jpg",
+  "short": "Bahar",
   "status": "yarışıyor",
   "wins": [
    "5 Ağu — önlük (levreği merkeze alan yaratıcı tabak)",
@@ -509,13 +513,13 @@ const CONTESTANTS = [
   ]
  },
  {
-  "name": "Şükran Boyraz",
-  "short": "Şükran",
-  "photo": "images/sukran-boyraz.jpg",
   "apron": 18,
-  "group": "4. Grup",
-  "status": "elendi",
   "elimDate": "22 Kasım 2026",
+  "group": "4. Grup",
+  "name": "Şükran Boyraz",
+  "photo": "images/sukran-boyraz.jpg",
+  "short": "Şükran",
+  "status": "elendi",
   "wins": [
    "6 Ağu — önlük (sebzeli gyoza)",
    "21 Ağu — bireysel dokunulmazlık (Eli böğründe)",
@@ -526,15 +530,15 @@ const CONTESTANTS = [
   ]
  },
  {
-  "name": "Armağan Kırant",
-  "short": "Armağan",
-  "photo": "images/armagan-kirant.jpg",
   "apron": 19,
   "group": "4. Grup",
   "instagram": {
-   "handle": "armagankirantt",
-   "followers": "62 B"
+   "followers": "62 B",
+   "handle": "armagankirantt"
   },
+  "name": "Armağan Kırant",
+  "photo": "images/armagan-kirant.jpg",
+  "short": "Armağan",
   "status": "yarışıyor",
   "wins": [
    "7 Ağu — önlük (asma yaprağını merkeze alan yaratıcı tabaklar)",
@@ -553,34 +557,34 @@ const CONTESTANTS = [
   ]
  },
  {
+  "apron": 20,
+  "elimDate": "6 Eylül 2026",
+  "group": "4. Grup",
   "name": "Koray Saygı",
   "short": "Koray",
-  "apron": 20,
-  "group": "4. Grup",
   "status": "elendi",
-  "elimDate": "6 Eylül 2026",
   "wins": [
    "8 Ağu — önlük (crème brûlée)"
   ]
  },
  {
+  "apron": null,
+  "elimDate": "27 Eylül 2026",
+  "group": "Yedek 1",
   "name": "Recep Batur",
   "short": "Recep",
-  "apron": null,
-  "group": "Yedek 1",
   "status": "elendi",
-  "elimDate": "27 Eylül 2026",
   "wins": [
    "15 Ağu — yedekten ana kadroya (testi kebabı)"
   ]
  },
  {
+  "apron": null,
+  "elimDate": "25 Ekim 2026",
+  "group": "Yedek 2",
   "name": "Emre İrkilmez",
   "short": "Emre",
-  "apron": null,
-  "group": "Yedek 2",
   "status": "elendi",
-  "elimDate": "25 Ekim 2026",
   "wins": [
    "18 Ağu — yedekten ana kadroya (ratatuy)",
    "29 Ağu — bireysel dokunulmazlık (Narenciye soslu levrek)",
@@ -589,22 +593,22 @@ const CONTESTANTS = [
   ]
  },
  {
+  "apron": null,
+  "elimDate": "13 Eylül 2026",
+  "group": "Yedek 3",
   "name": "Cansu Şöhret",
   "short": "Cansu",
-  "apron": null,
-  "group": "Yedek 3",
   "status": "elendi",
-  "elimDate": "13 Eylül 2026",
   "wins": [
    "26 Ağu — yedekten ana kadroya (yemek bilinmiyor)"
   ]
  },
  {
-  "name": "Tolgahan Özden",
-  "short": "Tolgahan",
-  "photo": "images/tolgahan-ozden.jpg",
   "apron": null,
   "group": "Yedek 4",
+  "name": "Tolgahan Özden",
+  "photo": "images/tolgahan-ozden.jpg",
+  "short": "Tolgahan",
   "status": "yarışıyor",
   "wins": [
    "5 Eyl — yedekten ana kadroya (mantarlı ravioli)",
@@ -622,82 +626,82 @@ const CONTESTANTS = [
   ]
  },
  {
+  "apron": null,
+  "elimDate": "20 Eylül 2026",
+  "group": "Yedek 5",
   "name": "Faruk Garip",
   "short": "Faruk",
-  "apron": null,
-  "group": "Yedek 5",
   "status": "elendi",
-  "elimDate": "20 Eylül 2026",
   "wins": [
    "7 Eyl — yedekten ana kadroya (yarışmacı oylaması)"
   ]
  },
  {
+  "apron": null,
+  "elimDate": "11 Ekim 2026",
+  "group": "Yedek 6",
   "name": "Buse Baştan",
   "short": "Buse",
-  "apron": null,
-  "group": "Yedek 6",
   "status": "elendi",
-  "elimDate": "11 Ekim 2026",
   "wins": [
    "7 Eyl civarı — yedekten ana kadroya (halk oylaması, ~%74)"
   ]
  },
  {
-  "name": "Mine",
-  "short": "Mine",
   "apron": null,
   "group": "1. Grup (seçmeler)",
+  "name": "Mine",
+  "short": "Mine",
   "status": "seçmelerde elendi",
   "wins": [
    "17 Tem — Tur 1 birincisi (tuzlu pataşu)"
   ]
  },
  {
+  "apron": null,
+  "group": "1. Grup yedek",
   "name": "Hami Efe Hanedan",
   "short": "Hami Efe",
-  "apron": null,
-  "group": "1. Grup yedek",
   "status": "seçmelerde elendi",
   "wins": []
  },
  {
+  "apron": null,
+  "group": "1. Grup yedek",
   "name": "Fatma Yılmaz",
   "short": "Fatma",
-  "apron": null,
-  "group": "1. Grup yedek",
   "status": "seçmelerde elendi",
   "wins": []
  },
  {
+  "apron": null,
+  "group": "1. Grup (seçmeler)",
   "name": "Hatice",
   "short": "Hatice",
-  "apron": null,
-  "group": "1. Grup (seçmeler)",
   "status": "seçmelerde elendi",
   "wins": []
  },
  {
+  "apron": null,
+  "group": "1. Grup (seçmeler)",
   "name": "Fazlı Bulut",
   "short": "Fazlı",
-  "apron": null,
-  "group": "1. Grup (seçmeler)",
   "status": "seçmelerde elendi",
   "wins": []
  },
  {
+  "apron": null,
+  "group": "1. Grup (seçmeler)",
   "name": "Beyhan Aysal",
   "short": "Beyhan",
-  "apron": null,
-  "group": "1. Grup (seçmeler)",
   "status": "seçmelerde elendi",
   "wins": []
  },
  {
-  "name": "Nevzat Güzel",
-  "short": "Nevzat",
   "apron": null,
   "group": "1. Grup (seçmeler)",
+  "name": "Nevzat Güzel",
+  "short": "Nevzat",
   "status": "seçmelerde elendi",
   "wins": []
  }
@@ -705,6 +709,57 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": {
+   "blue": "Ayşe Nur İnal",
+   "red": "Elif Nilay Özgen"
+  },
+  "date": "20 Aralık 2026",
+  "eliminated": "Elif Nilay Özgen",
+  "games": [
+   {
+    "detail": "1. etap (ördek): Tolgahan 20,5, Bahar 20, Nilay 18, Ayşe 17,5. 2. etap (Mehmet Şef'in ıstakozlu tabağı): Ayşe 21,5, Tolgahan 19,5, Nilay 18,5, Bahar 18. Toplam: Tolgahan 40, Ayşe 39, Bahar 38, Nilay 36,5. Nilay elendi.",
+    "name": "Eleme gecesi",
+    "winner": null
+   }
+  ],
+  "id": "2026-12-20",
+  "immunity": null,
+  "notes": [
+   "Eleme gecesi: Nilay elendi (toplam 36,5; Bahar'ın 1,5 puan gerisinde)",
+   "1. etap (ördek): Tolgahan 20,5, Bahar 20, Nilay 18, Ayşe 17,5 — Ayşe sonuncuydu",
+   "2. etap (Mehmet Şef'in ıstakozlu tabağı): Ayşe 21,5 ile gecenin en iyi etap puanını aldı, toplam 39 ile kurtuldu",
+   "Tolga dokunulmazlığı almıştı (3. dokunulmazlık, 77 puan)",
+   "Cekete 7 kişi kaldı: Muhammed, Armağan, Tolga, Bahar, Tolgahan, Enes, Ayşe"
+  ],
+  "pot": [
+   "Bahar Kaya",
+   "Elif Nilay Özgen",
+   "Tolgahan Özden",
+   "Ayşe Nur İnal"
+  ],
+  "source": "MK",
+  "summary": "20 Aralık eleme gecesi: Nilay elendi (toplam 36,5). 1. etap ördek: Tolgahan 20,5, Bahar 20, Nilay 18, Ayşe 17,5. 2. etap Mehmet Şef'in ıstakozlu tabağı: Ayşe 21,5, Tolgahan 19,5, Nilay 18,5, Bahar 18. Toplam: Tolgahan 40, Ayşe 39, Bahar 38, Nilay 36,5 — 1. etap sonuncusu Ayşe kurtuldu, Nilay elendi. Cekete 7 kişi kaldı.",
+  "teams": {
+   "blue": [
+    "Ayşe Nur İnal",
+    "Tolga Çakuş",
+    "Bahar Kaya",
+    "Tolgahan Özden"
+   ],
+   "red": [
+    "Elif Nilay Özgen",
+    "Muhammed Yahya Haliloğlu",
+    "Armağan Kırant",
+    "Enes Vardar"
+   ]
+  },
+  "title": "Eleme gecesi: Nilay elendi (36,5), Ayşe 21,5 ile kurtuldu",
+  "week": "19. Hafta",
+  "weekday": "Pazar"
+ },
  {
   "candidates": [
    "Ayşe Nur İnal"
@@ -1338,11 +1393,11 @@ const EPISODES = [
   "candidates": [
    "Eyüp Can Güneş"
   ],
+  "captainRedPoint": false,
   "captains": {
    "blue": "Tolga Çakuş",
    "red": "Enes Vardar"
   },
-  "captainRedPoint": false,
   "date": "9 Aralık 2026",
   "eliminated": null,
   "games": [
@@ -1425,11 +1480,11 @@ const EPISODES = [
   "candidates": [
    "Tolgahan Özden"
   ],
+  "captainRedPoint": false,
   "captains": {
    "blue": "Tolga Çakuş",
    "red": "Enes Vardar"
   },
-  "captainRedPoint": false,
   "date": "8 Aralık 2026",
   "eliminated": null,
   "games": [
@@ -1513,11 +1568,11 @@ const EPISODES = [
   "candidates": [
    "Enes Vardar"
   ],
+  "captainRedPoint": false,
   "captains": {
    "blue": "Tolga Çakuş",
    "red": "Enes Vardar"
   },
-  "captainRedPoint": false,
   "date": "7 Aralık 2026",
   "eliminated": null,
   "games": [
@@ -1559,11 +1614,11 @@ const EPISODES = [
  },
  {
   "candidates": [],
+  "captainRedPoint": false,
   "captains": {
    "blue": "Armağan Kırant",
    "red": "Burçin Oğuz"
   },
-  "captainRedPoint": false,
   "date": "6 Aralık 2026",
   "eliminated": "Burçin Oğuz",
   "games": [
@@ -1615,11 +1670,11 @@ const EPISODES = [
   "candidates": [
    "Burçin Oğuz"
   ],
+  "captainRedPoint": false,
   "captains": {
    "blue": "Armağan Kırant",
    "red": "Burçin Oğuz"
   },
-  "captainRedPoint": false,
   "date": "5 Aralık 2026",
   "eliminated": null,
   "games": [
@@ -1678,11 +1733,11 @@ const EPISODES = [
   "candidates": [
    "Elif Nilay Özgen"
   ],
+  "captainRedPoint": false,
   "captains": {
    "blue": "Armağan Kırant",
    "red": "Burçin Oğuz"
   },
-  "captainRedPoint": false,
   "date": "3 Aralık 2026",
   "eliminated": null,
   "games": [
@@ -1740,11 +1795,11 @@ const EPISODES = [
   "candidates": [
    "Tolga Çakuş"
   ],
+  "captainRedPoint": false,
   "captains": {
    "blue": "Armağan Kırant",
    "red": "Burçin Oğuz"
   },
-  "captainRedPoint": false,
   "date": "2 Aralık 2026",
   "eliminated": null,
   "games": [
@@ -1801,11 +1856,11 @@ const EPISODES = [
   "candidates": [
    "Ayşe Nur İnal"
   ],
+  "captainRedPoint": false,
   "captains": {
    "blue": "Armağan Kırant",
    "red": "Burçin Oğuz"
   },
-  "captainRedPoint": false,
   "date": "1 Aralık 2026",
   "eliminated": null,
   "games": [
@@ -1862,11 +1917,11 @@ const EPISODES = [
  },
  {
   "candidates": [],
+  "captainRedPoint": false,
   "captains": {
    "blue": "Armağan Kırant",
    "red": "Burçin Oğuz"
   },
-  "captainRedPoint": false,
   "date": "30 Kasım 2026",
   "eliminated": null,
   "games": [
@@ -3210,155 +3265,134 @@ const EPISODES = [
   "weekday": "Cuma"
  },
  {
-  "id": "2026-11-05",
-  "date": "5 Kasım 2026",
-  "weekday": "Perşembe",
-  "week": "13. Hafta",
-  "title": "2. Takım Oyunu — Uskumru Dolması Düellosu",
-  "source": "transkript",
-  "summary": "Somer Şef'in imza tabağı uskumru dolması, 50 dakika, düello formatı. Yanında nar ekşili ince kıyım salata. Kaplama: un, yumurta, mısır unu. İç harç: soğan, kuş üzümü, dolmalık fıstık, tarçın, yenibahar, maydanoz + balığın kendi eti.",
+  "candidates": [
+   "Bahar Kaya — 3. aday (Nurten'in seçimi; 13 haftada ilk kez potaya girdi)",
+   "Eyüp Can Güneş — 4. aday (konsey oylaması: Eyüp Can 5, Enes 3, Şükran 2, Burçin 1)"
+  ],
   "captains": {
    "blue": "Armağan Kırant",
    "red": "Şükran Boyraz"
   },
-  "teams": {
-   "blue": [
-    "Armağan",
-    "Muhammed",
-    "Tolga",
-    "Kübra",
-    "Şadi",
-    "Tolgahan",
-    "Ayşe"
-   ],
-   "red": [
-    "Şükran",
-    "Bahar",
-    "Burçin",
-    "Nurten",
-    "Eyüp Can",
-    "Nilay",
-    "Enes"
-   ]
-  },
+  "date": "5 Kasım 2026",
   "games": [
    {
-    "name": "Takım oyunu — Uskumru Dolması (Somer Şef imza tabağı)",
-    "duration": "50 dk",
-    "winner": "Mavi Takım 5-2",
-    "score": "Mavi 5 – 2 Kırmızı",
     "dishes": [
      {
-      "dish": "Uskumru Dolması",
       "blue": "Şadi",
+      "dish": "Uskumru Dolması",
+      "note": "Burçin'in kuyruğu kızartırken koptu.",
       "red": "Burçin",
-      "winner": "Şadi (Mavi)",
       "score": "1-0",
-      "note": "Burçin'in kuyruğu kızartırken koptu."
+      "winner": "Şadi (Mavi)"
      },
      {
-      "dish": "Uskumru Dolması",
       "blue": "Muhammed",
+      "dish": "Uskumru Dolması",
+      "note": "Muhammed'in balığında küçük delik/kırık; salatası daha iyiydi.",
       "red": "Nilay",
-      "winner": "Nilay (Kırmızı)",
       "score": "1-1",
-      "note": "Muhammed'in balığında küçük delik/kırık; salatası daha iyiydi."
+      "winner": "Nilay (Kırmızı)"
      },
      {
-      "dish": "Uskumru Dolması",
       "blue": "Tolgahan",
+      "dish": "Uskumru Dolması",
+      "note": "Eyüp Can'ın kaplaması altın sarısı olmadı.",
       "red": "Eyüp Can",
-      "winner": "Tolgahan (Mavi)",
       "score": "2-1",
-      "note": "Eyüp Can'ın kaplaması altın sarısı olmadı."
+      "winner": "Tolgahan (Mavi)"
      },
      {
-      "dish": "Uskumru Dolması",
       "blue": "Armağan (kaptan)",
+      "dish": "Uskumru Dolması",
+      "note": "Şükran'ın balığının sırtı açılmış; Armağan renk körlüğü (diskromatopsi) olduğunu söyledi.",
       "red": "Şükran (kaptan)",
-      "winner": "Armağan (Mavi)",
       "score": "3-1",
-      "note": "Şükran'ın balığının sırtı açılmış; Armağan renk körlüğü (diskromatopsi) olduğunu söyledi."
+      "winner": "Armağan (Mavi)"
      },
      {
-      "dish": "Uskumru Dolması",
       "blue": "Tolga",
+      "dish": "Uskumru Dolması",
+      "note": "ASR'da kazanan ismi bozuk çıkmış; 'Tolga ve bütün Mavi takımı … oyunu kazanıyor' cümlesinden çıkarım.",
       "red": "Enes",
-      "winner": "Tolga (Mavi) — teyit edilecek",
       "score": "4-1",
-      "note": "ASR'da kazanan ismi bozuk çıkmış; 'Tolga ve bütün Mavi takımı … oyunu kazanıyor' cümlesinden çıkarım."
+      "winner": "Tolga (Mavi) — teyit edilecek"
      },
      {
-      "dish": "Uskumru Dolması",
       "blue": "Kübra",
+      "dish": "Uskumru Dolması",
+      "note": "Bahar'ın kaplaması ıslak kaldı; Kübra'nınki altın sarısı.",
       "red": "Bahar",
-      "winner": "Kübra (Mavi)",
       "score": "5-1",
-      "note": "Bahar'ın kaplaması ıslak kaldı; Kübra'nınki altın sarısı."
+      "winner": "Kübra (Mavi)"
      },
      {
-      "dish": "Uskumru Dolması",
       "blue": "Ayşe",
+      "dish": "Uskumru Dolması",
+      "note": "Ayşe'nin balığında çatlak + iç harçta burukluk.",
       "red": "Nurten",
-      "winner": "Nurten (Kırmızı)",
       "score": "5-2",
-      "note": "Ayşe'nin balığında çatlak + iç harçta burukluk."
+      "winner": "Nurten (Kırmızı)"
      }
-    ]
+    ],
+    "duration": "50 dk",
+    "name": "Takım oyunu — Uskumru Dolması (Somer Şef imza tabağı)",
+    "score": "Mavi 5 – 2 Kırmızı",
+    "winner": "Mavi Takım 5-2"
    }
   ],
+  "id": "2026-11-05",
   "immunity": {
-   "name": "Bireysel dokunulmazlık — Kırmızı takım: Zeytinyağlı Kuru İncir Dolması",
-   "duration": "35 dk (webde 45 dk yazıyor; transkript 35 dk diyor)",
-   "winner": "Nurten Ocak Tamer — 1. (kariyerinde ilk bireysel dokunulmazlığı)",
    "dishes": [
     {
      "dish": "Zeytinyağlı Kuru İncir Dolması",
      "name": "Nurten Ocak Tamer",
-     "rank": "1.",
-     "note": "İçini en fazla alan, dolgusu ve ekşisi en doğru olan tabak."
+     "note": "İçini en fazla alan, dolgusu ve ekşisi en doğru olan tabak.",
+     "rank": "1."
     },
     {
      "dish": "Zeytinyağlı Kuru İncir Dolması",
      "name": "Bahar Kaya",
-     "rank": "2.",
-     "note": "Limonu en çok gelen tabak."
+     "note": "Limonu en çok gelen tabak.",
+     "rank": "2."
     },
     {
      "dish": "Zeytinyağlı Kuru İncir Dolması",
      "name": "Elif Nilay Özgen",
-     "rank": "3.",
-     "note": "Baharatı en güzel gelen, ama ekşisi ve dereotu eksik."
+     "note": "Baharatı en güzel gelen, ama ekşisi ve dereotu eksik.",
+     "rank": "3."
     },
     {
      "dish": "Zeytinyağlı Kuru İncir Dolması",
      "name": "Enes Vardar",
-     "rank": "—",
-     "note": "Soğanı fazla, baharatı az."
+     "note": "Soğanı fazla, baharatı az.",
+     "rank": "—"
     },
     {
      "dish": "Zeytinyağlı Kuru İncir Dolması",
      "name": "Burçin Oğuz",
-     "rank": "—",
-     "note": "Limonu az, tatlıyı bastıramadı."
+     "note": "Limonu az, tatlıyı bastıramadı.",
+     "rank": "—"
     },
     {
      "dish": "Zeytinyağlı Kuru İncir Dolması",
      "name": "Eyüp Can Güneş",
-     "rank": "—",
-     "note": "Limonu az, içi az doldurulmuş."
+     "note": "Limonu az, içi az doldurulmuş.",
+     "rank": "—"
     },
     {
      "dish": "Zeytinyağlı Kuru İncir Dolması",
      "name": "Şükran Boyraz",
-     "rank": "—",
-     "note": "İçini az doldurmuş."
+     "note": "İçini az doldurmuş.",
+     "rank": "—"
     }
-   ]
+   ],
+   "duration": "35 dk (webde 45 dk yazıyor; transkript 35 dk diyor)",
+   "name": "Bireysel dokunulmazlık — Kırmızı takım: Zeytinyağlı Kuru İncir Dolması",
+   "winner": "Nurten Ocak Tamer — 1. (kariyerinde ilk bireysel dokunulmazlığı)"
   },
-  "candidates": [
-   "Bahar Kaya — 3. aday (Nurten'in seçimi; 13 haftada ilk kez potaya girdi)",
-   "Eyüp Can Güneş — 4. aday (konsey oylaması: Eyüp Can 5, Enes 3, Şükran 2, Burçin 1)"
+  "notes": [
+   "Hafta skoru 1-1 oldu (3 Kasım'ı Kırmızı kazanmıştı).",
+   "Bölüm başı: 3 Kasım'da Şadi–Ayşe tartışmasında Mehmet Şef ikisini de stüdyodan çıkarmıştı; Ayşe potaya gittiğini bölümde öğrenemedi."
   ],
   "pot": [
    "Tolgahan Özden",
@@ -3366,23 +3400,8 @@ const EPISODES = [
    "Bahar Kaya",
    "Eyüp Can Güneş"
   ],
-  "notes": [
-   "Hafta skoru 1-1 oldu (3 Kasım'ı Kırmızı kazanmıştı).",
-   "Bölüm başı: 3 Kasım'da Şadi–Ayşe tartışmasında Mehmet Şef ikisini de stüdyodan çıkarmıştı; Ayşe potaya gittiğini bölümde öğrenemedi."
-  ]
- },
- {
-  "id": "2026-11-03",
-  "date": "3 Kasım 2026",
-  "weekday": "Salı",
-  "week": "13. Hafta",
-  "title": "1. Takım Oyunu — Patatesli Yemekler",
   "source": "transkript",
-  "summary": "Patatesli yemekler, 45 dakika, 7 yemek. Bölüm başında önceki haftanın uskumru tartışması konuşuldu. Şefler duyurdu: gelecek haftadan itibaren yeni sistem — potaya toplam 4 kişi, iki ayaklı puanlama.",
-  "captains": {
-   "blue": "Armağan Kırant",
-   "red": "Şükran Boyraz"
-  },
+  "summary": "Somer Şef'in imza tabağı uskumru dolması, 50 dakika, düello formatı. Yanında nar ekşili ince kıyım salata. Kaplama: un, yumurta, mısır unu. İç harç: soğan, kuş üzümü, dolmalık fıstık, tarçın, yenibahar, maydanoz + balığın kendi eti.",
   "teams": {
    "blue": [
     "Armağan",
@@ -3403,141 +3422,141 @@ const EPISODES = [
     "Enes"
    ]
   },
-  "games": [
-   {
-    "name": "Takım oyunu — Patatesli Yemekler",
-    "duration": "45 dk",
-    "winner": "Kırmızı Takım 4-3",
-    "score": "Kırmızı 4 – 3 Mavi",
-    "dishes": [
-     {
-      "dish": "Bavyera usulü patates salatası",
-      "blue": "Tolga Çakuş",
-      "red": "Eyüp Can",
-      "winner": "Tolga (Mavi)",
-      "score": "1-0",
-      "note": "Eyüp Can'ın sosu yok, yavan; Tolga'nın ilikli kemik suyu + Dijon hardal sosu başarılı."
-     },
-     {
-      "dish": "Sütlü patates çorbası",
-      "blue": "Armağan (kaptan)",
-      "red": "Enes",
-      "winner": "Enes (Kırmızı)",
-      "score": "1-1",
-      "note": "Armağan'ın çorbası tatsız / süt tadı gelmiyor."
-     },
-     {
-      "dish": "Patatesli hıngal",
-      "blue": "Muhammed",
-      "red": "Nurten",
-      "winner": "Muhammed (Mavi)",
-      "score": "2-1",
-      "note": "Nurten'in hıngalları farklı boy/kalınlıkta; Muhammed'in işçiliği düzgün."
-     },
-     {
-      "dish": "Tavuklu sandal patates",
-      "blue": "Tolgahan",
-      "red": "Burçin",
-      "winner": "Burçin (Kırmızı)",
-      "score": "2-2",
-      "note": "Tolgahan'ın patatesi kalın, lezzet nüfuz etmemiş; Burçin'in tavuk sote + salçalı su + kaşar başarılı."
-     },
-     {
-      "dish": "Erzurum patatesli lahana sarması (patates dolması)",
-      "blue": "Kübra",
-      "red": "Nilay",
-      "winner": "Nilay (Kırmızı)",
-      "score": "2-3",
-      "note": "Kübra'nın sarmaları farklı boyda; Nilay'ınki eşit boyda, yanıklığı avantaj."
-     },
-     {
-      "dish": "Gatto di Patate (Napoli patates pastası/keki)",
-      "blue": "Şadi",
-      "red": "Bahar",
-      "winner": "Şadi (Mavi)",
-      "score": "3-3",
-      "note": "Bahar'ın içinde ek malzeme fazla, patates baskın değil; Şadi'ninki kek gibi, yüksek."
-     },
-     {
-      "dish": "Zwetschgenknödel (erikli Alman tatlısı)",
-      "blue": "Ayşe",
-      "red": "Şükran (+ Bahar, Enes, Eyüp Can yardımı)",
-      "winner": "Şükran (Kırmızı)",
-      "score": "3-4",
-      "note": "Ayşe'nin patates hamuru çiğ; Kırmızı'nın eriği ve hamuru güzel, panko karamelizasyonu eksik — yoksa 'gecenin yemeği' olurdu."
-     }
-    ]
-   }
-  ],
-  "immunity": {
-   "name": "Bireysel dokunulmazlık — Mavi takım: Tahin ve Pekmezle Yaratıcı Tabak",
-   "duration": "45 dk",
-   "winner": "Kübra Satılmış — 1. ('tahinin en iyi geldiği tabak')",
-   "dishes": [
-    {
-     "dish": "Karidesli dumpling — tahin sos (mirin, sirke, limon, lime), acı yağ, pekmezli turp turşusu",
-     "name": "Kübra Satılmış",
-     "rank": "1.",
-     "note": "Dengeli, karides ve iç dolgu güzel. Şefler: son 4 haftada en fazla çıkış yapan kişi Kübra."
-    },
-    {
-     "dish": "Kakao–kahve–pekmez mantolamalı kuzu + pekmezli–tahinli mantar dolma ve kıtır",
-     "name": "Muhammed Yahya Haliloğlu",
-     "rank": "2. (çıkarım)",
-     "note": "İlk 3'ten çıkarım — 1. Kübra, 3. Ayşe olduğuna göre kalan Muhammed."
-    },
-    {
-     "dish": "Tadım menüsü çorbası — tahinli semolina hamur ravioli, pekmez–tereyağında karides, kestane–tahin–pekmez–patlıcan püresi, miso–tahinli sebze stok",
-     "name": "Ayşe Nur İnal",
-     "rank": "3.",
-     "note": "Tahin hiç gelmiyor, pekmez tatlılığı geliyor; ravioli güzel, karides doğru pişmiş."
-    },
-    {
-     "dish": "Katmer + pekmezli çikolatalı fondü, cevizli pekmezli yalancı kaymak (irmikli süt)",
-     "name": "Tolga Çakuş",
-     "rank": "—",
-     "note": ""
-    },
-    {
-     "dish": "Tahin bazlı krep — ceviz, hurma, pekmez iç; pekmez kreması; beyaz çikolata–tahin ve bitter çikolata–pekmez soslar; esmer şeker krokan",
-     "name": "Şadi Altınay",
-     "rank": "—",
-     "note": ""
-    },
-    {
-     "dish": "Tahin–pekmez sablé, pekmez–kahve ile ıslatılmış pandispanya, mascarpone kreması (mavi haşhaş, ceviz, tarçın), Saganaki peyniri çıtır, pekmez dondurması",
-     "name": "Armağan Kırant",
-     "rank": "—",
-     "note": "Pandispanya biraz daha ıslatılabilirdi."
-    },
-    {
-     "dish": "Levrek, tahin vinegretli yedi kule marul (döküm tava), tahinli patates püresi, krema–tahin sos, pastırma tozu (surf and turf)",
-     "name": "Tolgahan Özden",
-     "rank": "—",
-     "note": "Pastırma tozu biraz fazla, burukluk veriyor."
-    }
-   ]
-  },
+  "title": "2. Takım Oyunu — Uskumru Dolması Düellosu",
+  "week": "13. Hafta",
+  "weekday": "Perşembe"
+ },
+ {
   "candidates": [
    "Tolgahan Özden — 1. aday (Kübra'nın seçimi)",
    "Ayşe Nur İnal — 2. aday (oylama: Ayşe 5, Muhammed 4, Tolga 3, Şadi 2)"
   ],
-  "notes": [
-   "Oylamada Şadi–Ayşe tartışması; Şadi oy pusulasını Ayşe'nin önünde masaya vurdu; Mehmet Şef ikisini de stüdyodan çıkardı."
-  ]
- },
- {
-  "id": "2026-11-02",
-  "date": "2 Kasım 2026",
-  "weekday": "Pazartesi",
-  "week": "13. Hafta",
-  "title": "Kaptanlık — Pide",
-  "source": "transkript",
-  "summary": "Pide, 45 dakika — her yarışmacı iki pide yaptı (biri bitmiş, biri fırına hazır). Kazanan Armağan Kırant, Mavi kaptan oldu; Şükran'ı Kırmızı kaptan seçti. Bahar Kaya 13 haftadır potaya hiç girmedi — MasterChef rekoru.",
   "captains": {
    "blue": "Armağan Kırant",
    "red": "Şükran Boyraz"
   },
+  "date": "3 Kasım 2026",
+  "games": [
+   {
+    "dishes": [
+     {
+      "blue": "Tolga Çakuş",
+      "dish": "Bavyera usulü patates salatası",
+      "note": "Eyüp Can'ın sosu yok, yavan; Tolga'nın ilikli kemik suyu + Dijon hardal sosu başarılı.",
+      "red": "Eyüp Can",
+      "score": "1-0",
+      "winner": "Tolga (Mavi)"
+     },
+     {
+      "blue": "Armağan (kaptan)",
+      "dish": "Sütlü patates çorbası",
+      "note": "Armağan'ın çorbası tatsız / süt tadı gelmiyor.",
+      "red": "Enes",
+      "score": "1-1",
+      "winner": "Enes (Kırmızı)"
+     },
+     {
+      "blue": "Muhammed",
+      "dish": "Patatesli hıngal",
+      "note": "Nurten'in hıngalları farklı boy/kalınlıkta; Muhammed'in işçiliği düzgün.",
+      "red": "Nurten",
+      "score": "2-1",
+      "winner": "Muhammed (Mavi)"
+     },
+     {
+      "blue": "Tolgahan",
+      "dish": "Tavuklu sandal patates",
+      "note": "Tolgahan'ın patatesi kalın, lezzet nüfuz etmemiş; Burçin'in tavuk sote + salçalı su + kaşar başarılı.",
+      "red": "Burçin",
+      "score": "2-2",
+      "winner": "Burçin (Kırmızı)"
+     },
+     {
+      "blue": "Kübra",
+      "dish": "Erzurum patatesli lahana sarması (patates dolması)",
+      "note": "Kübra'nın sarmaları farklı boyda; Nilay'ınki eşit boyda, yanıklığı avantaj.",
+      "red": "Nilay",
+      "score": "2-3",
+      "winner": "Nilay (Kırmızı)"
+     },
+     {
+      "blue": "Şadi",
+      "dish": "Gatto di Patate (Napoli patates pastası/keki)",
+      "note": "Bahar'ın içinde ek malzeme fazla, patates baskın değil; Şadi'ninki kek gibi, yüksek.",
+      "red": "Bahar",
+      "score": "3-3",
+      "winner": "Şadi (Mavi)"
+     },
+     {
+      "blue": "Ayşe",
+      "dish": "Zwetschgenknödel (erikli Alman tatlısı)",
+      "note": "Ayşe'nin patates hamuru çiğ; Kırmızı'nın eriği ve hamuru güzel, panko karamelizasyonu eksik — yoksa 'gecenin yemeği' olurdu.",
+      "red": "Şükran (+ Bahar, Enes, Eyüp Can yardımı)",
+      "score": "3-4",
+      "winner": "Şükran (Kırmızı)"
+     }
+    ],
+    "duration": "45 dk",
+    "name": "Takım oyunu — Patatesli Yemekler",
+    "score": "Kırmızı 4 – 3 Mavi",
+    "winner": "Kırmızı Takım 4-3"
+   }
+  ],
+  "id": "2026-11-03",
+  "immunity": {
+   "dishes": [
+    {
+     "dish": "Karidesli dumpling — tahin sos (mirin, sirke, limon, lime), acı yağ, pekmezli turp turşusu",
+     "name": "Kübra Satılmış",
+     "note": "Dengeli, karides ve iç dolgu güzel. Şefler: son 4 haftada en fazla çıkış yapan kişi Kübra.",
+     "rank": "1."
+    },
+    {
+     "dish": "Kakao–kahve–pekmez mantolamalı kuzu + pekmezli–tahinli mantar dolma ve kıtır",
+     "name": "Muhammed Yahya Haliloğlu",
+     "note": "İlk 3'ten çıkarım — 1. Kübra, 3. Ayşe olduğuna göre kalan Muhammed.",
+     "rank": "2. (çıkarım)"
+    },
+    {
+     "dish": "Tadım menüsü çorbası — tahinli semolina hamur ravioli, pekmez–tereyağında karides, kestane–tahin–pekmez–patlıcan püresi, miso–tahinli sebze stok",
+     "name": "Ayşe Nur İnal",
+     "note": "Tahin hiç gelmiyor, pekmez tatlılığı geliyor; ravioli güzel, karides doğru pişmiş.",
+     "rank": "3."
+    },
+    {
+     "dish": "Katmer + pekmezli çikolatalı fondü, cevizli pekmezli yalancı kaymak (irmikli süt)",
+     "name": "Tolga Çakuş",
+     "note": "",
+     "rank": "—"
+    },
+    {
+     "dish": "Tahin bazlı krep — ceviz, hurma, pekmez iç; pekmez kreması; beyaz çikolata–tahin ve bitter çikolata–pekmez soslar; esmer şeker krokan",
+     "name": "Şadi Altınay",
+     "note": "",
+     "rank": "—"
+    },
+    {
+     "dish": "Tahin–pekmez sablé, pekmez–kahve ile ıslatılmış pandispanya, mascarpone kreması (mavi haşhaş, ceviz, tarçın), Saganaki peyniri çıtır, pekmez dondurması",
+     "name": "Armağan Kırant",
+     "note": "Pandispanya biraz daha ıslatılabilirdi.",
+     "rank": "—"
+    },
+    {
+     "dish": "Levrek, tahin vinegretli yedi kule marul (döküm tava), tahinli patates püresi, krema–tahin sos, pastırma tozu (surf and turf)",
+     "name": "Tolgahan Özden",
+     "note": "Pastırma tozu biraz fazla, burukluk veriyor.",
+     "rank": "—"
+    }
+   ],
+   "duration": "45 dk",
+   "name": "Bireysel dokunulmazlık — Mavi takım: Tahin ve Pekmezle Yaratıcı Tabak",
+   "winner": "Kübra Satılmış — 1. ('tahinin en iyi geldiği tabak')"
+  },
+  "notes": [
+   "Oylamada Şadi–Ayşe tartışması; Şadi oy pusulasını Ayşe'nin önünde masaya vurdu; Mehmet Şef ikisini de stüdyodan çıkardı."
+  ],
+  "source": "transkript",
+  "summary": "Patatesli yemekler, 45 dakika, 7 yemek. Bölüm başında önceki haftanın uskumru tartışması konuşuldu. Şefler duyurdu: gelecek haftadan itibaren yeni sistem — potaya toplam 4 kişi, iki ayaklı puanlama.",
   "teams": {
    "blue": [
     "Armağan",
@@ -3558,106 +3577,142 @@ const EPISODES = [
     "Enes"
    ]
   },
+  "title": "1. Takım Oyunu — Patatesli Yemekler",
+  "week": "13. Hafta",
+  "weekday": "Salı"
+ },
+ {
+  "captains": {
+   "blue": "Armağan Kırant",
+   "red": "Şükran Boyraz"
+  },
+  "date": "2 Kasım 2026",
   "games": [
    {
-    "name": "Kaptanlık oyunu — pide",
-    "duration": "45 dk",
-    "winner": "Armağan Kırant — 1. (Mavi kaptan, 2. kaptanlığı)",
     "detail": "Serbest pide türü. Her yarışmacı iki pide yaptı: biri bitmiş, biri fırına girmeye hazır; şefler ilkini tattı, en iyi ikiyi (Nurten ve Armağan) tekrar tattı.",
     "dishes": [
      {
       "dish": "Kıymalı kaşarlı pide (Musa Dağdeviren'in Türk mutfağı kitabından hamur tarifi; kıyma sulu, ince, çıtır kenarlar, kenarlarda kaşar)",
       "name": "Armağan Kırant",
-      "rank": "1.",
-      "note": "Kazanan — Mavi kaptan (2. kaptanlığı; ilki profiterol, 6. hafta)."
+      "note": "Kazanan — Mavi kaptan (2. kaptanlığı; ilki profiterol, 6. hafta).",
+      "rank": "1."
      },
      {
       "dish": "Bursa cantığı (kıyma, domates, biber, soğan suyu; hamur kepekle açıldı, buzlu su; dışı çıtır içi yumuşak, sulu; elle bütün yenir; Tatar kökenli)",
       "name": "Enes Vardar",
-      "rank": "2. (çıkarım)",
-      "note": "Şefler: 'son dönemin en iyi iki pidesi' (Enes ve Armağan). 2.'lik çıkarım — son ikiye Enes ve Armağan kaldı, Armağan kazandı."
+      "note": "Şefler: 'son dönemin en iyi iki pidesi' (Enes ve Armağan). 2.'lik çıkarım — son ikiye Enes ve Armağan kaldı, Armağan kazandı.",
+      "rank": "2. (çıkarım)"
      },
      {
       "dish": "Soslu pide (alt: soğan + domates + bol tereyağı; kavurma — antrikotu kendisi tereyağında haşladı — pastırma, sucuk, kaşar, yumurta sarısı)",
       "name": "Muhammed Yahya Haliloğlu",
-      "rank": "3.",
-      "note": "Biraz kuru olmasına rağmen işçilik, kenarlar ve üç pide de lezzetli."
+      "note": "Biraz kuru olmasına rağmen işçilik, kenarlar ve üç pide de lezzetli.",
+      "rank": "3."
      },
      {
       "dish": "Karışık 3 bölümlü pide (kuşbaşılı + kavurmalı kaşarlı + sucuklu yumurtalı)",
       "name": "Tolga Çakuş",
-      "rank": "4.",
-      "note": "Sucuklu-yumurtalı orta bölüm şefleri şaşırttı, üst malzeme fazla, biraz ıslak; hamuru çok iyi."
+      "note": "Sucuklu-yumurtalı orta bölüm şefleri şaşırttı, üst malzeme fazla, biraz ıslak; hamuru çok iyi.",
+      "rank": "4."
      },
      {
       "dish": "Sütlü peynirli ev pidesi (beyaz peynir + kaşar, süt, soğan, kapya biber, maydanoz, kuru nane; saçta yapılan çökelekli börek usulü)",
       "name": "Şükran Boyraz",
-      "rank": "5.",
-      "note": "Hiç protein yok — ilk 6'nın en ilginç pidesi; hamur biraz kalın/az pişmiş."
+      "note": "Hiç protein yok — ilk 6'nın en ilginç pidesi; hamur biraz kalın/az pişmiş.",
+      "rank": "5."
      },
      {
       "dish": "Develi cıvıklısı (kıyma, kapya biber, yeşil biber, domates, karabiber, pul biber, tuz)",
       "name": "Nurten Ocak Tamer",
-      "rank": "6.",
-      "note": "Kıyma cıvıklı için çok fazla (az, küçük kuşbaşı ve sulu olmalı); tabanı ince ve çıtır — övüldü."
+      "note": "Kıyma cıvıklı için çok fazla (az, küçük kuşbaşı ve sulu olmalı); tabanı ince ve çıtır — övüldü.",
+      "rank": "6."
      },
      {
       "dish": "Kavurmalı kaşarlı pide (kapya + yeşil biber, pul/karabiber)",
       "name": "Şadi Altınay",
-      "rank": "—",
-      "note": "Lezzetli ama biraz kuru."
+      "note": "Lezzetli ama biraz kuru.",
+      "rank": "—"
      },
      {
       "dish": "Kıymalı, kuşbaşılı, soğanlı, biberli, maydanozlu pide",
       "name": "Elif Nilay Özgen",
-      "rank": "—",
-      "note": "İçi çok iyi, hamur yumuşak; ama bir köşesini kesmiş."
+      "note": "İçi çok iyi, hamur yumuşak; ama bir köşesini kesmiş.",
+      "rank": "—"
      },
      {
       "dish": "Kuşbaşılı pide + karamelize soğan (antrikot, kaşar, yumurta sarısı, yeşil/kırmızı biber)",
       "name": "Tolgahan Özden",
-      "rank": "—",
-      "note": ""
+      "note": "",
+      "rank": "—"
      },
      {
       "dish": "Sade kuşbaşılı pide (domates, biber, hepsi çiğden)",
       "name": "Burçin Oğuz",
-      "rank": "—",
-      "note": ""
+      "note": "",
+      "rank": "—"
      },
      {
       "dish": "Kıymalı kaşarlı pide (sütlü mayalı hamur; kıyma kuru, altı iyi)",
       "name": "Kübra Satılmış",
-      "rank": "—",
-      "note": ""
+      "note": "",
+      "rank": "—"
      },
      {
       "dish": "Urfa pidesi (domates ve biber ayrı zırhta, domatesin suyu çektirilmiş, kenarlara bol kaşar, kalın hamur)",
       "name": "Eyüp Can Güneş",
-      "rank": "—",
-      "note": "Hamur kalın, biraz daha pişebilirdi, fazla beyaz."
+      "note": "Hamur kalın, biraz daha pişebilirdi, fazla beyaz.",
+      "rank": "—"
      },
      {
       "dish": "Kıymalı soğanlı pide, altında beyaz peynir + pastırma + yumurta (kendine üçüncü pide de yaptı)",
       "name": "Ayşe Nur İnal",
-      "rank": "—",
-      "note": "Pidesinde kusur yok, sadece ilk ikiden iyi değil."
+      "note": "Pidesinde kusur yok, sadece ilk ikiden iyi değil.",
+      "rank": "—"
      },
      {
       "dish": "Kıymalı kaşarlı pide (domates, soğan, biber, maydanoz, kaşar hafif çıtır)",
       "name": "Bahar Kaya",
-      "rank": "—",
-      "note": "Harcı güzel, hamur ince değil."
+      "note": "Harcı güzel, hamur ince değil.",
+      "rank": "—"
      }
-    ]
+    ],
+    "duration": "45 dk",
+    "name": "Kaptanlık oyunu — pide",
+    "winner": "Armağan Kırant — 1. (Mavi kaptan, 2. kaptanlığı)"
    }
   ],
+  "id": "2026-11-02",
   "notes": [
    "Takım seçimi: Armağan Şükran'ı Kırmızı kaptan seçti (sürpriz — genelde takım arkadaşı olarak seçerdi). Armağan'ın seçim sırası: 1. Muhammed, 2. Tolga, 3. Kübra, 4. Şadi, 5. Tolgahan, 6. Ayşe. Şükran'ın seçim sırası: 1. Burçin, 2. Nurten, 3. Eyüp Can, 4. Nilay, 5. Enes.",
    "Bahar Kaya: 13 haftadır potaya hiç girmedi — MasterChef rekoru (önceki rekor Onur, 11 hafta).",
    "Instagram takipçi sayıları (bölümde söylendi): Muhammed 114.000, Eyüp Can 50.500, Ayşe 41.000, Enes 35.500, Armağan 28.500, Bahar 26.600, Tolga 25.500, Nurten 18.000, Burçin 14.000, Kübra 14.000, Nilay 13.600, Şadi 13.000, Şükran 6.000, Tolgahan 5.500.",
    "Not: ASR bir yerde bu kaptanlığı '14. hafta' diye geçiriyor; hafta numaralandırmamız değişmedi (13. hafta, 2–8 Kasım)."
-  ]
+  ],
+  "source": "transkript",
+  "summary": "Pide, 45 dakika — her yarışmacı iki pide yaptı (biri bitmiş, biri fırına hazır). Kazanan Armağan Kırant, Mavi kaptan oldu; Şükran'ı Kırmızı kaptan seçti. Bahar Kaya 13 haftadır potaya hiç girmedi — MasterChef rekoru.",
+  "teams": {
+   "blue": [
+    "Armağan",
+    "Muhammed",
+    "Tolga",
+    "Kübra",
+    "Şadi",
+    "Tolgahan",
+    "Ayşe"
+   ],
+   "red": [
+    "Şükran",
+    "Bahar",
+    "Burçin",
+    "Nurten",
+    "Eyüp Can",
+    "Nilay",
+    "Enes"
+   ]
+  },
+  "title": "Kaptanlık — Pide",
+  "week": "13. Hafta",
+  "weekday": "Pazartesi"
  },
  {
   "candidates": [],
@@ -3985,160 +4040,130 @@ const EPISODES = [
   "weekday": "Çarşamba"
  },
  {
-  "id": "2026-10-27",
-  "date": "27 Ekim 2026",
-  "weekday": "Salı",
-  "week": "12. Hafta",
-  "title": "1. Takım Oyunu — Patlıcan Yemekleri",
-  "source": "transkript",
-  "summary": "Takım: patlıcan yemekleri, 9 düello, 45 dk — Mavi kazandı 6-3 (webdeki 'oy birliği' iddiası yanlış; transkript düello düello 6-3 veriyor). Bireysel: lavaş kebabı, 40 dk; kazanan Muhammed (final Nurten–Muhammed). 1. aday Nurten (Muhammed'in seçimi); 2. aday bölüm sonuna kadar açıklanmadı — transkript 2:23:08'de, konsey oylaması bitmeden sona eriyor.",
-  "games": [
-   {
-    "name": "Takım oyunu — patlıcan yemekleri, 9 düello",
-    "duration": "45 dk",
-    "winner": "Mavi Takım 6-3",
-    "score": "Mavi 6 – 3 Kırmızı",
-    "dishes": [
-     {
-      "dish": "Ajvar",
-      "blue": "Elif Nilay Özgen, Tolga Çakuş",
-      "red": "Armağan Kırant (ikinci Kırmızı aşçı adlandırılmıyor)",
-      "winner": "Kırmızı Takım",
-      "score": "Mavi 0-1"
-     },
-     {
-      "dish": "Köz patlıcan çorbası",
-      "blue": "Bahar Kaya",
-      "red": "Armağan Kırant",
-      "winner": "Mavi Takım",
-      "score": "Mavi 1-1"
-     },
-     {
-      "dish": "Nasu Dengaku",
-      "blue": "Bahar Kaya",
-      "red": "Tolgahan Özden",
-      "winner": "Kırmızı Takım",
-      "score": "Mavi 1-2"
-     },
-     {
-      "dish": "Patlıcanlı Bozcaada böreği",
-      "blue": "Tolga Çakuş",
-      "red": "Nurten Ocak Tamer",
-      "winner": "Mavi Takım",
-      "score": "Mavi 2-2"
-     },
-     {
-      "dish": "Şeyh Mualla",
-      "blue": "Burçin Oğuz",
-      "red": "Şükran Boyraz",
-      "winner": "Mavi Takım",
-      "score": "Mavi 3-2"
-     },
-     {
-      "dish": "Malatya Danilo kebabı",
-      "blue": "Eyüp Can Güneş",
-      "red": "Muhammed Yahya Haliloğlu",
-      "winner": "Kırmızı Takım",
-      "score": "Mavi 3-3"
-     },
-     {
-      "dish": "Hünkar Beğendi",
-      "blue": "Şadi Altınay",
-      "red": "Hasan Alp Karabacak",
-      "winner": "Mavi Takım",
-      "score": "Mavi 4-3"
-     },
-     {
-      "dish": "Patlıcanlı pilav",
-      "blue": "Kübra Satılmış",
-      "red": "Şükran Boyraz",
-      "winner": "Mavi Takım",
-      "score": "Mavi 5-3",
-      "note": "Mavi pilavda oyunu garantiledi."
-     },
-     {
-      "dish": "Patlıcan tatlısı",
-      "blue": "Ayşe Nur İnal",
-      "red": "Enes Vardar",
-      "winner": "Mavi Takım",
-      "score": "Mavi 6-3"
-     }
-    ]
-   }
-  ],
-  "immunity": {
-   "name": "Bireysel dokunulmazlık — lavaş kebabı",
-   "duration": "40 dk",
-   "winner": "Muhammed Yahya Haliloğlu (final Nurten–Muhammed)"
-  },
   "candidates": [
    "Nurten Ocak Tamer — 1. aday (Muhammed'in seçimi)",
    "2. aday bilinmiyor — transkript bölüm sonuna (2:23:08) kadar 2. adayı açıklamıyor; web 'Enes' diyor, doğrulanmadı"
-  ]
+  ],
+  "date": "27 Ekim 2026",
+  "games": [
+   {
+    "dishes": [
+     {
+      "blue": "Elif Nilay Özgen, Tolga Çakuş",
+      "dish": "Ajvar",
+      "red": "Armağan Kırant (ikinci Kırmızı aşçı adlandırılmıyor)",
+      "score": "Mavi 0-1",
+      "winner": "Kırmızı Takım"
+     },
+     {
+      "blue": "Bahar Kaya",
+      "dish": "Köz patlıcan çorbası",
+      "red": "Armağan Kırant",
+      "score": "Mavi 1-1",
+      "winner": "Mavi Takım"
+     },
+     {
+      "blue": "Bahar Kaya",
+      "dish": "Nasu Dengaku",
+      "red": "Tolgahan Özden",
+      "score": "Mavi 1-2",
+      "winner": "Kırmızı Takım"
+     },
+     {
+      "blue": "Tolga Çakuş",
+      "dish": "Patlıcanlı Bozcaada böreği",
+      "red": "Nurten Ocak Tamer",
+      "score": "Mavi 2-2",
+      "winner": "Mavi Takım"
+     },
+     {
+      "blue": "Burçin Oğuz",
+      "dish": "Şeyh Mualla",
+      "red": "Şükran Boyraz",
+      "score": "Mavi 3-2",
+      "winner": "Mavi Takım"
+     },
+     {
+      "blue": "Eyüp Can Güneş",
+      "dish": "Malatya Danilo kebabı",
+      "red": "Muhammed Yahya Haliloğlu",
+      "score": "Mavi 3-3",
+      "winner": "Kırmızı Takım"
+     },
+     {
+      "blue": "Şadi Altınay",
+      "dish": "Hünkar Beğendi",
+      "red": "Hasan Alp Karabacak",
+      "score": "Mavi 4-3",
+      "winner": "Mavi Takım"
+     },
+     {
+      "blue": "Kübra Satılmış",
+      "dish": "Patlıcanlı pilav",
+      "note": "Mavi pilavda oyunu garantiledi.",
+      "red": "Şükran Boyraz",
+      "score": "Mavi 5-3",
+      "winner": "Mavi Takım"
+     },
+     {
+      "blue": "Ayşe Nur İnal",
+      "dish": "Patlıcan tatlısı",
+      "red": "Enes Vardar",
+      "score": "Mavi 6-3",
+      "winner": "Mavi Takım"
+     }
+    ],
+    "duration": "45 dk",
+    "name": "Takım oyunu — patlıcan yemekleri, 9 düello",
+    "score": "Mavi 6 – 3 Kırmızı",
+    "winner": "Mavi Takım 6-3"
+   }
+  ],
+  "id": "2026-10-27",
+  "immunity": {
+   "duration": "40 dk",
+   "name": "Bireysel dokunulmazlık — lavaş kebabı",
+   "winner": "Muhammed Yahya Haliloğlu (final Nurten–Muhammed)"
+  },
+  "source": "transkript",
+  "summary": "Takım: patlıcan yemekleri, 9 düello, 45 dk — Mavi kazandı 6-3 (webdeki 'oy birliği' iddiası yanlış; transkript düello düello 6-3 veriyor). Bireysel: lavaş kebabı, 40 dk; kazanan Muhammed (final Nurten–Muhammed). 1. aday Nurten (Muhammed'in seçimi); 2. aday bölüm sonuna kadar açıklanmadı — transkript 2:23:08'de, konsey oylaması bitmeden sona eriyor.",
+  "title": "1. Takım Oyunu — Patlıcan Yemekleri",
+  "week": "12. Hafta",
+  "weekday": "Salı"
  },
  {
-  "id": "2026-10-26",
-  "date": "26 Ekim 2026",
-  "weekday": "Pazartesi",
-  "week": "12. Hafta",
-  "title": "Kaptanlık — Testi Kebabı",
-  "source": "transkript",
-  "summary": "Kübra testi kebabı (1 saat) ile Mavi kaptan oldu; Hasan Alp'i Kırmızı kaptan seçti. En başarılı 5 tabak: 1. Kübra, 3. Nurten, 4. Şadi, 5. Şükran (2. açıklanmadı).",
   "captains": {
    "blue": "Kübra Satılmış",
    "red": "Hasan Alp Karabacak"
   },
-  "teams": {
-   "blue": [
-    "Kübra",
-    "Ayşe",
-    "Tolga",
-    "Burçin",
-    "Eyüp Can",
-    "Nilay",
-    "Şadi",
-    "Bahar"
-   ],
-   "red": [
-    "Hasan Alp",
-    "Muhammed",
-    "Şükran",
-    "Nurten",
-    "Enes",
-    "Armağan",
-    "Tolgahan"
-   ]
-  },
+  "date": "26 Ekim 2026",
   "games": [
    {
-    "name": "Kaptanlık oyunu — testi kebabı",
-    "duration": "1 saat",
-    "winner": "Kübra Satılmış (Mavi kaptan)",
     "detail": "Herkes 2 adet testi kebabı yaptı; kazanan 1:42:17'de açıklandı. Hasan Alp Karabacak Kırmızı kaptan seçildi.",
     "dishes": [
      {
       "dish": "Testi kebabı",
       "name": "Kübra Satılmış",
-      "rank": "1.",
-      "note": "En başarılı tabak; Mavi kaptan oldu."
+      "note": "En başarılı tabak; Mavi kaptan oldu.",
+      "rank": "1."
      },
      {
       "dish": "Testi kebabı",
       "name": "Nurten Ocak Tamer",
-      "rank": "3.",
-      "note": "En başarılı 3. tabak."
+      "note": "En başarılı 3. tabak.",
+      "rank": "3."
      },
      {
       "dish": "Testi kebabı",
       "name": "Şadi Altınay",
-      "rank": "4.",
-      "note": "En başarılı 4. tabak."
+      "note": "En başarılı 4. tabak.",
+      "rank": "4."
      },
      {
       "dish": "Testi kebabı",
       "name": "Şükran Boyraz",
-      "rank": "5.",
-      "note": "En başarılı 5. tabak."
+      "note": "En başarılı 5. tabak.",
+      "rank": "5."
      },
      {
       "dish": "Testi kebabı",
@@ -4193,24 +4218,62 @@ const EPISODES = [
      {
       "dish": "Testi kebabı",
       "name": "Hasan Alp Karabacak",
-      "rank": "—",
-      "note": "Kırmızı kaptan seçildi."
+      "note": "Kırmızı kaptan seçildi.",
+      "rank": "—"
      }
-    ]
+    ],
+    "duration": "1 saat",
+    "name": "Kaptanlık oyunu — testi kebabı",
+    "winner": "Kübra Satılmış (Mavi kaptan)"
    }
   ],
+  "id": "2026-10-26",
   "notes": [
    "Takım listesi transkriptten doğrulandı; elele.com.tr'nin Kübra'yı atlayıp Bahar'ı Mavi'de gösteren listesi hatalı sayıldı."
-  ]
+  ],
+  "source": "transkript",
+  "summary": "Kübra testi kebabı (1 saat) ile Mavi kaptan oldu; Hasan Alp'i Kırmızı kaptan seçti. En başarılı 5 tabak: 1. Kübra, 3. Nurten, 4. Şadi, 5. Şükran (2. açıklanmadı).",
+  "teams": {
+   "blue": [
+    "Kübra",
+    "Ayşe",
+    "Tolga",
+    "Burçin",
+    "Eyüp Can",
+    "Nilay",
+    "Şadi",
+    "Bahar"
+   ],
+   "red": [
+    "Hasan Alp",
+    "Muhammed",
+    "Şükran",
+    "Nurten",
+    "Enes",
+    "Armağan",
+    "Tolgahan"
+   ]
+  },
+  "title": "Kaptanlık — Testi Kebabı",
+  "week": "12. Hafta",
+  "weekday": "Pazartesi"
  },
  {
-  "id": "2026-10-25",
   "date": "25 Ekim 2026",
-  "weekday": "Pazar",
-  "week": "11. Hafta",
-  "title": "Eleme — Emre Elendi",
-  "source": "transkript",
-  "summary": "Elenen: Emre İrkilmez (son ikiye Ayşe ile kaldı). Tur 1 (siyah sarımsak): kurtuluş sırası 1. Burçin, 2. Nilay, 3. Tolgahan, 4. Enes. Tur 2 (Crespelle): 1. Hasan Alp, 2. Eyüp Can, 3. Ayşe; Emre elendi.",
+  "eliminated": "Emre İrkilmez",
+  "games": [
+   {
+    "detail": "Kurtuluş sırası: 1. Burçin, 2. Nilay, 3. Tolgahan, 4. Enes.",
+    "name": "Eleme — 1. etap: siyah sarımsaklı özgün tabaklar",
+    "winner": "Burçin Oğuz, Elif Nilay Özgen, Tolgahan Özden, Enes Vardar kurtuldu"
+   },
+   {
+    "detail": "Kurtuluş sırası: 1. Hasan Alp, 2. Eyüp Can, 3. Ayşe; son iki Emre–Ayşe.",
+    "name": "Eleme — 2. etap: Crespelle (Danilo Şef imza tabağı)",
+    "winner": "Hasan Alp Karabacak, Eyüp Can Güneş, Ayşe Nur İnal kurtuldu"
+   }
+  ],
+  "id": "2026-10-25",
   "pot": [
    "Enes Vardar",
    "Emre İrkilmez",
@@ -4221,146 +4284,135 @@ const EPISODES = [
    "Tolgahan Özden",
    "Hasan Alp Karabacak"
   ],
-  "eliminated": "Emre İrkilmez",
-  "games": [
-   {
-    "name": "Eleme — 1. etap: siyah sarımsaklı özgün tabaklar",
-    "detail": "Kurtuluş sırası: 1. Burçin, 2. Nilay, 3. Tolgahan, 4. Enes.",
-    "winner": "Burçin Oğuz, Elif Nilay Özgen, Tolgahan Özden, Enes Vardar kurtuldu"
-   },
-   {
-    "name": "Eleme — 2. etap: Crespelle (Danilo Şef imza tabağı)",
-    "detail": "Kurtuluş sırası: 1. Hasan Alp, 2. Eyüp Can, 3. Ayşe; son iki Emre–Ayşe.",
-    "winner": "Hasan Alp Karabacak, Eyüp Can Güneş, Ayşe Nur İnal kurtuldu"
-   }
-  ]
+  "source": "transkript",
+  "summary": "Elenen: Emre İrkilmez (son ikiye Ayşe ile kaldı). Tur 1 (siyah sarımsak): kurtuluş sırası 1. Burçin, 2. Nilay, 3. Tolgahan, 4. Enes. Tur 2 (Crespelle): 1. Hasan Alp, 2. Eyüp Can, 3. Ayşe; Emre elendi.",
+  "title": "Eleme — Emre Elendi",
+  "week": "11. Hafta",
+  "weekday": "Pazar"
  },
  {
-  "id": "2026-10-24",
+  "candidates": [
+   "Tolgahan Özden — 7. aday (Nilay'ın seçimi)",
+   "Hasan Alp Karabacak — 8. aday (oylama 5-5; kaptan Enes Hasan Alp'i seçti)"
+  ],
   "date": "24 Ekim 2026",
-  "weekday": "Cumartesi",
-  "week": "11. Hafta",
-  "title": "4. (Son) Takım Oyunu — Ekşili Yemekler",
-  "source": "transkript",
-  "summary": "Takım: ekşili yemekler, 9 düello, 45 dk — Mavi kazandı 5-4 (hafta skoru Mavi 3-1). Bireysel: sıfır atık konsepti, gizli kutu; kazanan Nilay (final Nilay–Nurten). Konseyde Hasan Alp 8. aday oldu (oylama 5-5, kaptan Enes seçti). (23 Ekim'de bölüm yayınlanmadı.)",
   "games": [
    {
-    "name": "Takım oyunu — ekşili yemekler, 9 düello",
-    "duration": "45 dk",
-    "winner": "Mavi Takım 5-4",
-    "score": "Mavi 5 – 4 Kırmızı",
     "dishes": [
      {
-      "dish": "Ekşili kuru dolma",
       "blue": "Eyüp Can Güneş",
+      "dish": "Ekşili kuru dolma",
+      "note": "Eyüp Can 6 dakika geç başladı.",
       "red": "Nurten Ocak Tamer",
-      "winner": "Kırmızı Takım",
       "score": "Mavi 0-1",
-      "note": "Eyüp Can 6 dakika geç başladı."
+      "winner": "Kırmızı Takım"
      },
      {
-      "dish": "Canh Chua",
       "blue": "Bahar Kaya",
+      "dish": "Canh Chua",
       "red": "Hasan Alp Karabacak",
-      "winner": "Mavi Takım",
-      "score": "Mavi 1-1"
+      "score": "Mavi 1-1",
+      "winner": "Mavi Takım"
      },
      {
-      "dish": "Aloo Tikki",
       "blue": "Ayşe Nur İnal",
+      "dish": "Aloo Tikki",
+      "note": "Kırmızı aşçı ASR'da 'çattınila' diye geçiyor; 'Bravo Nilay' anonsundan Nilay olduğu anlaşıldı.",
       "red": "Elif Nilay Özgen",
-      "winner": "Kırmızı Takım",
       "score": "Mavi 1-2",
-      "note": "Kırmızı aşçı ASR'da 'çattınila' diye geçiyor; 'Bravo Nilay' anonsundan Nilay olduğu anlaşıldı."
+      "winner": "Kırmızı Takım"
      },
      {
-      "dish": "Palamut ekşilisi",
       "blue": "Muhammed Yahya Haliloğlu",
+      "dish": "Palamut ekşilisi",
+      "note": "Enes kaptan yaptı.",
       "red": "Enes Vardar",
-      "winner": "Mavi Takım",
       "score": "Mavi 2-2",
-      "note": "Enes kaptan yaptı."
+      "winner": "Mavi Takım"
      },
      {
-      "dish": "Sweet and Sour Chicken",
       "blue": "Tolga Çakuş",
+      "dish": "Sweet and Sour Chicken",
       "red": "Tolgahan Özden",
-      "winner": "Kırmızı Takım",
-      "score": "Mavi 2-3"
+      "score": "Mavi 2-3",
+      "winner": "Kırmızı Takım"
      },
      {
-      "dish": "Ekşili ayak sulusu",
       "blue": "Şükran Boyraz",
+      "dish": "Ekşili ayak sulusu",
       "red": "Burçin Oğuz",
-      "winner": "Mavi Takım",
-      "score": "Mavi 3-3"
+      "score": "Mavi 3-3",
+      "winner": "Mavi Takım"
      },
      {
-      "dish": "Ghormeh Sabzi",
       "blue": "Şadi Altınay, Bahar Kaya, Eyüp Can Güneş (birlikte)",
+      "dish": "Ghormeh Sabzi",
+      "note": "Mavi'de Şadi, Bahar ve Eyüp Can birlikte yaptı.",
       "red": "Armağan Kırant (diğer Kırmızı aşçı/ları adlandırılmıyor)",
-      "winner": "Mavi Takım",
       "score": "Mavi 4-3",
-      "note": "Mavi'de Şadi, Bahar ve Eyüp Can birlikte yaptı."
+      "winner": "Mavi Takım"
      },
      {
-      "dish": "İhsangazi Ekşili Pilavı",
       "blue": "Kübra Satılmış",
+      "dish": "İhsangazi Ekşili Pilavı",
+      "note": "Kübra'nın tabağı 'çok lezzetli, ekşiliği ve kıvamı yerinde'; Armağan'ınki 'kısır olmuş, pilav deme şansımız yok'. Bu puanla Mavi oyunu garantiledi.",
       "red": "Armağan Kırant",
-      "winner": "Mavi Takım",
       "score": "Mavi 5-3",
-      "note": "Kübra'nın tabağı 'çok lezzetli, ekşiliği ve kıvamı yerinde'; Armağan'ınki 'kısır olmuş, pilav deme şansımız yok'. Bu puanla Mavi oyunu garantiledi."
+      "winner": "Mavi Takım"
      },
      {
-      "dish": "Lemon Delicious Pudding",
       "blue": "Şadi Altınay",
+      "dish": "Lemon Delicious Pudding",
+      "note": "Oyun Mavi'nin olmasına rağmen tatlı düellosu oynandı; son puan Kırmızı'nın.",
       "red": "Emre İrkilmez",
-      "winner": "Kırmızı Takım",
       "score": "Mavi 5-4",
-      "note": "Oyun Mavi'nin olmasına rağmen tatlı düellosu oynandı; son puan Kırmızı'nın."
+      "winner": "Kırmızı Takım"
      }
-    ]
+    ],
+    "duration": "45 dk",
+    "name": "Takım oyunu — ekşili yemekler, 9 düello",
+    "score": "Mavi 5 – 4 Kırmızı",
+    "winner": "Mavi Takım 5-4"
    }
   ],
+  "id": "2026-10-24",
   "immunity": {
-   "name": "Bireysel dokunulmazlık — kutu oyunu (sıfır atık konsepti, gizli kutu)",
-   "winner": "Elif Nilay Özgen (final Nurten–Nilay)",
    "dishes": [
     {
      "dish": "Dumpling",
      "name": "Elif Nilay Özgen",
-     "rank": "1.",
-     "note": "Kazanan; Tolgahan'ı 7. aday olarak potaya gönderdi."
+     "note": "Kazanan; Tolgahan'ı 7. aday olarak potaya gönderdi.",
+     "rank": "1."
     },
     {
      "dish": "Kutu oyunu yaratıcı tabak",
      "name": "Nurten Ocak Tamer",
-     "rank": "2.",
-     "note": "Final Nilay–Nurten."
+     "note": "Final Nilay–Nurten.",
+     "rank": "2."
     },
     {
      "dish": "Hindi bonfile sarma",
      "name": "Emre İrkilmez",
-     "rank": "3.",
-     "note": "En başarılı 3. tabak."
+     "note": "En başarılı 3. tabak.",
+     "rank": "3."
     },
     {
      "dish": "Kutu oyunu yaratıcı tabak",
      "name": "Enes Vardar",
-     "rank": "4. (orta güven)",
-     "note": "4.'lük ASR'dan çıkarım — kesin değil."
+     "note": "4.'lük ASR'dan çıkarım — kesin değil.",
+     "rank": "4. (orta güven)"
     },
     {
      "dish": "Kutu oyunu yaratıcı tabak",
      "name": "Hasan Alp Karabacak",
-     "rank": "—",
-     "note": "Konseyde 8. aday oldu (oylama 5-5; kaptan Enes seçti)."
+     "note": "Konseyde 8. aday oldu (oylama 5-5; kaptan Enes seçti).",
+     "rank": "—"
     },
     {
      "dish": "Kutu oyunu yaratıcı tabak",
      "name": "Tolgahan Özden",
-     "rank": "—",
-     "note": "Nilay'ın seçimiyle 7. aday oldu."
+     "note": "Nilay'ın seçimiyle 7. aday oldu.",
+     "rank": "—"
     },
     {
      "dish": "Kutu oyunu yaratıcı tabak",
@@ -4370,15 +4422,13 @@ const EPISODES = [
     {
      "dish": "Kutu oyunu yaratıcı tabak",
      "name": "Armağan Kırant",
-     "rank": "—",
-     "note": "Konseyde Hasan Alp ile 5-5 berabere kaldı."
+     "note": "Konseyde Hasan Alp ile 5-5 berabere kaldı.",
+     "rank": "—"
     }
-   ]
+   ],
+   "name": "Bireysel dokunulmazlık — kutu oyunu (sıfır atık konsepti, gizli kutu)",
+   "winner": "Elif Nilay Özgen (final Nurten–Nilay)"
   },
-  "candidates": [
-   "Tolgahan Özden — 7. aday (Nilay'ın seçimi)",
-   "Hasan Alp Karabacak — 8. aday (oylama 5-5; kaptan Enes Hasan Alp'i seçti)"
-  ],
   "pot": [
    "Enes Vardar",
    "Emre İrkilmez",
@@ -4388,42 +4438,51 @@ const EPISODES = [
    "Burçin Oğuz",
    "Tolgahan Özden",
    "Hasan Alp Karabacak"
-  ]
+  ],
+  "source": "transkript",
+  "summary": "Takım: ekşili yemekler, 9 düello, 45 dk — Mavi kazandı 5-4 (hafta skoru Mavi 3-1). Bireysel: sıfır atık konsepti, gizli kutu; kazanan Nilay (final Nilay–Nurten). Konseyde Hasan Alp 8. aday oldu (oylama 5-5, kaptan Enes seçti). (23 Ekim'de bölüm yayınlanmadı.)",
+  "title": "4. (Son) Takım Oyunu — Ekşili Yemekler",
+  "week": "11. Hafta",
+  "weekday": "Cumartesi"
  },
  {
-  "id": "2026-10-22",
-  "date": "22 Ekim 2026",
-  "weekday": "Perşembe",
-  "week": "11. Hafta",
-  "title": "3. takım oyunu — Su böreği (Mavi, beraberlik bozmayla) + sufle (Enes)",
-  "source": "transkript",
-  "summary": "Su böreği düelloları (1 saat, 8 düello) 4-4 bitti; beraberlik bozma kalem böreği (15 dk, 6 adet) — Tolga Enes'i yendi, Mavi 3. oyunu kazandı (hafta 2-1). Bireysel çikolatalı sufle (25 dk): Enes kazandı (2. Armağan, 3. Burçin). Enes Nilay'ı, konsey beraberliği sonrası Burçin'i potaya gönderdi.",
+  "candidates": [
+   "Elif Nilay Özgen",
+   "Burçin Oğuz"
+  ],
   "captains": {
    "blue": "Şadi Altınay",
    "red": "Enes Vardar"
   },
-  "teams": {
-   "blue": [
-    "Şadi Altınay",
-    "Bahar Kaya",
-    "Muhammed Yahya Haliloğlu",
-    "Tolga Çakuş",
-    "Eyüp Can Güneş",
-    "Kübra Satılmış",
-    "Şükran Boyraz",
-    "Ayşe Nur İnal"
-   ],
-   "red": [
-    "Enes Vardar",
-    "Armağan Kırant",
-    "Nurten Ocak Tamer",
-    "Burçin Oğuz",
-    "Elif Nilay Özgen",
-    "Emre İrkilmez",
-    "Tolgahan Özden",
-    "Hasan Alp Karabacak"
-   ]
+  "date": "22 Ekim 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "8 düello, 1 saat; 4-4 beraberlik",
+    "name": "Su böreği (takım oyunu)",
+    "winner": "Beraberlik"
+   },
+   {
+    "detail": "15 dk, 6 adet; Tolga (Mavi) Enes'i (Kırmızı kaptan) yendi",
+    "name": "Kalem böreği (beraberlik bozma)",
+    "winner": "Tolga Çakuş"
+   },
+   {
+    "detail": "25 dk; 1. Enes, 2. Armağan, 3. Burçin",
+    "name": "Çikolatalı sufle (bireysel)",
+    "winner": "Enes Vardar"
+   }
+  ],
+  "id": "2026-10-22",
+  "immunity": {
+   "detail": "25 dk; 1. oldu (zaten 1. adaydı, potada kalıyor)",
+   "name": "Çikolatalı sufle",
+   "winner": "Enes Vardar"
   },
+  "notes": [
+   "Konsey Burçin–Tolgahan 5-5 berabere kaldı; kaptan Enes Burçin'i seçti.",
+   "Enes'in oyları: Nurten + Burçin; diğer oy dağılımı net değil (orta güven)."
+  ],
   "pot": [
    "Enes Vardar",
    "Emre İrkilmez",
@@ -4432,50 +4491,8 @@ const EPISODES = [
    "Elif Nilay Özgen",
    "Burçin Oğuz"
   ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Su böreği (takım oyunu)",
-    "detail": "8 düello, 1 saat; 4-4 beraberlik",
-    "winner": "Beraberlik"
-   },
-   {
-    "name": "Kalem böreği (beraberlik bozma)",
-    "detail": "15 dk, 6 adet; Tolga (Mavi) Enes'i (Kırmızı kaptan) yendi",
-    "winner": "Tolga Çakuş"
-   },
-   {
-    "name": "Çikolatalı sufle (bireysel)",
-    "detail": "25 dk; 1. Enes, 2. Armağan, 3. Burçin",
-    "winner": "Enes Vardar"
-   }
-  ],
-  "immunity": {
-   "name": "Çikolatalı sufle",
-   "winner": "Enes Vardar",
-   "detail": "25 dk; 1. oldu (zaten 1. adaydı, potada kalıyor)"
-  },
-  "candidates": [
-   "Elif Nilay Özgen",
-   "Burçin Oğuz"
-  ],
-  "notes": [
-   "Konsey Burçin–Tolgahan 5-5 berabere kaldı; kaptan Enes Burçin'i seçti.",
-   "Enes'in oyları: Nurten + Burçin; diğer oy dağılımı net değil (orta güven)."
-  ]
- },
- {
-  "id": "2026-10-21",
-  "date": "21 Ekim 2026",
-  "weekday": "Çarşamba",
-  "week": "11. Hafta",
-  "title": "2. takım oyunu — Misafir jürisi (Kırmızı 15-6) + miso (Bahar)",
   "source": "transkript",
-  "summary": "Misafir jürisi oyunu (45 dk): konuklar Demet Akalın, Şafak Sezer ve Naim Süleymanoğlu filmi şarkısının yorumcusu; ham toplam Mavi 6, Kırmızı 15 — Kırmızı kazandı. Bireysel miso yaratıcılık (45 dk): Bahar kazandı (2. Ayşe, 3. Tolga, 4. Kübra). Bahar Ayşe'yi, konsey beraberliği sonrası kaptan Şadi Eyüp Can'ı potaya gönderdi.",
-  "captains": {
-   "blue": "Şadi Altınay",
-   "red": "Enes Vardar"
-  },
+  "summary": "Su böreği düelloları (1 saat, 8 düello) 4-4 bitti; beraberlik bozma kalem böreği (15 dk, 6 adet) — Tolga Enes'i yendi, Mavi 3. oyunu kazandı (hafta 2-1). Bireysel çikolatalı sufle (25 dk): Enes kazandı (2. Armağan, 3. Burçin). Enes Nilay'ı, konsey beraberliği sonrası Burçin'i potaya gönderdi.",
   "teams": {
    "blue": [
     "Şadi Altınay",
@@ -4498,52 +4515,52 @@ const EPISODES = [
     "Hasan Alp Karabacak"
    ]
   },
+  "title": "3. takım oyunu — Su böreği (Mavi, beraberlik bozmayla) + sufle (Enes)",
+  "week": "11. Hafta",
+  "weekday": "Perşembe"
+ },
+ {
+  "candidates": [
+   "Ayşe Nur İnal",
+   "Eyüp Can Güneş"
+  ],
+  "captains": {
+   "blue": "Şadi Altınay",
+   "red": "Enes Vardar"
+  },
+  "date": "21 Ekim 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "45 dk; 7 yemek; konuk oyları ham toplam Mavi 6, Kırmızı 15",
+    "name": "Misafir jürisi (takım oyunu)",
+    "winner": "Kırmızı takım"
+   },
+   {
+    "detail": "45 dk; shiro/beyaz miso + koyu/fermente miso; 1. Bahar, 2. Ayşe, 3. Tolga, 4. Kübra",
+    "name": "Miso yaratıcılık (bireysel)",
+    "winner": "Bahar Kaya"
+   }
+  ],
+  "id": "2026-10-21",
+  "immunity": {
+   "detail": "Levrek, porcini mantar püresi, miso glaze, patates sufle",
+   "name": "Miso yaratıcılık",
+   "winner": "Bahar Kaya"
+  },
+  "notes": [
+   "Üçüncü konuğun adı transkriptte yakalanamadı.",
+   "Sarma sayısında 1 puanlık kaydırma şüphesi var (Mavi 4 sarma servis etti); kazanan değişmiyor, düzeltilmiş skor muhtemelen 14-7 (orta güven).",
+   "Konsey: Eyüp Can 5, Muhammed 5, Şükran 3, Kübra 2, Tolgahan 1 (=16)."
+  ],
   "pot": [
    "Enes Vardar",
    "Emre İrkilmez",
    "Ayşe Nur İnal",
    "Eyüp Can Güneş"
   ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Misafir jürisi (takım oyunu)",
-    "detail": "45 dk; 7 yemek; konuk oyları ham toplam Mavi 6, Kırmızı 15",
-    "winner": "Kırmızı takım"
-   },
-   {
-    "name": "Miso yaratıcılık (bireysel)",
-    "detail": "45 dk; shiro/beyaz miso + koyu/fermente miso; 1. Bahar, 2. Ayşe, 3. Tolga, 4. Kübra",
-    "winner": "Bahar Kaya"
-   }
-  ],
-  "immunity": {
-   "name": "Miso yaratıcılık",
-   "winner": "Bahar Kaya",
-   "detail": "Levrek, porcini mantar püresi, miso glaze, patates sufle"
-  },
-  "candidates": [
-   "Ayşe Nur İnal",
-   "Eyüp Can Güneş"
-  ],
-  "notes": [
-   "Üçüncü konuğun adı transkriptte yakalanamadı.",
-   "Sarma sayısında 1 puanlık kaydırma şüphesi var (Mavi 4 sarma servis etti); kazanan değişmiyor, düzeltilmiş skor muhtemelen 14-7 (orta güven).",
-   "Konsey: Eyüp Can 5, Muhammed 5, Şükran 3, Kübra 2, Tolgahan 1 (=16)."
-  ]
- },
- {
-  "id": "2026-10-20",
-  "date": "20 Ekim 2026",
-  "weekday": "Salı",
-  "week": "11. Hafta",
-  "title": "1. takım oyunu — Güveçler (Mavi 6-3) + Leveniye (Burçin)",
   "source": "transkript",
-  "summary": "Güveçler takım oyunu (1 saat, 9 düello) — Mavi 6-3 kazandı; gecenin yemeği Tolga'nın yaprak sarma güveci. Bireysel Leveniye çorbası (45 dk): Burçin 3. dokunulmazlığını kazandı (2. Tolgahan, 3. Nurten, 4. Nilay). Burçin Enes'i kendi isteğiyle, konsey Emre'yi potaya gönderdi.",
-  "captains": {
-   "blue": "Şadi Altınay",
-   "red": "Enes Vardar"
-  },
+  "summary": "Misafir jürisi oyunu (45 dk): konuklar Demet Akalın, Şafak Sezer ve Naim Süleymanoğlu filmi şarkısının yorumcusu; ham toplam Mavi 6, Kırmızı 15 — Kırmızı kazandı. Bireysel miso yaratıcılık (45 dk): Bahar kazandı (2. Ayşe, 3. Tolga, 4. Kübra). Bahar Ayşe'yi, konsey beraberliği sonrası kaptan Şadi Eyüp Can'ı potaya gönderdi.",
   "teams": {
    "blue": [
     "Şadi Altınay",
@@ -4566,50 +4583,100 @@ const EPISODES = [
     "Hasan Alp Karabacak"
    ]
   },
-  "pot": [
-   "Enes Vardar",
-   "Emre İrkilmez"
-  ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Güveçler (takım oyunu)",
-    "detail": "9 düello, 1 saat; Mavi 6-3; gecenin yemeği Tolga'nın yaprak sarması",
-    "winner": "Mavi takım"
-   },
-   {
-    "name": "Leveniye çorbası (bireysel)",
-    "detail": "45 dk; 1. Burçin, 2. Tolgahan, 3. Nurten, 4. Nilay",
-    "winner": "Burçin Oğuz"
-   }
-  ],
-  "immunity": {
-   "name": "Leveniye çorbası",
-   "winner": "Burçin Oğuz",
-   "detail": "Pirinçli köfte, yumurta+yoğurt terbiye, tereyağlı karabiberli sos; 3. dokunulmazlık"
-  },
+  "title": "2. takım oyunu — Misafir jürisi (Kırmızı 15-6) + miso (Bahar)",
+  "week": "11. Hafta",
+  "weekday": "Çarşamba"
+ },
+ {
   "candidates": [
    "Enes Vardar",
    "Emre İrkilmez"
   ],
-  "notes": [
-   "D8 Chicken Handi kazananı skor aritmetiğinden çıkarıldı (Hasan Alp, orta güven); eleştiri sırası ASR'de belirsiz.",
-   "Konsey sayıları eksik açıklandı (Emre 5, Nurten 2, Nilay 2, Armağan 1; toplam beklenen 14'ten az).",
-   "Emre'nin '6 oy aldım' iddiası açıklanan 5 oyla çelişiyor."
-  ]
- },
- {
-  "id": "2026-10-19",
-  "date": "19 Ekim 2026",
-  "weekday": "Pazartesi",
-  "week": "11. Hafta",
-  "title": "Kaptanlık — Tiramisu (Şadi kazandı)",
-  "source": "transkript",
-  "summary": "Tiramisu kaptanlık oyunu (Danilo Şef, 45 dk, 2 adet). Kazanan Şadi Altınay Mavi kaptan oldu; Enes Vardar'ı Kırmızı kaptan seçti. Sıralama: 1. Şadi, 2. Bahar, 3. Kübra, 4. Tolga, 5. Nurten, 6. Burçin, 7. Eyüp Can.",
   "captains": {
    "blue": "Şadi Altınay",
    "red": "Enes Vardar"
   },
+  "date": "20 Ekim 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 düello, 1 saat; Mavi 6-3; gecenin yemeği Tolga'nın yaprak sarması",
+    "name": "Güveçler (takım oyunu)",
+    "winner": "Mavi takım"
+   },
+   {
+    "detail": "45 dk; 1. Burçin, 2. Tolgahan, 3. Nurten, 4. Nilay",
+    "name": "Leveniye çorbası (bireysel)",
+    "winner": "Burçin Oğuz"
+   }
+  ],
+  "id": "2026-10-20",
+  "immunity": {
+   "detail": "Pirinçli köfte, yumurta+yoğurt terbiye, tereyağlı karabiberli sos; 3. dokunulmazlık",
+   "name": "Leveniye çorbası",
+   "winner": "Burçin Oğuz"
+  },
+  "notes": [
+   "D8 Chicken Handi kazananı skor aritmetiğinden çıkarıldı (Hasan Alp, orta güven); eleştiri sırası ASR'de belirsiz.",
+   "Konsey sayıları eksik açıklandı (Emre 5, Nurten 2, Nilay 2, Armağan 1; toplam beklenen 14'ten az).",
+   "Emre'nin '6 oy aldım' iddiası açıklanan 5 oyla çelişiyor."
+  ],
+  "pot": [
+   "Enes Vardar",
+   "Emre İrkilmez"
+  ],
+  "source": "transkript",
+  "summary": "Güveçler takım oyunu (1 saat, 9 düello) — Mavi 6-3 kazandı; gecenin yemeği Tolga'nın yaprak sarma güveci. Bireysel Leveniye çorbası (45 dk): Burçin 3. dokunulmazlığını kazandı (2. Tolgahan, 3. Nurten, 4. Nilay). Burçin Enes'i kendi isteğiyle, konsey Emre'yi potaya gönderdi.",
+  "teams": {
+   "blue": [
+    "Şadi Altınay",
+    "Bahar Kaya",
+    "Muhammed Yahya Haliloğlu",
+    "Tolga Çakuş",
+    "Eyüp Can Güneş",
+    "Kübra Satılmış",
+    "Şükran Boyraz",
+    "Ayşe Nur İnal"
+   ],
+   "red": [
+    "Enes Vardar",
+    "Armağan Kırant",
+    "Nurten Ocak Tamer",
+    "Burçin Oğuz",
+    "Elif Nilay Özgen",
+    "Emre İrkilmez",
+    "Tolgahan Özden",
+    "Hasan Alp Karabacak"
+   ]
+  },
+  "title": "1. takım oyunu — Güveçler (Mavi 6-3) + Leveniye (Burçin)",
+  "week": "11. Hafta",
+  "weekday": "Salı"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Şadi Altınay",
+   "red": "Enes Vardar"
+  },
+  "date": "19 Ekim 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "45 dk, 2 adet; Danilo Şef",
+    "name": "Tiramisu (kaptanlık)",
+    "winner": "Şadi Altınay"
+   }
+  ],
+  "id": "2026-10-19",
+  "immunity": null,
+  "notes": [
+   "Kaptan seçim sırası ASR'de kısmen bozuk; son seçimde Şadi Ayşe'yi aldı, Hasan Alp Kırmızı'ya kaldı (orta güven).",
+   "11. hafta potası henüz oluşmadı."
+  ],
+  "pot": [],
+  "source": "transkript",
+  "summary": "Tiramisu kaptanlık oyunu (Danilo Şef, 45 dk, 2 adet). Kazanan Şadi Altınay Mavi kaptan oldu; Enes Vardar'ı Kırmızı kaptan seçti. Sıralama: 1. Şadi, 2. Bahar, 3. Kübra, 4. Tolga, 5. Nurten, 6. Burçin, 7. Eyüp Can.",
   "teams": {
    "blue": [
     "Şadi Altınay",
@@ -4632,99 +4699,48 @@ const EPISODES = [
     "Tolgahan Özden"
    ]
   },
-  "pot": [],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Tiramisu (kaptanlık)",
-    "detail": "45 dk, 2 adet; Danilo Şef",
-    "winner": "Şadi Altınay"
-   }
-  ],
-  "notes": [
-   "Kaptan seçim sırası ASR'de kısmen bozuk; son seçimde Şadi Ayşe'yi aldı, Hasan Alp Kırmızı'ya kaldı (orta güven).",
-   "11. hafta potası henüz oluşmadı."
-  ],
-  "immunity": null,
-  "candidates": []
+  "title": "Kaptanlık — Tiramisu (Şadi kazandı)",
+  "week": "11. Hafta",
+  "weekday": "Pazartesi"
  },
  {
-  "id": "2026-10-18",
-  "date": "18 Ekim 2026",
-  "weekday": "Pazar",
-  "week": "10. Hafta",
-  "title": "Eleme — Şiringül veda etti",
-  "source": "transkript",
-  "summary": "Eleme gecesi. Tur 1 pırasa yaratıcılık (45 dk): Tolga, Burçin, Şükran, Enes kurtuldu. Tur 2 Mehmet Şef Uskumru Tarator (45 dk): Hasan Alp ve Tolgahan kurtuldu; finalde Nurten kaldı, Şiringül Kaya elendi (patates kırık + ikra eksik).",
+  "candidates": [],
   "captains": {
    "blue": "Muhammed Yahya Haliloğlu",
    "red": "Kübra Satılmış"
   },
-  "teams": {
-   "blue": [
-    "Muhammed Yahya Haliloğlu",
-    "Armağan Kırant",
-    "Şükran Boyraz",
-    "Elif Nilay Özgen",
-    "Eyüp Can Güneş",
-    "Enes Vardar",
-    "Şiringül Kaya",
-    "Hasan Alp Karabacak",
-    "Şadi Altınay"
-   ],
-   "red": [
-    "Kübra Satılmış",
-    "Bahar Kaya",
-    "Nurten Ocak Tamer",
-    "Tolga Çakuş",
-    "Burçin Oğuz",
-    "Emre İrkilmez",
-    "Tolgahan Özden",
-    "Ayşe Nur İnal"
-   ]
-  },
-  "pot": [
-   "Şiringül Kaya",
-   "Hasan Alp Karabacak",
-   "Burçin Oğuz",
-   "Nurten Ocak Tamer",
-   "Tolga Çakuş",
-   "Tolgahan Özden",
-   "Şükran Boyraz",
-   "Enes Vardar"
-  ],
+  "date": "18 Ekim 2026",
   "eliminated": "Şiringül Kaya",
   "games": [
    {
-    "name": "Pırasa yaratıcılık (Tur 1)",
     "detail": "45 dk; kurtuluş sırası: Tolga, Burçin, Şükran, Enes",
+    "name": "Pırasa yaratıcılık (Tur 1)",
     "winner": "Tolga Çakuş"
    },
    {
-    "name": "Uskumru Tarator (Tur 2, Mehmet Şef)",
     "detail": "45 dk; puanlama: patates 3, balık taratür 2, düz taratür 1, kuzu kulağı jel 2, elma turşusu 1, görsel 1; sıra: Hasan Alp, Tolgahan, Nurten, Şiringül",
+    "name": "Uskumru Tarator (Tur 2, Mehmet Şef)",
     "winner": "Hasan Alp Karabacak"
    }
   ],
-  "candidates": [],
+  "id": "2026-10-18",
+  "immunity": null,
   "notes": [
    "Şiringül 11. elenen (ondan önce 10 kişi gitmişti).",
    "Nurten babası için oynadı (babası hastanede)."
   ],
-  "immunity": null
- },
- {
-  "id": "2026-10-17",
-  "date": "17 Ekim 2026",
-  "weekday": "Cumartesi",
-  "week": "10. Hafta",
-  "title": "4. (son) takım oyunu — Doğu Anadolu (Kırmızı 5-4) + sıfır atık (Muhammed)",
+  "pot": [
+   "Şiringül Kaya",
+   "Hasan Alp Karabacak",
+   "Burçin Oğuz",
+   "Nurten Ocak Tamer",
+   "Tolga Çakuş",
+   "Tolgahan Özden",
+   "Şükran Boyraz",
+   "Enes Vardar"
+  ],
   "source": "transkript",
-  "summary": "Doğu Anadolu takım oyunu (9 düello) — Kırmızı 5-4 kazandı; gecenin yemeği Emre'nin Gasefe'si; hafta 2-2 berabere bitti. Bireysel sıfır atık (30 dk): Muhammed 6. dokunulmazlığını kazandı (ilk 3: Nilay, Armağan, Muhammed). Muhammed Şükran'ı, konsey beraberliği sonrası Enes'i potaya gönderdi.",
-  "captains": {
-   "blue": "Muhammed Yahya Haliloğlu",
-   "red": "Kübra Satılmış"
-  },
+  "summary": "Eleme gecesi. Tur 1 pırasa yaratıcılık (45 dk): Tolga, Burçin, Şükran, Enes kurtuldu. Tur 2 Mehmet Şef Uskumru Tarator (45 dk): Hasan Alp ve Tolgahan kurtuldu; finalde Nurten kaldı, Şiringül Kaya elendi (patates kırık + ikra eksik).",
   "teams": {
    "blue": [
     "Muhammed Yahya Haliloğlu",
@@ -4748,57 +4764,57 @@ const EPISODES = [
     "Ayşe Nur İnal"
    ]
   },
-  "pot": [
-   "Şiringül Kaya",
-   "Hasan Alp Karabacak",
-   "Burçin Oğuz",
-   "Nurten Ocak Tamer",
-   "Tolga Çakuş",
-   "Tolgahan Özden",
-   "Şükran Boyraz",
-   "Enes Vardar"
-  ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Doğu Anadolu yemekleri (takım oyunu)",
-    "detail": "9 düello; Kırmızı 5-4; gecenin yemeği Emre'nin Gasefe'si",
-    "winner": "Kırmızı takım"
-   },
-   {
-    "name": "Sıfır atık — yaratıcı tabak (bireysel)",
-    "detail": "30 dk; tavuk kanat, kuru kayısı, üzüm sirkesi, bulgur, mercimek, ayva, lime, akçaağaç şurubu, kapya, kimyon, Emmental, ilikli kemik; ilk 3: Nilay, Armağan, Muhammed",
-    "winner": "Muhammed Yahya Haliloğlu"
-   }
-  ],
-  "immunity": {
-   "name": "Sıfır atık yaratıcılık",
-   "winner": "Muhammed Yahya Haliloğlu",
-   "detail": "Kemiksiz çıtır kanat ve Mardin pilavı; 6. dokunulmazlık"
-  },
+  "title": "Eleme — Şiringül veda etti",
+  "week": "10. Hafta",
+  "weekday": "Pazar"
+ },
+ {
   "candidates": [
    "Şükran Boyraz",
    "Enes Vardar"
   ],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Kübra Satılmış"
+  },
+  "date": "17 Ekim 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 düello; Kırmızı 5-4; gecenin yemeği Emre'nin Gasefe'si",
+    "name": "Doğu Anadolu yemekleri (takım oyunu)",
+    "winner": "Kırmızı takım"
+   },
+   {
+    "detail": "30 dk; tavuk kanat, kuru kayısı, üzüm sirkesi, bulgur, mercimek, ayva, lime, akçaağaç şurubu, kapya, kimyon, Emmental, ilikli kemik; ilk 3: Nilay, Armağan, Muhammed",
+    "name": "Sıfır atık — yaratıcı tabak (bireysel)",
+    "winner": "Muhammed Yahya Haliloğlu"
+   }
+  ],
+  "id": "2026-10-17",
+  "immunity": {
+   "detail": "Kemiksiz çıtır kanat ve Mardin pilavı; 6. dokunulmazlık",
+   "name": "Sıfır atık yaratıcılık",
+   "winner": "Muhammed Yahya Haliloğlu"
+  },
   "notes": [
    "Takım oyununun süresi transkriptte geçmiyor.",
    "Konsey: Enes 6, Şadi 6, Eyüp Can 2, Armağan 1, Nilay 1 (=16); kaptan Muhammed beraberliği bozup Enes'i seçti.",
    "Nilay'ın sıfır atık yemeği transkriptte anlatılmıyor; Hasan Alp potada olduğu için yarışma dışı (denemeye indi).",
    "Nurten babası rahatsız olduğu için bireyselde yoktu (hastanede)."
-  ]
- },
- {
-  "id": "2026-10-16",
-  "date": "16 Ekim 2026",
-  "weekday": "Cuma",
-  "week": "10. Hafta",
-  "title": "3. takım oyunu — Meyveli tatlılar (Mavi 5-4) + banduma (Ayşe)",
+  ],
+  "pot": [
+   "Şiringül Kaya",
+   "Hasan Alp Karabacak",
+   "Burçin Oğuz",
+   "Nurten Ocak Tamer",
+   "Tolga Çakuş",
+   "Tolgahan Özden",
+   "Şükran Boyraz",
+   "Enes Vardar"
+  ],
   "source": "transkript",
-  "summary": "Meyveli tatlılar takım oyunu (1 saat, 9 düello) — Mavi 5-4 kazandı; gecenin tatlısı Armağan'ın Lemon Meringue Pie'ı. Bireysel banduma (45 dk, Mehmet Şef): Ayşe 2. dokunulmazlığını kazandı (2. Tolga, 3. Kübra). Ayşe Tolga'yı, konsey beraberliği sonrası kaptan Kübra Tolgahan'ı potaya gönderdi.",
-  "captains": {
-   "blue": "Muhammed Yahya Haliloğlu",
-   "red": "Kübra Satılmış"
-  },
+  "summary": "Doğu Anadolu takım oyunu (9 düello) — Kırmızı 5-4 kazandı; gecenin yemeği Emre'nin Gasefe'si; hafta 2-2 berabere bitti. Bireysel sıfır atık (30 dk): Muhammed 6. dokunulmazlığını kazandı (ilk 3: Nilay, Armağan, Muhammed). Muhammed Şükran'ı, konsey beraberliği sonrası Enes'i potaya gönderdi.",
   "teams": {
    "blue": [
     "Muhammed Yahya Haliloğlu",
@@ -4822,55 +4838,55 @@ const EPISODES = [
     "Ayşe Nur İnal"
    ]
   },
-  "pot": [
-   "Şiringül Kaya",
-   "Hasan Alp Karabacak",
-   "Burçin Oğuz",
-   "Nurten Ocak Tamer",
-   "Tolga Çakuş",
-   "Tolgahan Özden"
-  ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Meyveli tatlılar (takım oyunu)",
-    "detail": "9 düello, 1 saat; Mavi 5-4; gecenin tatlısı Armağan'ın Lemon Meringue Pie'ı",
-    "winner": "Mavi takım"
-   },
-   {
-    "name": "Banduma (bireysel)",
-    "detail": "45 dk; Batı Karadeniz (Kastamonu); hindi but, ince yufka, cevizli tereyağı; 1. Ayşe, 2. Tolga, 3. Kübra",
-    "winner": "Ayşe Nur İnal"
-   }
-  ],
-  "immunity": {
-   "name": "Banduma",
-   "winner": "Ayşe Nur İnal",
-   "detail": "En doğru pişen yufka, hindi yumuşak, su ve ceviz oranı doğru; 2. dokunulmazlık"
-  },
+  "title": "4. (son) takım oyunu — Doğu Anadolu (Kırmızı 5-4) + sıfır atık (Muhammed)",
+  "week": "10. Hafta",
+  "weekday": "Cumartesi"
+ },
+ {
   "candidates": [
    "Tolga Çakuş",
    "Tolgahan Özden"
   ],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Kübra Satılmış"
+  },
+  "date": "16 Ekim 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 düello, 1 saat; Mavi 5-4; gecenin tatlısı Armağan'ın Lemon Meringue Pie'ı",
+    "name": "Meyveli tatlılar (takım oyunu)",
+    "winner": "Mavi takım"
+   },
+   {
+    "detail": "45 dk; Batı Karadeniz (Kastamonu); hindi but, ince yufka, cevizli tereyağı; 1. Ayşe, 2. Tolga, 3. Kübra",
+    "name": "Banduma (bireysel)",
+    "winner": "Ayşe Nur İnal"
+   }
+  ],
+  "id": "2026-10-16",
+  "immunity": {
+   "detail": "En doğru pişen yufka, hindi yumuşak, su ve ceviz oranı doğru; 2. dokunulmazlık",
+   "name": "Banduma",
+   "winner": "Ayşe Nur İnal"
+  },
   "notes": [
    "Konsey: Kübra 5, Tolgahan 5, Bahar 2, Emre 2 (=14); kaptan Kübra beraberliği bozup Tolgahan'ı seçti.",
    "Pudra şekeri ekip hatası: sadece Mavi tarafa verildi, Kırmızı'ya verilmedi; şefler Kırmızı'ya verip yeniden tattı, karar değişmedi.",
    "Nurten'in banduma sunumu transkriptte yok; Emre ve Tolgahan'ın sunumları atfedilemedi (sadece eleştirileri var).",
    "LISTE_WEB'deki 'Mavi kazandı (2-1)' ifadesi 3 düello sonrası ara skordu; final Mavi 5-4."
-  ]
- },
- {
-  "id": "2026-10-15",
-  "date": "15 Ekim 2026",
-  "weekday": "Perşembe",
-  "week": "10. Hafta",
-  "title": "2. takım oyunu — İspanyol yemekleri (Mavi 7-2)",
+  ],
+  "pot": [
+   "Şiringül Kaya",
+   "Hasan Alp Karabacak",
+   "Burçin Oğuz",
+   "Nurten Ocak Tamer",
+   "Tolga Çakuş",
+   "Tolgahan Özden"
+  ],
   "source": "transkript",
-  "summary": "İspanyol yemekleri düelloları (9 düello, 45 dk): Mavi 7-2 kazandı (D6'da 5-1 ile garantilendi). Dokunulmazlık nohut yaratıcılığı Tolga kazandı; 3. aday Burçin (Tolga'nın seçimi), konseyde Kübra–Nurten 5-5 berabere kaldı, kaptan Kübra Nurten'i seçerek 4. aday yaptı.",
-  "captains": {
-   "blue": "Muhammed Yahya Haliloğlu",
-   "red": "Kübra Satılmış"
-  },
+  "summary": "Meyveli tatlılar takım oyunu (1 saat, 9 düello) — Mavi 5-4 kazandı; gecenin tatlısı Armağan'ın Lemon Meringue Pie'ı. Bireysel banduma (45 dk, Mehmet Şef): Ayşe 2. dokunulmazlığını kazandı (2. Tolga, 3. Kübra). Ayşe Tolga'yı, konsey beraberliği sonrası kaptan Kübra Tolgahan'ı potaya gönderdi.",
   "teams": {
    "blue": [
     "Muhammed Yahya Haliloğlu",
@@ -4894,46 +4910,46 @@ const EPISODES = [
     "Ayşe Nur İnal"
    ]
   },
+  "title": "3. takım oyunu — Meyveli tatlılar (Mavi 5-4) + banduma (Ayşe)",
+  "week": "10. Hafta",
+  "weekday": "Cuma"
+ },
+ {
+  "candidates": [
+   "Burçin Oğuz",
+   "Nurten Ocak Tamer"
+  ],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Kübra Satılmış"
+  },
+  "date": "15 Ekim 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 düello, 45 dk",
+    "name": "İspanyol yemekleri",
+    "winner": "Mavi takım"
+   }
+  ],
+  "id": "2026-10-15",
+  "immunity": {
+   "detail": "45 dk; Kırmızı 8 kişi; ilk 4: Kübra, Burçin + 2 (biri Tolga, diğeri net değil)",
+   "name": "Nohut yaratıcılık",
+   "winner": "Tolga Çakuş"
+  },
+  "notes": [
+   "Konsey: Kübra 5, Nurten 5, Ayşe 3 (?), Bahar 1, Tolgahan 1; beraberliği kaptan Kübra bozdu",
+   "Emre'nin Leche Frita'sı çok övüldü ama 'gecenin yemeği' ifadesi ASR'da net değil"
+  ],
   "pot": [
    "Şiringül Kaya",
    "Hasan Alp Karabacak",
    "Burçin Oğuz",
    "Nurten Ocak Tamer"
   ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "İspanyol yemekleri",
-    "detail": "9 düello, 45 dk",
-    "winner": "Mavi takım"
-   }
-  ],
-  "immunity": {
-   "name": "Nohut yaratıcılık",
-   "winner": "Tolga Çakuş",
-   "detail": "45 dk; Kırmızı 8 kişi; ilk 4: Kübra, Burçin + 2 (biri Tolga, diğeri net değil)"
-  },
-  "candidates": [
-   "Burçin Oğuz",
-   "Nurten Ocak Tamer"
-  ],
-  "notes": [
-   "Konsey: Kübra 5, Nurten 5, Ayşe 3 (?), Bahar 1, Tolgahan 1; beraberliği kaptan Kübra bozdu",
-   "Emre'nin Leche Frita'sı çok övüldü ama 'gecenin yemeği' ifadesi ASR'da net değil"
-  ]
- },
- {
-  "id": "2026-10-14",
-  "date": "14 Ekim 2026",
-  "weekday": "Çarşamba",
-  "week": "10. Hafta",
-  "title": "Ödül oyunu — Yumurta (Kırmızı 5-2, Ayşe kazandı)",
   "source": "transkript",
-  "summary": "Yumurta konseptli ödül oyunu (7 kurs, 45 dk): Kırmızı 5-2 kazandı. 2. etapta Pastel de Choclo (Şili) yapıldı; Ayşe Nur İnal büyük ödülü kazandı (2. Nurten, 3. Tolga, 4. Burçin).",
-  "captains": {
-   "blue": "Muhammed Yahya Haliloğlu",
-   "red": "Kübra Satılmış"
-  },
+  "summary": "İspanyol yemekleri düelloları (9 düello, 45 dk): Mavi 7-2 kazandı (D6'da 5-1 ile garantilendi). Dokunulmazlık nohut yaratıcılığı Tolga kazandı; 3. aday Burçin (Tolga'nın seçimi), konseyde Kübra–Nurten 5-5 berabere kaldı, kaptan Kübra Nurten'i seçerek 4. aday yaptı.",
   "teams": {
    "blue": [
     "Muhammed Yahya Haliloğlu",
@@ -4957,40 +4973,40 @@ const EPISODES = [
     "Ayşe Nur İnal"
    ]
   },
-  "pot": [],
+  "title": "2. takım oyunu — İspanyol yemekleri (Mavi 7-2)",
+  "week": "10. Hafta",
+  "weekday": "Perşembe"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Kübra Satılmış"
+  },
+  "date": "14 Ekim 2026",
   "eliminated": null,
   "games": [
    {
-    "name": "Ödül oyunu (Yumurta)",
     "detail": "7 kurs (çorba, soğuk başlangıç, 2 ara sıcak, 2 ana yemek, tatlı), 45 dk; iki aşamalı (önce 4'er kişi)",
+    "name": "Ödül oyunu (Yumurta)",
     "winner": "Kırmızı takım"
    },
    {
-    "name": "Pastel de Choclo (2. etap)",
     "detail": "Kırmızı 8 kişi; süre transkriptte görülmedi",
+    "name": "Pastel de Choclo (2. etap)",
     "winner": "Ayşe Nur İnal"
    }
   ],
+  "id": "2026-10-14",
   "immunity": null,
-  "candidates": [],
   "notes": [
    "Büyük ödül 100.000 TL olduğu yarışmacı söyleminden (resmi anons görülmedi)",
    "Açılış: bir önceki akşam yarışmacılar Danilo Şef'in restoranında yemek yedi (kamera dışı)",
    "Önceki ödül kazananları: Tolga 2, Enes, Nilay"
-  ]
- },
- {
-  "id": "2026-10-13",
-  "date": "13 Ekim 2026",
-  "weekday": "Salı",
-  "week": "10. Hafta",
-  "title": "1. takım oyunu — Kızartmalar (Kırmızı 5-3)",
+  ],
+  "pot": [],
   "source": "transkript",
-  "summary": "Kızartma düelloları (9 düello, 45 dk): Kırmızı, D8'de 5-3 ile oyunu garantiledi (D9 kazananı net duyulmadı). Dokunulmazlık Fesenjan'ı Şadi kazandı; 1. aday Şiringül (Şadi'nin seçimi), konseyde Hasan Alp 6 oyla 2. aday oldu.",
-  "captains": {
-   "blue": "Muhammed Yahya Haliloğlu",
-   "red": "Kübra Satılmış"
-  },
+  "summary": "Yumurta konseptli ödül oyunu (7 kurs, 45 dk): Kırmızı 5-2 kazandı. 2. etapta Pastel de Choclo (Şili) yapıldı; Ayşe Nur İnal büyük ödülü kazandı (2. Nurten, 3. Tolga, 4. Burçin).",
   "teams": {
    "blue": [
     "Muhammed Yahya Haliloğlu",
@@ -5014,45 +5030,45 @@ const EPISODES = [
     "Ayşe Nur İnal"
    ]
   },
-  "pot": [
-   "Şiringül Kaya",
-   "Hasan Alp Karabacak"
-  ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Kızartmalar",
-    "detail": "9 düello, 45 dk",
-    "winner": "Kırmızı takım"
-   }
-  ],
-  "immunity": {
-   "name": "Fesenjan",
-   "winner": "Şadi Altınay",
-   "detail": "Mavi 9 kişi; ilk 3: Hasan Alp, Şadi, Eyüp Can; süre transkriptte görülmedi (web 45 dk diyor)"
-  },
+  "title": "Ödül oyunu — Yumurta (Kırmızı 5-2, Ayşe kazandı)",
+  "week": "10. Hafta",
+  "weekday": "Çarşamba"
+ },
+ {
   "candidates": [
    "Şiringül Kaya",
    "Hasan Alp Karabacak"
   ],
-  "notes": [
-   "WEB İLE ÇELİŞKİ: web 'oy birliği' diyor — transkript düello düello 5-3 veriyor (D8'de garantilendi)",
-   "D9 Jalebi kazananı net duyulmadı (final skor 5-4 veya 6-3)",
-   "Konsey ara sayımları ASR'da tutarsız (Hasan Alp 6, Enes 4, Şükran 3, Armağan 2, Eyüp Can 1)"
-  ]
- },
- {
-  "id": "2026-10-12",
-  "date": "12 Ekim 2026",
-  "weekday": "Pazartesi",
-  "week": "10. Hafta",
-  "title": "Kaptanlık — Cağ kebabı (Muhammed kazandı)",
-  "source": "transkript",
-  "summary": "Cağ kebabı kaptanlık oyunu (70 dk): Muhammed Yahya Haliloğlu kazandı, Mavi kaptan oldu; karşı kaptan olarak Kübra'yı seçti. İlk 6: Muhammed, Tolga, Armağan, Şiringül, Enes, Hasan Alp. Şükran hasta olduğu için katılmadı.",
   "captains": {
    "blue": "Muhammed Yahya Haliloğlu",
    "red": "Kübra Satılmış"
   },
+  "date": "13 Ekim 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 düello, 45 dk",
+    "name": "Kızartmalar",
+    "winner": "Kırmızı takım"
+   }
+  ],
+  "id": "2026-10-13",
+  "immunity": {
+   "detail": "Mavi 9 kişi; ilk 3: Hasan Alp, Şadi, Eyüp Can; süre transkriptte görülmedi (web 45 dk diyor)",
+   "name": "Fesenjan",
+   "winner": "Şadi Altınay"
+  },
+  "notes": [
+   "WEB İLE ÇELİŞKİ: web 'oy birliği' diyor — transkript düello düello 5-3 veriyor (D8'de garantilendi)",
+   "D9 Jalebi kazananı net duyulmadı (final skor 5-4 veya 6-3)",
+   "Konsey ara sayımları ASR'da tutarsız (Hasan Alp 6, Enes 4, Şükran 3, Armağan 2, Eyüp Can 1)"
+  ],
+  "pot": [
+   "Şiringül Kaya",
+   "Hasan Alp Karabacak"
+  ],
+  "source": "transkript",
+  "summary": "Kızartma düelloları (9 düello, 45 dk): Kırmızı, D8'de 5-3 ile oyunu garantiledi (D9 kazananı net duyulmadı). Dokunulmazlık Fesenjan'ı Şadi kazandı; 1. aday Şiringül (Şadi'nin seçimi), konseyde Hasan Alp 6 oyla 2. aday oldu.",
   "teams": {
    "blue": [
     "Muhammed Yahya Haliloğlu",
@@ -5076,130 +5092,93 @@ const EPISODES = [
     "Ayşe Nur İnal"
    ]
   },
-  "pot": [],
+  "title": "1. takım oyunu — Kızartmalar (Kırmızı 5-3)",
+  "week": "10. Hafta",
+  "weekday": "Salı"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Kübra Satılmış"
+  },
+  "date": "12 Ekim 2026",
   "eliminated": null,
   "games": [
    {
-    "name": "Kaptanlık oyunu (Cağ kebabı)",
     "detail": "70 dk; 16 kişi pişirdi (Şükran hasta)",
+    "name": "Kaptanlık oyunu (Cağ kebabı)",
     "winner": "Muhammed Yahya Haliloğlu"
    }
   ],
+  "id": "2026-10-12",
   "immunity": null,
-  "candidates": [],
   "notes": [
    "Açılışta 11 Ekim konseyinin uzun özeti var (Kübra–Hasan–Enes 'kanca' tartışması) — o bölüm 11 Ekim'e aittir",
    "Takımlar teams_weeks1-12.csv ile birebir doğrulandı"
-  ]
- },
- {
-  "id": "2026-10-11",
-  "date": "11 Ekim 2026",
-  "weekday": "Pazar",
-  "week": "9. Hafta",
-  "title": "Eleme — Buse elendi",
+  ],
+  "pot": [],
   "source": "transkript",
-  "summary": "Mandalina yaratıcılık turunda Ayşe 1., Enes 2., Hasan Alp 3., Nilay 4. oldu. Finalde Somer Şef'in Flying Noodles'ı yapıldı: Nurten 1., Şadi 2., Kübra 3. oldu; Buse Baştan elendi (yumurtayı koyamadı, eti kalın kesti).",
-  "captains": {
-   "blue": "Tolga Çakuş",
-   "red": "Elif Nilay Özgen"
-  },
+  "summary": "Cağ kebabı kaptanlık oyunu (70 dk): Muhammed Yahya Haliloğlu kazandı, Mavi kaptan oldu; karşı kaptan olarak Kübra'yı seçti. İlk 6: Muhammed, Tolga, Armağan, Şiringül, Enes, Hasan Alp. Şükran hasta olduğu için katılmadı.",
   "teams": {
    "blue": [
-    "Tolga Çakuş",
-    "Bahar Kaya",
+    "Muhammed Yahya Haliloğlu",
     "Armağan Kırant",
     "Şükran Boyraz",
-    "Emre İrkilmez",
+    "Elif Nilay Özgen",
     "Eyüp Can Güneş",
-    "Burçin Oğuz",
-    "Tolgahan Özden",
-    "Şiringül Kaya"
+    "Enes Vardar",
+    "Şiringül Kaya",
+    "Hasan Alp Karabacak",
+    "Şadi Altınay"
    ],
    "red": [
-    "Elif Nilay Özgen",
-    "Muhammed Yahya Haliloğlu",
-    "Nurten Ocak Tamer",
-    "Enes Vardar",
-    "Ayşe Nur İnal",
-    "Hasan Alp Karabacak",
-    "Şadi Altınay",
     "Kübra Satılmış",
-    "Buse Baştan"
+    "Bahar Kaya",
+    "Nurten Ocak Tamer",
+    "Tolga Çakuş",
+    "Burçin Oğuz",
+    "Emre İrkilmez",
+    "Tolgahan Özden",
+    "Ayşe Nur İnal"
    ]
   },
-  "pot": [
-   "Nurten Ocak Tamer",
-   "Ayşe Nur İnal",
-   "Elif Nilay Özgen",
-   "Buse Baştan",
-   "Hasan Alp Karabacak",
-   "Şadi Altınay",
-   "Enes Vardar",
-   "Kübra Satılmış"
-  ],
-  "eliminated": "Buse Baştan",
-  "games": [
-   {
-    "name": "Mandalina yaratıcılık",
-    "detail": "1. tur; 45 dk; 8 pota yarışmacısı",
-    "winner": "Ayşe Nur İnal"
-   },
-   {
-    "name": "Flying Noodles (Uçan Erişte)",
-    "detail": "Somer Şef'in tabağı; 60 dk; 2. tur (final)",
-    "winner": "Nurten Ocak Tamer"
-   }
-  ],
-  "immunity": null,
+  "title": "Kaptanlık — Cağ kebabı (Muhammed kazandı)",
+  "week": "10. Hafta",
+  "weekday": "Pazartesi"
+ },
+ {
   "candidates": [
    "Ayşe Nur İnal",
    "Enes Vardar",
    "Hasan Alp Karabacak",
    "Elif Nilay Özgen"
   ],
-  "notes": [
-   "Şükran hasta — doktora gitti, gecede yoktu",
-   "Buse: seyirci oylamasıyla %74 oyla ana kadroya giren son yarışmacı, 22 yaşında",
-   "Şadi'nin 'Yolun açık olsun' notu"
-  ]
- },
- {
-  "id": "2026-10-10",
-  "date": "10 Ekim 2026",
-  "weekday": "Cumartesi",
-  "week": "9. Hafta",
-  "title": "4. takım oyunu — İç Anadolu (Mavi 7-2, hafta 4-0)",
-  "source": "transkript",
-  "summary": "İç Anadolu mutfağı (9 yemek): Mavi 7-2 kazandı, hafta 4-0 bitti (9. haftada ilk 4-0). Eyüp Can'ın Karaman Çağla'sı 'açık ara gecenin yemeği' seçildi. Sıfır atık dokunulmazlığını Muhammed kazandı (5. dokunulmazlığı, ilk kez 5'e ulaşan yarışmacı); Enes 7., Kübra 8. aday olarak doğrudan potaya gitti.",
   "captains": {
    "blue": "Tolga Çakuş",
    "red": "Elif Nilay Özgen"
   },
-  "teams": {
-   "blue": [
-    "Tolga Çakuş",
-    "Bahar Kaya",
-    "Armağan Kırant",
-    "Şükran Boyraz",
-    "Emre İrkilmez",
-    "Eyüp Can Güneş",
-    "Burçin Oğuz",
-    "Tolgahan Özden",
-    "Şiringül Kaya"
-   ],
-   "red": [
-    "Elif Nilay Özgen",
-    "Muhammed Yahya Haliloğlu",
-    "Nurten Ocak Tamer",
-    "Enes Vardar",
-    "Ayşe Nur İnal",
-    "Hasan Alp Karabacak",
-    "Şadi Altınay",
-    "Kübra Satılmış",
-    "Buse Baştan"
-   ]
-  },
+  "date": "11 Ekim 2026",
+  "eliminated": "Buse Baştan",
+  "games": [
+   {
+    "detail": "1. tur; 45 dk; 8 pota yarışmacısı",
+    "name": "Mandalina yaratıcılık",
+    "winner": "Ayşe Nur İnal"
+   },
+   {
+    "detail": "Somer Şef'in tabağı; 60 dk; 2. tur (final)",
+    "name": "Flying Noodles (Uçan Erişte)",
+    "winner": "Nurten Ocak Tamer"
+   }
+  ],
+  "id": "2026-10-11",
+  "immunity": null,
+  "notes": [
+   "Şükran hasta — doktora gitti, gecede yoktu",
+   "Buse: seyirci oylamasıyla %74 oyla ana kadroya giren son yarışmacı, 22 yaşında",
+   "Şadi'nin 'Yolun açık olsun' notu"
+  ],
   "pot": [
    "Nurten Ocak Tamer",
    "Ayşe Nur İnal",
@@ -5210,40 +5189,8 @@ const EPISODES = [
    "Enes Vardar",
    "Kübra Satılmış"
   ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "İç Anadolu Mutfağı",
-    "detail": "9 yemek, 45 dk (güveç söyleminden)",
-    "winner": "Mavi takım"
-   }
-  ],
-  "immunity": {
-   "name": "Sıfır atık",
-   "winner": "Muhammed Yahya Haliloğlu",
-   "detail": "45 dk; sadece 3 kişi (Kübra, Enes, Muhammed); oylama yok — kazanan haftaya geçer, diğer ikisi doğrudan potaya"
-  },
-  "candidates": [
-   "Enes Vardar",
-   "Kübra Satılmış"
-  ],
-  "notes": [
-   "Kayseri Tavası menüde anons edildi ama tadım listesinde adı geçmedi",
-   "Un meselesi devamı (Mert demo); Nilay'ın 'Şadi abi takımı karıştırıyor' sözü + özrü; Kübra: 'iletişimsizlik bizi zayıflattı'"
-  ]
- },
- {
-  "id": "2026-10-09",
-  "date": "9 Ekim 2026",
-  "weekday": "Cuma",
-  "week": "9. Hafta",
-  "title": "3. takım oyunu — Hamsili pilav (Mavi 5-4)",
   "source": "transkript",
-  "summary": "Hamsili pilav düello formatı (9 düello, 45 dk): herkes aynı yemeği yaptı; Mavi 5-4 kazandı, hafta 3-0 oldu. Bahar'ın hamsili pilavı 'Gecenin yemeği' seçildi. Dokunulmazlık Enchiladas Rojas'ı Kübra kazandı; 5. aday Hasan Alp (Kübra'nın seçimi), konseyde Şadi 8 oyla 6. aday oldu.",
-  "captains": {
-   "blue": "Tolga Çakuş",
-   "red": "Elif Nilay Özgen"
-  },
+  "summary": "Mandalina yaratıcılık turunda Ayşe 1., Enes 2., Hasan Alp 3., Nilay 4. oldu. Finalde Somer Şef'in Flying Noodles'ı yapıldı: Nurten 1., Şadi 2., Kübra 3. oldu; Buse Baştan elendi (yumurtayı koyamadı, eti kalın kesti).",
   "teams": {
    "blue": [
     "Tolga Çakuş",
@@ -5268,6 +5215,106 @@ const EPISODES = [
     "Buse Baştan"
    ]
   },
+  "title": "Eleme — Buse elendi",
+  "week": "9. Hafta",
+  "weekday": "Pazar"
+ },
+ {
+  "candidates": [
+   "Enes Vardar",
+   "Kübra Satılmış"
+  ],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Elif Nilay Özgen"
+  },
+  "date": "10 Ekim 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 yemek, 45 dk (güveç söyleminden)",
+    "name": "İç Anadolu Mutfağı",
+    "winner": "Mavi takım"
+   }
+  ],
+  "id": "2026-10-10",
+  "immunity": {
+   "detail": "45 dk; sadece 3 kişi (Kübra, Enes, Muhammed); oylama yok — kazanan haftaya geçer, diğer ikisi doğrudan potaya",
+   "name": "Sıfır atık",
+   "winner": "Muhammed Yahya Haliloğlu"
+  },
+  "notes": [
+   "Kayseri Tavası menüde anons edildi ama tadım listesinde adı geçmedi",
+   "Un meselesi devamı (Mert demo); Nilay'ın 'Şadi abi takımı karıştırıyor' sözü + özrü; Kübra: 'iletişimsizlik bizi zayıflattı'"
+  ],
+  "pot": [
+   "Nurten Ocak Tamer",
+   "Ayşe Nur İnal",
+   "Elif Nilay Özgen",
+   "Buse Baştan",
+   "Hasan Alp Karabacak",
+   "Şadi Altınay",
+   "Enes Vardar",
+   "Kübra Satılmış"
+  ],
+  "source": "transkript",
+  "summary": "İç Anadolu mutfağı (9 yemek): Mavi 7-2 kazandı, hafta 4-0 bitti (9. haftada ilk 4-0). Eyüp Can'ın Karaman Çağla'sı 'açık ara gecenin yemeği' seçildi. Sıfır atık dokunulmazlığını Muhammed kazandı (5. dokunulmazlığı, ilk kez 5'e ulaşan yarışmacı); Enes 7., Kübra 8. aday olarak doğrudan potaya gitti.",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Bahar Kaya",
+    "Armağan Kırant",
+    "Şükran Boyraz",
+    "Emre İrkilmez",
+    "Eyüp Can Güneş",
+    "Burçin Oğuz",
+    "Tolgahan Özden",
+    "Şiringül Kaya"
+   ],
+   "red": [
+    "Elif Nilay Özgen",
+    "Muhammed Yahya Haliloğlu",
+    "Nurten Ocak Tamer",
+    "Enes Vardar",
+    "Ayşe Nur İnal",
+    "Hasan Alp Karabacak",
+    "Şadi Altınay",
+    "Kübra Satılmış",
+    "Buse Baştan"
+   ]
+  },
+  "title": "4. takım oyunu — İç Anadolu (Mavi 7-2, hafta 4-0)",
+  "week": "9. Hafta",
+  "weekday": "Cumartesi"
+ },
+ {
+  "candidates": [
+   "Hasan Alp Karabacak",
+   "Şadi Altınay"
+  ],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Elif Nilay Özgen"
+  },
+  "date": "9 Ekim 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 düello, 45 dk; herkes aynı yemek",
+    "name": "Hamsili pilav",
+    "winner": "Mavi takım"
+   }
+  ],
+  "id": "2026-10-09",
+  "immunity": {
+   "detail": "30 dk; Kırmızı'dan sadece 5 kişi (pota dışı); 3. Muhammed, 2. Enes; tarif krizi: glutensiz tortilla sarılamadı",
+   "name": "Enchiladas Rojas",
+   "winner": "Kübra Satılmış"
+  },
+  "notes": [
+   "Konsey final: Şadi 8, Enes 7, Muhammed 3 (toplam 18)",
+   "Hasan Alp tadım sırasında kapıdan çıkıp gitti; tortilla tarifi tartışması; Şadi–Kübra küsmesi"
+  ],
   "pot": [
    "Nurten Ocak Tamer",
    "Ayşe Nur İnal",
@@ -5276,40 +5323,8 @@ const EPISODES = [
    "Hasan Alp Karabacak",
    "Şadi Altınay"
   ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Hamsili pilav",
-    "detail": "9 düello, 45 dk; herkes aynı yemek",
-    "winner": "Mavi takım"
-   }
-  ],
-  "immunity": {
-   "name": "Enchiladas Rojas",
-   "winner": "Kübra Satılmış",
-   "detail": "30 dk; Kırmızı'dan sadece 5 kişi (pota dışı); 3. Muhammed, 2. Enes; tarif krizi: glutensiz tortilla sarılamadı"
-  },
-  "candidates": [
-   "Hasan Alp Karabacak",
-   "Şadi Altınay"
-  ],
-  "notes": [
-   "Konsey final: Şadi 8, Enes 7, Muhammed 3 (toplam 18)",
-   "Hasan Alp tadım sırasında kapıdan çıkıp gitti; tortilla tarifi tartışması; Şadi–Kübra küsmesi"
-  ]
- },
- {
-  "id": "2026-10-08",
-  "date": "8 Ekim 2026",
-  "weekday": "Perşembe",
-  "week": "9. Hafta",
-  "title": "2. takım oyunu — Asya + Diyarbakır füzyon (Mavi 5-4)",
   "source": "transkript",
-  "summary": "Konuk şef Burcu Şef'in Asya + Diyarbakır füzyon menüsü (9 yemek): Mavi 5-4 kazandı. Dokunulmazlık kuru dolmayı Muhammed kazandı (4. dokunulmazlığı); 3. aday Nilay (Muhammed'in seçimi), konseyde Buse 8 oyla 4. aday oldu.",
-  "captains": {
-   "blue": "Tolga Çakuş",
-   "red": "Elif Nilay Özgen"
-  },
+  "summary": "Hamsili pilav düello formatı (9 düello, 45 dk): herkes aynı yemeği yaptı; Mavi 5-4 kazandı, hafta 3-0 oldu. Bahar'ın hamsili pilavı 'Gecenin yemeği' seçildi. Dokunulmazlık Enchiladas Rojas'ı Kübra kazandı; 5. aday Hasan Alp (Kübra'nın seçimi), konseyde Şadi 8 oyla 6. aday oldu.",
   "teams": {
    "blue": [
     "Tolga Çakuş",
@@ -5334,45 +5349,45 @@ const EPISODES = [
     "Buse Baştan"
    ]
   },
+  "title": "3. takım oyunu — Hamsili pilav (Mavi 5-4)",
+  "week": "9. Hafta",
+  "weekday": "Cuma"
+ },
+ {
+  "candidates": [
+   "Elif Nilay Özgen",
+   "Buse Baştan"
+  ],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Elif Nilay Özgen"
+  },
+  "date": "8 Ekim 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 yemek, 5 alan kazanır; süre transkriptte görülmedi",
+    "name": "Asya + Diyarbakır füzyon (Burcu Şef)",
+    "winner": "Mavi takım"
+   }
+  ],
+  "id": "2026-10-08",
+  "immunity": {
+   "detail": "30 dk; Kırmızı 9 kişi; 3. Nilay, 2. Enes",
+   "name": "Kuru dolma",
+   "winner": "Muhammed Yahya Haliloğlu"
+  },
+  "notes": [
+   "Muhammed–Nilay 'intikam' tartışması; Şadi'nin kaptan Tolga'ya 'feda yemek' itirazı; Burçin kokoreçi tabağa koymayı unuttu"
+  ],
   "pot": [
    "Nurten Ocak Tamer",
    "Ayşe Nur İnal",
    "Elif Nilay Özgen",
    "Buse Baştan"
   ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Asya + Diyarbakır füzyon (Burcu Şef)",
-    "detail": "9 yemek, 5 alan kazanır; süre transkriptte görülmedi",
-    "winner": "Mavi takım"
-   }
-  ],
-  "immunity": {
-   "name": "Kuru dolma",
-   "winner": "Muhammed Yahya Haliloğlu",
-   "detail": "30 dk; Kırmızı 9 kişi; 3. Nilay, 2. Enes"
-  },
-  "candidates": [
-   "Elif Nilay Özgen",
-   "Buse Baştan"
-  ],
-  "notes": [
-   "Muhammed–Nilay 'intikam' tartışması; Şadi'nin kaptan Tolga'ya 'feda yemek' itirazı; Burçin kokoreçi tabağa koymayı unuttu"
-  ]
- },
- {
-  "id": "2026-10-07",
-  "date": "7 Ekim 2026",
-  "weekday": "Çarşamba",
-  "week": "9. Hafta",
-  "title": "1. takım oyunu — Köfteler (Mavi 4-3)",
   "source": "transkript",
-  "summary": "Köfte düelloları (9 düello): Mavi 4-3 kazandı. D7 şiş köfte ve D8 Abdigör köfte berabere bitti (puan yok). Dokunulmazlık Eton Mess'i Şadi kazandı (ilk dokunulmazlığı); 1. aday Nurten (Şadi'nin seçimi), konseyde Ayşe 5 oyla 2. aday oldu.",
-  "captains": {
-   "blue": "Tolga Çakuş",
-   "red": "Elif Nilay Özgen"
-  },
+  "summary": "Konuk şef Burcu Şef'in Asya + Diyarbakır füzyon menüsü (9 yemek): Mavi 5-4 kazandı. Dokunulmazlık kuru dolmayı Muhammed kazandı (4. dokunulmazlığı); 3. aday Nilay (Muhammed'in seçimi), konseyde Buse 8 oyla 4. aday oldu.",
   "teams": {
    "blue": [
     "Tolga Çakuş",
@@ -5397,46 +5412,46 @@ const EPISODES = [
     "Buse Baştan"
    ]
   },
-  "pot": [
-   "Nurten Ocak Tamer",
-   "Ayşe Nur İnal"
-  ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Köfteler",
-    "detail": "9 düello (Islama, İnegöl, Çine, Tekirdağ, Akhisar, Sivas, Şiş, Abdigör, Maç köftesi)",
-    "winner": "Mavi takım"
-   }
-  ],
-  "immunity": {
-   "name": "Eton Mess",
-   "winner": "Şadi Altınay",
-   "detail": "30 dk; Kırmızı 9 kişi; 4. Ayşe, 3. Buse, 2. Enes veya Muhammed (net değil)"
-  },
+  "title": "2. takım oyunu — Asya + Diyarbakır füzyon (Mavi 5-4)",
+  "week": "9. Hafta",
+  "weekday": "Perşembe"
+ },
+ {
   "candidates": [
    "Nurten Ocak Tamer",
    "Ayşe Nur İnal"
   ],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Elif Nilay Özgen"
+  },
+  "date": "7 Ekim 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 düello (Islama, İnegöl, Çine, Tekirdağ, Akhisar, Sivas, Şiş, Abdigör, Maç köftesi)",
+    "name": "Köfteler",
+    "winner": "Mavi takım"
+   }
+  ],
+  "id": "2026-10-07",
+  "immunity": {
+   "detail": "30 dk; Kırmızı 9 kişi; 4. Ayşe, 3. Buse, 2. Enes veya Muhammed (net değil)",
+   "name": "Eton Mess",
+   "winner": "Şadi Altınay"
+  },
   "notes": [
    "D9 kazananı ASR'da garbled — Armağan (orta güven)",
    "D1 kazananı Hasan Alp (Kırmızı) — teams tablosu ile doğrulandı",
    "Konsey: Ayşe 5, Buse 3, Muhammed 2, Enes 1, Nilay 1; Hasan Alp 'boş oy' kullandı (Ayşe'nin söylemi)",
    "'Kanca/çete' grubu tartışması"
-  ]
- },
- {
-  "id": "2026-10-06",
-  "date": "6 Ekim 2026",
-  "weekday": "Salı",
-  "week": "9. Hafta",
-  "title": "Kaptanlık — Baklava (Tolga kazandı)",
+  ],
+  "pot": [
+   "Nurten Ocak Tamer",
+   "Ayşe Nur İnal"
+  ],
   "source": "transkript",
-  "summary": "Baklava kaptanlık oyunu (60 dk): her yarışmacı bir aile üyesiyle birlikte pişirdi. Tolga Çakuş (eşi Ebru ile, kaymaklı havuç dilimi Antep baklavası) kazandı, Mavi kaptan oldu; karşı kaptan olarak Nilay'ı seçti. Şefler sadece birinciyi açıkladı.",
-  "captains": {
-   "blue": "Tolga Çakuş",
-   "red": "Elif Nilay Özgen"
-  },
+  "summary": "Köfte düelloları (9 düello): Mavi 4-3 kazandı. D7 şiş köfte ve D8 Abdigör köfte berabere bitti (puan yok). Dokunulmazlık Eton Mess'i Şadi kazandı (ilk dokunulmazlığı); 1. aday Nurten (Şadi'nin seçimi), konseyde Ayşe 5 oyla 2. aday oldu.",
   "teams": {
    "blue": [
     "Tolga Çakuş",
@@ -5461,35 +5476,35 @@ const EPISODES = [
     "Buse Baştan"
    ]
   },
-  "pot": [],
+  "title": "1. takım oyunu — Köfteler (Mavi 4-3)",
+  "week": "9. Hafta",
+  "weekday": "Çarşamba"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Elif Nilay Özgen"
+  },
+  "date": "6 Ekim 2026",
   "eliminated": null,
   "games": [
    {
-    "name": "Kaptanlık oyunu (Baklava)",
     "detail": "60 dk; aile üyesiyle birlikte (2 kişi, 4 el); soğuk baklava yasak",
+    "name": "Kaptanlık oyunu (Baklava)",
     "winner": "Tolga Çakuş"
    }
   ],
+  "id": "2026-10-06",
   "immunity": null,
-  "candidates": [],
   "notes": [
    "Takım seçimi aile üyeleri tarafından yapıldı (Ebru + Eray); seçim sırası transkriptte dağınık",
    "Buse + Nurşen şöbiyet ile 'Tolga olmasaydı birinci olurduk' övgüsü aldı",
    "Takımlar teams_weeks1-12.csv ile doğrulandı"
-  ]
- },
- {
-  "id": "2026-10-05",
-  "date": "5 Ekim 2026",
-  "weekday": "Pazartesi",
-  "week": "9. Hafta",
-  "title": "Ödül oyunu — Tolgahan kazandı",
+  ],
+  "pot": [],
   "source": "transkript",
-  "summary": "9 zor ürünle bıçak çekme düelloları (45 dk): Nurten, Emre, Bahar, Tolgahan, Armağan, Eyüp Can, Şükran, Kübra ve Enes finale çıktı. Finalde Tokat Batı (30 dk) yapıldı; Tolgahan Özden büyük ödülü kazandı, Emre 2., Enes 3. oldu.",
-  "captains": {
-   "blue": "Tolga Çakuş",
-   "red": "Elif Nilay Özgen"
-  },
+  "summary": "Baklava kaptanlık oyunu (60 dk): her yarışmacı bir aile üyesiyle birlikte pişirdi. Tolga Çakuş (eşi Ebru ile, kaymaklı havuç dilimi Antep baklavası) kazandı, Mavi kaptan oldu; karşı kaptan olarak Nilay'ı seçti. Şefler sadece birinciyi açıkladı.",
   "teams": {
    "blue": [
     "Tolga Çakuş",
@@ -5514,39 +5529,112 @@ const EPISODES = [
     "Buse Baştan"
    ]
   },
-  "pot": [],
+  "title": "Kaptanlık — Baklava (Tolga kazandı)",
+  "week": "9. Hafta",
+  "weekday": "Salı"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Tolga Çakuş",
+   "red": "Elif Nilay Özgen"
+  },
+  "date": "5 Ekim 2026",
   "eliminated": null,
   "games": [
    {
-    "name": "Ödül oyunu 1. tur",
     "detail": "9 zor ürün, bıçak çekme düelloları, 45 dk",
+    "name": "Ödül oyunu 1. tur",
     "winner": ""
    },
    {
-    "name": "Tokat Batı (final)",
     "detail": "30 dk; 9 finalist",
+    "name": "Tokat Batı (final)",
     "winner": "Tolgahan Özden"
    }
   ],
+  "id": "2026-10-05",
   "immunity": null,
-  "candidates": [],
   "notes": [
    "Büyük ödül 20.000 TL olduğu yarışmacı söyleminden (resmi anons görülmedi)",
    "Şükran pişirme sırasında düştü; Tokat Batı rahmetli Eren Şef anısına"
-  ]
+  ],
+  "pot": [],
+  "source": "transkript",
+  "summary": "9 zor ürünle bıçak çekme düelloları (45 dk): Nurten, Emre, Bahar, Tolgahan, Armağan, Eyüp Can, Şükran, Kübra ve Enes finale çıktı. Finalde Tokat Batı (30 dk) yapıldı; Tolgahan Özden büyük ödülü kazandı, Emre 2., Enes 3. oldu.",
+  "teams": {
+   "blue": [
+    "Tolga Çakuş",
+    "Bahar Kaya",
+    "Armağan Kırant",
+    "Şükran Boyraz",
+    "Emre İrkilmez",
+    "Eyüp Can Güneş",
+    "Burçin Oğuz",
+    "Tolgahan Özden",
+    "Şiringül Kaya"
+   ],
+   "red": [
+    "Elif Nilay Özgen",
+    "Muhammed Yahya Haliloğlu",
+    "Nurten Ocak Tamer",
+    "Enes Vardar",
+    "Ayşe Nur İnal",
+    "Hasan Alp Karabacak",
+    "Şadi Altınay",
+    "Kübra Satılmış",
+    "Buse Baştan"
+   ]
+  },
+  "title": "Ödül oyunu — Tolgahan kazandı",
+  "week": "9. Hafta",
+  "weekday": "Pazartesi"
  },
  {
-  "id": "2026-10-04",
-  "date": "4 Ekim 2026",
-  "weekday": "Pazar",
-  "week": "8. Hafta",
-  "title": "Eleme — Batuhan elendi",
-  "source": "transkript",
-  "summary": "Pancar yaratıcılık turunda Nurten 1., Ayşe 2., Kübra 3., Tolgahan 4. oldu. Finalde Danilo Şef'in Vitello Tonnato'su yapıldı: Şükran 1., Şiringül 2., Buse 3. oldu; Batuhan Nazikoğlu elendi (ekmek yapmadı, köpükte ton balığı tadı yok, et çiğ).",
+  "candidates": [
+   "Nurten Ocak Tamer",
+   "Ayşe Nur İnal",
+   "Kübra Satılmış",
+   "Tolgahan Özden"
+  ],
   "captains": {
    "blue": "Eyüp Can Güneş",
    "red": "Nurten Ocak Tamer"
   },
+  "date": "4 Ekim 2026",
+  "eliminated": "Batuhan Nazikoğlu",
+  "games": [
+   {
+    "detail": "1. tur; 8 pota yarışmacısı",
+    "name": "Pancar yaratıcılık",
+    "winner": "Nurten Ocak Tamer"
+   },
+   {
+    "detail": "Danilo Şef'in tabağı; 2. tur (final)",
+    "name": "Vitello Tonnato",
+    "winner": "Şükran Boyraz"
+   }
+  ],
+  "id": "2026-10-04",
+  "immunity": null,
+  "notes": [
+   "R1 süre transkriptte görülmedi",
+   "R2 süre transkriptte görülmedi",
+   "Batuhan: ana kadroya ilk çıkan yarışmacı; elendiği gün kız bebek beklediklerini öğrendiler",
+   "Tolgahan–Muhammed/Batuhan 'pohpohluyor' tartışması; Buse'nin pataşu/fırın olayı"
+  ],
+  "pot": [
+   "Kübra Satılmış",
+   "Ayşe Nur İnal",
+   "Şiringül Kaya",
+   "Buse Baştan",
+   "Batuhan Nazikoğlu",
+   "Nurten Ocak Tamer",
+   "Şükran Boyraz",
+   "Tolgahan Özden"
+  ],
+  "source": "transkript",
+  "summary": "Pancar yaratıcılık turunda Nurten 1., Ayşe 2., Kübra 3., Tolgahan 4. oldu. Finalde Danilo Şef'in Vitello Tonnato'su yapıldı: Şükran 1., Şiringül 2., Buse 3. oldu; Batuhan Nazikoğlu elendi (ekmek yapmadı, köpükte ton balığı tadı yok, et çiğ).",
   "teams": {
    "blue": [
     "Eyüp Can Güneş",
@@ -5572,42 +5660,9 @@ const EPISODES = [
     "Kübra Satılmış"
    ]
   },
-  "pot": [
-   "Kübra Satılmış",
-   "Ayşe Nur İnal",
-   "Şiringül Kaya",
-   "Buse Baştan",
-   "Batuhan Nazikoğlu",
-   "Nurten Ocak Tamer",
-   "Şükran Boyraz",
-   "Tolgahan Özden"
-  ],
-  "eliminated": "Batuhan Nazikoğlu",
-  "games": [
-   {
-    "name": "Pancar yaratıcılık",
-    "detail": "1. tur; 8 pota yarışmacısı",
-    "winner": "Nurten Ocak Tamer"
-   },
-   {
-    "name": "Vitello Tonnato",
-    "detail": "Danilo Şef'in tabağı; 2. tur (final)",
-    "winner": "Şükran Boyraz"
-   }
-  ],
-  "immunity": null,
-  "candidates": [
-   "Nurten Ocak Tamer",
-   "Ayşe Nur İnal",
-   "Kübra Satılmış",
-   "Tolgahan Özden"
-  ],
-  "notes": [
-   "R1 süre transkriptte görülmedi",
-   "R2 süre transkriptte görülmedi",
-   "Batuhan: ana kadroya ilk çıkan yarışmacı; elendiği gün kız bebek beklediklerini öğrendiler",
-   "Tolgahan–Muhammed/Batuhan 'pohpohluyor' tartışması; Buse'nin pataşu/fırın olayı"
-  ]
+  "title": "Eleme — Batuhan elendi",
+  "week": "8. Hafta",
+  "weekday": "Pazar"
  },
  {
   "candidates": [
@@ -5926,6 +5981,10 @@ const EPISODES = [
  },
  {
   "candidates": [],
+  "captains": {
+   "blue": "Eyüp Can Güneş",
+   "red": "Nurten Ocak Tamer"
+  },
   "date": "28 Eylül 2026",
   "eliminated": null,
   "games": [
@@ -5941,19 +6000,13 @@ const EPISODES = [
    }
   ],
   "id": "2026-09-28",
+  "immunity": null,
   "notes": [
    "8. hafta potu 30 Eylül'de oluşmaya başlar; bu bölüm sonunda potada kimse yok."
   ],
   "pot": [],
   "source": "transkript",
   "summary": "8. hafta açılışı: ödül oyunu (100.000 TL), kaptanlık yok. 1. etap krem karamel (Tolga en iyi), 2. etap hünnap yaratıcılık: Enes kazandı, 100.000 TL aldı. 19 kişi beyaz önlük giydi.",
-  "title": "Ödül Oyunu — Krem Karamel ve Hünnap",
-  "week": "8. Hafta",
-  "weekday": "Pazartesi",
-  "captains": {
-   "blue": "Eyüp Can Güneş",
-   "red": "Nurten Ocak Tamer"
-  },
   "teams": {
    "blue": [
     "Eyüp Can Güneş",
@@ -5979,7 +6032,9 @@ const EPISODES = [
     "Kübra Satılmış"
    ]
   },
-  "immunity": null
+  "title": "Ödül Oyunu — Krem Karamel ve Hünnap",
+  "week": "8. Hafta",
+  "weekday": "Pazartesi"
  },
  {
   "candidates": [],
@@ -6002,6 +6057,7 @@ const EPISODES = [
    }
   ],
   "id": "2026-09-27",
+  "immunity": null,
   "notes": [
    "1. etapta 2. etaba kalan 4 kişinin tabak tarifleri ASR'de çok belirsiz (düşük güven)."
   ],
@@ -6045,8 +6101,7 @@ const EPISODES = [
   },
   "title": "Eleme — Recep Batur Elendi",
   "week": "7. Hafta",
-  "weekday": "Pazar",
-  "immunity": null
+  "weekday": "Pazar"
  },
  {
   "candidates": [
@@ -6139,6 +6194,7 @@ const EPISODES = [
    }
   ],
   "id": "2026-09-25",
+  "immunity": null,
   "notes": [
    "Gecenin yemeği (takım etabı) net değil: Danilo+Mehmet Şef cheesecake, Somer Şef tajin dedi.",
    "Kerevizde Mavi aşçının ismi ASR'de bozuk.",
@@ -6182,8 +6238,7 @@ const EPISODES = [
   },
   "title": "3. Ödül Oyunu — Sebze Yemekleri ve Bayramiç Beyazı",
   "week": "7. Hafta",
-  "weekday": "Cuma",
-  "immunity": null
+  "weekday": "Cuma"
  },
  {
   "candidates": [
@@ -6611,6 +6666,7 @@ const EPISODES = [
    "Dokunulmazlık 2.si transkriptte adlandırılmadı.",
    "Tolga, Burçin'in seçimini 1. haftanın intikamı saydı."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "80'ler yemekleri takım oyununu Mavi 6–3 kazandı; Tolgahan'ın portakallı ördeği gecenin yemeği oldu. Kadınbudu köfte dokunulmazlığını Burçin Oğuz kazandı, Tolga'yı seçti; konseyde Kübra ve Eyüp Can 6–6 berabere kaldı, kaptan Bahar Kübra'yı seçti.",
   "teams": {
@@ -6641,8 +6697,7 @@ const EPISODES = [
   },
   "title": "80'ler Yemekleri ve Kadınbudu Köfte Dokunulmazlığı",
   "week": "6. Hafta",
-  "weekday": "Cuma",
-  "pot": []
+  "weekday": "Cuma"
  },
  {
   "candidates": [],
@@ -6671,6 +6726,7 @@ const EPISODES = [
    "Cennet çamuru 2.si Tolgahan (orta güven).",
    "Emre tabağı yetiştiremedi; ceza: ertesi gün herkese burger pişirecek."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "Ödül oyunu: 1. turda Serhat Doğramacı smash burger çiftler halinde pişirildi (Mavi 7, Kırmızı 3 finale çıktı); finalde Cennet çamuru yapıldı, Tolga Çakuş kazandı ve 100.000 TL hediye çeki aldı.",
   "teams": {
@@ -6701,8 +6757,7 @@ const EPISODES = [
   },
   "title": "Ödül Oyunu — Smash Burger ve Cennet Çamuru",
   "week": "6. Hafta",
-  "weekday": "Perşembe",
-  "pot": []
+  "weekday": "Perşembe"
  },
  {
   "candidates": [
@@ -6732,6 +6787,7 @@ const EPISODES = [
    "Faruk'un iki oyu iptal edildi — yarışmada ilk oy iptali.",
    "Şadi, Bahar/Şükran'ın oyları organize ettiğini iddia etti; 17 Eylül'de görüntüler incelendi, kanıt bulunamadı."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "Mantılar düellosunu Mavi 8–2 kazandı. Cafe de Paris soslu antrikot dokunulmazlığını Kübra Satılmış kazandı, Faruk'u seçti; konseyde Şadi ve Şükran 7–7 berabere kaldı, Faruk'un oy değiştirme nedeniyle iki oyu iptal edildi, kaptan Bahar Şadi'yi seçti.",
   "teams": {
@@ -6762,8 +6818,7 @@ const EPISODES = [
   },
   "title": "Mantılar Düellosu ve Antrikot Dokunulmazlığı",
   "week": "6. Hafta",
-  "weekday": "Çarşamba",
-  "pot": []
+  "weekday": "Çarşamba"
  },
  {
   "candidates": [
@@ -6793,6 +6848,7 @@ const EPISODES = [
    "Konsey toplamı 19 oy; ara sayımlar transkriptte tutarsız (sonuç kesin).",
    "Nilay'ın galantin farsı lavaboya düştü; Şadi su tuttu."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "Tavuk menüsü takım oyununu Kırmızı 5–3 kazandı; Tolga'nın şinitzeli gecenin yemeği oldu. Orman meyveleri dokunulmazlığını Emre İrkilmez kazandı, Şiringül'ü seçti; konseyde Tolgahan 9 oyla 2. aday oldu.",
   "teams": {
@@ -6823,8 +6879,7 @@ const EPISODES = [
   },
   "title": "Tavuk Menüsü ve Orman Meyveleri Dokunulmazlığı",
   "week": "6. Hafta",
-  "weekday": "Salı",
-  "pot": []
+  "weekday": "Salı"
  },
  {
   "candidates": [],
@@ -6847,6 +6902,7 @@ const EPISODES = [
    "Muhammed ve Tolgahan tamamlayamadı; Tolga'nın sayısı yetmedi; Faruk yanlış tarifle yaptı.",
    "Faruk Garip 5. yedek olarak yarışmacı oylarıyla ana kadroya giren ilk yedek; Buse Baştan sıradaki yedek (Instagram oylaması)."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "Kaptanlık oyunu profiterol (60 dk, 25 adet): Armağan Kırant 1. olarak Mavi kaptan oldu, Bahar Kaya'yı Kırmızı kaptan seçti; takımlar kuruldu. Açılışta Cansu'nun elendiği ve Faruk'un 5. yedek olarak girdiği duyuruldu.",
   "teams": {
@@ -6877,8 +6933,7 @@ const EPISODES = [
   },
   "title": "Kaptanlık — Profiterol",
   "week": "6. Hafta",
-  "weekday": "Pazartesi",
-  "pot": []
+  "weekday": "Pazartesi"
  },
  {
   "candidates": [],
@@ -6979,6 +7034,7 @@ const EPISODES = [
    "Emre'nin konsey oyları [bulunamadı]; Şadi'nin ikinci oyu belirsiz.",
    "'6 kişilik grup' ve 'sevgi skalası' tartışması; Şadi tuz fırlatma talimatını itiraf etti."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "Perde pilavı takım oyununu Mavi 5–4 kazandı; hafta 3–1 Mavi (sezonda ilk geri dönüş). Sıfır atık dokunulmazlığını Hasan Alp Karabacak kazandı, Batuhan'ı seçti; konseyde Armağan 8 oyla 8. aday oldu.",
   "teams": {
@@ -7009,8 +7065,7 @@ const EPISODES = [
   },
   "title": "Perde Pilavı ve Sıfır Atık Dokunulmazlığı",
   "week": "5. Hafta",
-  "weekday": "Cumartesi",
-  "pot": []
+  "weekday": "Cumartesi"
  },
  {
   "candidates": [
@@ -7042,6 +7097,7 @@ const EPISODES = [
    "Konsey toplamı 19 oy; bir oy kayıp/açıklanamadı.",
    "Şadi eve telefon soktuğunu itiraf etti; yaptırım uygulanacağı söylendi."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "Hindistan cevizi yemekleri takım oyununu Mavi 5–2 kazandı; Bahar'ın balık köri gecenin yemeği oldu. Patlıcan meftunesi dokunulmazlığını Batuhan Nazikoğlu kazandı, Recep'i seçti; konseyde Şadi 6 oyla 6. aday oldu.",
   "teams": {
@@ -7072,8 +7128,7 @@ const EPISODES = [
   },
   "title": "Hindistan Cevizi Yemekleri ve Patlıcan Meftunesi Dokunulmazlığı",
   "week": "5. Hafta",
-  "weekday": "Cuma",
-  "pot": []
+  "weekday": "Cuma"
  },
  {
   "candidates": [
@@ -7104,6 +7159,7 @@ const EPISODES = [
    "Bahar süre bitiminde Muhammed'e pidesinden tattırdı (yasak, uyarı aldı).",
    "8 Eylül konsey sayıları tartışması ep059'a aittir; web kaydıyla çelişiyor gibi — burada iddia edilmedi."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "Pideler takım oyununu Mavi 9–1 kazandı (rekor skor). Kızılcık dokunulmazlığını Muhammed Yahya Haliloğlu kazandı, Tolgahan'ı seçti; konseyde Emre 7 oyla 4. aday oldu.",
   "teams": {
@@ -7134,8 +7190,7 @@ const EPISODES = [
   },
   "title": "Pideler ve Kızılcık Dokunulmazlığı",
   "week": "5. Hafta",
-  "weekday": "Perşembe",
-  "pot": []
+  "weekday": "Perşembe"
  },
  {
   "candidates": [],
@@ -7165,6 +7220,7 @@ const EPISODES = [
    "Ödülün niteliği [bulunamadı].",
    "Yusuf Usta (Akhisar) vefatı anıldı."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "Ödül oyunu: 1. turda Ege yemekleri pişirildi, oyun ortasında istasyon değişimi yapıldı; Kırmızı 5–4 kazandı. 2. turda (yalnızca Kırmızı) chili con carne yapıldı; Tolgahan Özden kazandı, Eyüp Can 2., Batuhan 3. oldu.",
   "teams": {
@@ -7195,8 +7251,7 @@ const EPISODES = [
   },
   "title": "Ödül Oyunu — Ege Yemekleri ve Chili con Carne",
   "week": "5. Hafta",
-  "weekday": "Çarşamba",
-  "pot": []
+  "weekday": "Çarşamba"
  },
  {
   "candidates": [
@@ -8003,82 +8058,40 @@ const EPISODES = [
   "weekday": "Perşembe"
  },
  {
-  "id": "2026-08-25",
-  "date": "25 Ağustos 2026",
-  "weekday": "Salı",
-  "week": "3. Hafta",
-  "title": "Fırın konsepti — Kırmızı 7-5",
-  "source": "transkript",
-  "summary": "3. hafta 1. takım oyunu: Fırın konsepti (13 ürün, 70 dk). Kırmızı 7-5 kazandı. Bireysel dokunulmazlık Shepherd's Pie — kazanan Simge Çıtak; adaylar Şadi (seçim) ve Nilay (oylama, 9 oy).",
-  "captains": {
-   "blue": "Emre İrkilmez",
-   "red": "Burçin Oğuz"
-  },
-  "teams": {
-   "blue": [
-    "Emre İrkilmez",
-    "Şadi Altınay",
-    "Elif Nilay Özgen",
-    "Tolga Çakuş",
-    "Kübra Satılmış",
-    "Şükran Boyraz",
-    "Hasan Alp Karabacak",
-    "Recep Batur",
-    "Simge Çıtak",
-    "Ayşe Nur İnal"
-   ],
-   "red": [
-    "Burçin Oğuz",
-    "Bahar Kaya",
-    "Armağan Kırant",
-    "Muhammed Yahya Haliloğlu",
-    "Nurten Ocak Tamer",
-    "Eyüp Can Güneş",
-    "Şiringül Kaya",
-    "Enes Vardar",
-    "Batuhan Nazikoğlu",
-    "Koray Saygı"
-   ]
-  },
-  "pot": [
-   "Şadi Altınay",
-   "Elif Nilay Özgen"
-  ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Fırın konsepti",
-    "detail": "13 ürün, 70 dk, her üründen 3 adet; sandviç düellosu iki takımın da sıfır sonrası dokunması nedeniyle iptal; Portakallı kek tadımı transkriptte yok",
-    "winner": "Kırmızı 7-5"
-   }
-  ],
-  "immunity": {
-   "name": "Shepherd's Pie",
-   "winner": "Simge Çıtak",
-   "detail": "Mavi takım; 2. Ayşe, 3. Şadi, 4. Recep; süre duyurulmadı"
-  },
   "candidates": [
    "Şadi Altınay",
    "Elif Nilay Özgen"
   ],
-  "notes": [
-   "Skor boşluğu: kurabiye sonrası 5-3, boyoz öncesi 6-4; bir puanın galibi bilinmiyor",
-   "Boyoz gecenin en iyi yemeği belirsizliği — Enes'in boyozu övüldü ama düelloyu Mavi kazandı",
-   "Konsey: Nilay 9, Hasan Alp 6, Kübra 3, Ayşe 1 (toplam 19/20)"
-  ]
- },
- {
-  "id": "2026-08-24",
-  "date": "24 Ağustos 2026",
-  "weekday": "Pazartesi",
-  "week": "3. Hafta",
-  "title": "Kaptanlık — Sütlaç",
-  "source": "transkript",
-  "summary": "3. hafta kaptanlık: Sütlaç (serbest usul, 40 dk). Kazanan Emre İrkilmez — Mavi kaptan; Kırmızı kaptan olarak Burçin Oğuz'u seçti.",
   "captains": {
    "blue": "Emre İrkilmez",
    "red": "Burçin Oğuz"
   },
+  "date": "25 Ağustos 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "13 ürün, 70 dk, her üründen 3 adet; sandviç düellosu iki takımın da sıfır sonrası dokunması nedeniyle iptal; Portakallı kek tadımı transkriptte yok",
+    "name": "Fırın konsepti",
+    "winner": "Kırmızı 7-5"
+   }
+  ],
+  "id": "2026-08-25",
+  "immunity": {
+   "detail": "Mavi takım; 2. Ayşe, 3. Şadi, 4. Recep; süre duyurulmadı",
+   "name": "Shepherd's Pie",
+   "winner": "Simge Çıtak"
+  },
+  "notes": [
+   "Skor boşluğu: kurabiye sonrası 5-3, boyoz öncesi 6-4; bir puanın galibi bilinmiyor",
+   "Boyoz gecenin en iyi yemeği belirsizliği — Enes'in boyozu övüldü ama düelloyu Mavi kazandı",
+   "Konsey: Nilay 9, Hasan Alp 6, Kübra 3, Ayşe 1 (toplam 19/20)"
+  ],
+  "pot": [
+   "Şadi Altınay",
+   "Elif Nilay Özgen"
+  ],
+  "source": "transkript",
+  "summary": "3. hafta 1. takım oyunu: Fırın konsepti (13 ürün, 70 dk). Kırmızı 7-5 kazandı. Bireysel dokunulmazlık Shepherd's Pie — kazanan Simge Çıtak; adaylar Şadi (seçim) ve Nilay (oylama, 9 oy).",
   "teams": {
    "blue": [
     "Emre İrkilmez",
@@ -8105,13 +8118,26 @@ const EPISODES = [
     "Koray Saygı"
    ]
   },
+  "title": "Fırın konsepti — Kırmızı 7-5",
+  "week": "3. Hafta",
+  "weekday": "Salı"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Emre İrkilmez",
+   "red": "Burçin Oğuz"
+  },
+  "date": "24 Ağustos 2026",
+  "eliminated": null,
   "games": [
    {
-    "name": "Sütlaç",
     "detail": "Serbest usul sütlaç, 40 dk; 2. Şükran, 3. Şadi, 4. Tolga, 5. [bulunamadı], 6. Nurten, 7. Ayşe",
+    "name": "Sütlaç",
     "winner": "Emre İrkilmez"
    }
   ],
+  "id": "2026-08-24",
   "immunity": null,
   "notes": [
    "5. sütlaç ismi duyuruda bozuk",
@@ -8119,48 +8145,40 @@ const EPISODES = [
    "Şadi seçim öncesi Emre'ye önceden yazılmış takım listesi uzattı"
   ],
   "pot": [],
-  "eliminated": null,
-  "candidates": []
- },
- {
-  "id": "2026-08-23",
-  "date": "23 Ağustos 2026",
-  "weekday": "Pazar",
-  "week": "2. Hafta",
-  "title": "Eleme — Gülbahar Meşe elendi",
   "source": "transkript",
-  "summary": "2. hafta eleme: Tur 1 patlıcan yaratıcılık (45 dk), Tur 2 Danilo Şef Ricciola (45 dk). Final Gülbahar vs Koray — elenen Gülbahar Meşe.",
-  "captains": {
-   "blue": "Muhammed Yahya Haliloğlu",
-   "red": "Şadi Altınay"
-  },
+  "summary": "3. hafta kaptanlık: Sütlaç (serbest usul, 40 dk). Kazanan Emre İrkilmez — Mavi kaptan; Kırmızı kaptan olarak Burçin Oğuz'u seçti.",
   "teams": {
    "blue": [
-    "Muhammed Yahya Haliloğlu",
-    "Gülbahar Meşe",
-    "Armağan Kırant",
-    "Ayşe Nur İnal",
-    "Hasan Alp Karabacak",
-    "Koray Saygı",
+    "Emre İrkilmez",
+    "Şadi Altınay",
+    "Elif Nilay Özgen",
+    "Tolga Çakuş",
+    "Kübra Satılmış",
     "Şükran Boyraz",
+    "Hasan Alp Karabacak",
     "Recep Batur",
     "Simge Çıtak",
-    "Enes Vardar"
+    "Ayşe Nur İnal"
    ],
    "red": [
-    "Şadi Altınay",
-    "Bahar Kaya",
-    "Nurten Ocak Tamer",
-    "Tolga Çakuş",
-    "Batuhan Nazikoğlu",
-    "Elif Nilay Özgen",
-    "Kübra Satılmış",
     "Burçin Oğuz",
+    "Bahar Kaya",
+    "Armağan Kırant",
+    "Muhammed Yahya Haliloğlu",
+    "Nurten Ocak Tamer",
+    "Eyüp Can Güneş",
     "Şiringül Kaya",
-    "Eyüp Can Güneş"
+    "Enes Vardar",
+    "Batuhan Nazikoğlu",
+    "Koray Saygı"
    ]
   },
-  "pot": [
+  "title": "Kaptanlık — Sütlaç",
+  "week": "3. Hafta",
+  "weekday": "Pazartesi"
+ },
+ {
+  "candidates": [
    "Ayşe Nur İnal",
    "Koray Saygı",
    "Gülbahar Meşe",
@@ -8170,73 +8188,30 @@ const EPISODES = [
    "Şükran Boyraz",
    "Armağan Kırant"
   ],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Şadi Altınay"
+  },
+  "date": "23 Ağustos 2026",
   "eliminated": "Gülbahar Meşe",
   "games": [
    {
-    "name": "Patlıcan yaratıcılık",
     "detail": "Tur 1, 45 dk; 1. Enes, 2. Armağan, 3. Şükran, 4. Ayşe güvenli",
+    "name": "Patlıcan yaratıcılık",
     "winner": "Enes Vardar"
    },
    {
-    "name": "Danilo Şef Ricciola",
     "detail": "Tur 2, 45 dk; trüf mantarlı ricotta dolgulu makarna; 1. Simge, 2. Recep güvenli; final Gülbahar vs Koray",
+    "name": "Danilo Şef Ricciola",
     "winner": "Simge Çıtak"
    }
   ],
+  "id": "2026-08-23",
   "immunity": null,
-  "candidates": [
-   "Ayşe Nur İnal",
-   "Koray Saygı",
-   "Gülbahar Meşe",
-   "Simge Çıtak",
-   "Recep Batur",
-   "Enes Vardar",
-   "Şükran Boyraz",
-   "Armağan Kırant"
-  ],
   "notes": [
    "Mavi hafta 2'de 4-0 kaybetti; potun tamamı Mavi",
    "Kaptan Muhammed potada değil (kaptan dokunulmazlığı); Hasan Alp potada değil (20 Ağustos dokunulmazlığı)"
-  ]
- },
- {
-  "id": "2026-08-22",
-  "date": "22 Ağustos 2026",
-  "weekday": "Cumartesi",
-  "week": "2. Hafta",
-  "title": "Trileçe düelloları — Kırmızı 7-3",
-  "source": "transkript",
-  "summary": "2. hafta 4. takım oyunu: Trileçe düelloları. Kırmızı 7-3 kazandı; hafta Kırmızı 4-0 (tarihte ilk). Bireysel dokunulmazlık Sıfır atık (45 dk) — kazanan Muhammed; adaylar Şükran (seçim) ve Armağan (oylama).",
-  "captains": {
-   "blue": "Muhammed Yahya Haliloğlu",
-   "red": "Şadi Altınay"
-  },
-  "teams": {
-   "blue": [
-    "Muhammed Yahya Haliloğlu",
-    "Gülbahar Meşe",
-    "Armağan Kırant",
-    "Ayşe Nur İnal",
-    "Hasan Alp Karabacak",
-    "Koray Saygı",
-    "Şükran Boyraz",
-    "Recep Batur",
-    "Simge Çıtak",
-    "Enes Vardar"
-   ],
-   "red": [
-    "Şadi Altınay",
-    "Bahar Kaya",
-    "Nurten Ocak Tamer",
-    "Tolga Çakuş",
-    "Batuhan Nazikoğlu",
-    "Elif Nilay Özgen",
-    "Kübra Satılmış",
-    "Burçin Oğuz",
-    "Şiringül Kaya",
-    "Eyüp Can Güneş"
-   ]
-  },
+  ],
   "pot": [
    "Ayşe Nur İnal",
    "Koray Saygı",
@@ -8247,40 +8222,8 @@ const EPISODES = [
    "Şükran Boyraz",
    "Armağan Kırant"
   ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Trileçe",
-    "detail": "Düello formatı; ilk 6 puanı alan kazanır; Nurten-Armağan ve Bahar-Ayşe düelloları gösterilmedi; gecenin en iyi trileçesi Şadi'nin",
-    "winner": "Kırmızı 7-3"
-   }
-  ],
-  "immunity": {
-   "name": "Sıfır atık",
-   "winner": "Muhammed Yahya Haliloğlu",
-   "detail": "45 dk, Mavi takım; 2. Armağan, 3. Şükran, 4. Hasan Alp"
-  },
-  "candidates": [
-   "Şükran Boyraz",
-   "Armağan Kırant"
-  ],
-  "notes": [
-   "Konseyde kişi başı tek oy, yalnızca Hasan Alp ile Armağan arasında; final Armağan 7, Hasan Alp 3",
-   "Nurten-Armağan ve Bahar-Ayşe düelloları gösterilmedi — bireysel galip yok"
-  ]
- },
- {
-  "id": "2026-08-21",
-  "date": "21 Ağustos 2026",
-  "weekday": "Cuma",
-  "week": "2. Hafta",
-  "title": "Akdeniz lezzetleri — Kırmızı 5-4",
   "source": "transkript",
-  "summary": "2. hafta 3. takım oyunu: Akdeniz lezzetleri (9 yemek). Kırmızı 5-4 kazandı. Bireysel dokunulmazlık Eli böğründe (45 dk) — kazanan Şükran Boyraz; adaylar Recep (seçim) ve Enes (oylama, 9 oy).",
-  "captains": {
-   "blue": "Muhammed Yahya Haliloğlu",
-   "red": "Şadi Altınay"
-  },
+  "summary": "2. hafta eleme: Tur 1 patlıcan yaratıcılık (45 dk), Tur 2 Danilo Şef Ricciola (45 dk). Final Gülbahar vs Koray — elenen Gülbahar Meşe.",
   "teams": {
    "blue": [
     "Muhammed Yahya Haliloğlu",
@@ -8307,49 +8250,119 @@ const EPISODES = [
     "Eyüp Can Güneş"
    ]
   },
+  "title": "Eleme — Gülbahar Meşe elendi",
+  "week": "2. Hafta",
+  "weekday": "Pazar"
+ },
+ {
+  "candidates": [
+   "Şükran Boyraz",
+   "Armağan Kırant"
+  ],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Şadi Altınay"
+  },
+  "date": "22 Ağustos 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Düello formatı; ilk 6 puanı alan kazanır; Nurten-Armağan ve Bahar-Ayşe düelloları gösterilmedi; gecenin en iyi trileçesi Şadi'nin",
+    "name": "Trileçe",
+    "winner": "Kırmızı 7-3"
+   }
+  ],
+  "id": "2026-08-22",
+  "immunity": {
+   "detail": "45 dk, Mavi takım; 2. Armağan, 3. Şükran, 4. Hasan Alp",
+   "name": "Sıfır atık",
+   "winner": "Muhammed Yahya Haliloğlu"
+  },
+  "notes": [
+   "Konseyde kişi başı tek oy, yalnızca Hasan Alp ile Armağan arasında; final Armağan 7, Hasan Alp 3",
+   "Nurten-Armağan ve Bahar-Ayşe düelloları gösterilmedi — bireysel galip yok"
+  ],
   "pot": [
    "Ayşe Nur İnal",
    "Koray Saygı",
    "Gülbahar Meşe",
    "Simge Çıtak",
    "Recep Batur",
-   "Enes Vardar"
+   "Enes Vardar",
+   "Şükran Boyraz",
+   "Armağan Kırant"
   ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Akdeniz lezzetleri",
-    "detail": "9 yemek; Davut Paşa köfte Kübra'nın — gecenin tabağı olarak önerildi (koşullu); Pastel de nata Kırmızı aşçısı bilinmiyor",
-    "winner": "Kırmızı 5-4"
-   }
-  ],
-  "immunity": {
-   "name": "Eli böğründe",
-   "winner": "Şükran Boyraz",
-   "detail": "45 dk, Mavi takım; açık farkla kazandı; 2./3./4. açıklanmadı"
+  "source": "transkript",
+  "summary": "2. hafta 4. takım oyunu: Trileçe düelloları. Kırmızı 7-3 kazandı; hafta Kırmızı 4-0 (tarihte ilk). Bireysel dokunulmazlık Sıfır atık (45 dk) — kazanan Muhammed; adaylar Şükran (seçim) ve Armağan (oylama).",
+  "teams": {
+   "blue": [
+    "Muhammed Yahya Haliloğlu",
+    "Gülbahar Meşe",
+    "Armağan Kırant",
+    "Ayşe Nur İnal",
+    "Hasan Alp Karabacak",
+    "Koray Saygı",
+    "Şükran Boyraz",
+    "Recep Batur",
+    "Simge Çıtak",
+    "Enes Vardar"
+   ],
+   "red": [
+    "Şadi Altınay",
+    "Bahar Kaya",
+    "Nurten Ocak Tamer",
+    "Tolga Çakuş",
+    "Batuhan Nazikoğlu",
+    "Elif Nilay Özgen",
+    "Kübra Satılmış",
+    "Burçin Oğuz",
+    "Şiringül Kaya",
+    "Eyüp Can Güneş"
+   ]
   },
+  "title": "Trileçe düelloları — Kırmızı 7-3",
+  "week": "2. Hafta",
+  "weekday": "Cumartesi"
+ },
+ {
   "candidates": [
    "Recep Batur",
    "Enes Vardar"
   ],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Şadi Altınay"
+  },
+  "date": "21 Ağustos 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 yemek; Davut Paşa köfte Kübra'nın — gecenin tabağı olarak önerildi (koşullu); Pastel de nata Kırmızı aşçısı bilinmiyor",
+    "name": "Akdeniz lezzetleri",
+    "winner": "Kırmızı 5-4"
+   }
+  ],
+  "id": "2026-08-21",
+  "immunity": {
+   "detail": "45 dk, Mavi takım; açık farkla kazandı; 2./3./4. açıklanmadı",
+   "name": "Eli böğründe",
+   "winner": "Şükran Boyraz"
+  },
   "notes": [
    "Konsey: Enes 9, Hasan Alp 6, Armağan 3, Muhammed 1 (toplam 19/20)",
    "Düzeltme: 21 Ağustos konseyinde Muhammed'e oy veren yalnızca Enes (Armağan değil)",
    "Gruplaşma tartışması"
-  ]
- },
- {
-  "id": "2026-08-20",
-  "date": "20 Ağustos 2026",
-  "weekday": "Perşembe",
-  "week": "2. Hafta",
-  "title": "Zeytinyağlılar — Kırmızı 6-4",
+  ],
+  "pot": [
+   "Ayşe Nur İnal",
+   "Koray Saygı",
+   "Gülbahar Meşe",
+   "Simge Çıtak",
+   "Recep Batur",
+   "Enes Vardar"
+  ],
   "source": "transkript",
-  "summary": "2. hafta 2. takım oyunu: Zeytinyağlılar (10 düello). Kırmızı 6-4 kazandı. Bireysel dokunulmazlık Armut (45 dk) — kazanan Hasan Alp Karabacak; adaylar Gülbahar (seçim) ve Simge (oylama, 7 oy).",
-  "captains": {
-   "blue": "Muhammed Yahya Haliloğlu",
-   "red": "Şadi Altınay"
-  },
+  "summary": "2. hafta 3. takım oyunu: Akdeniz lezzetleri (9 yemek). Kırmızı 5-4 kazandı. Bireysel dokunulmazlık Eli böğründe (45 dk) — kazanan Şükran Boyraz; adaylar Recep (seçim) ve Enes (oylama, 9 oy).",
   "teams": {
    "blue": [
     "Muhammed Yahya Haliloğlu",
@@ -8376,46 +8389,46 @@ const EPISODES = [
     "Eyüp Can Güneş"
    ]
   },
+  "title": "Akdeniz lezzetleri — Kırmızı 5-4",
+  "week": "2. Hafta",
+  "weekday": "Cuma"
+ },
+ {
+  "candidates": [
+   "Gülbahar Meşe",
+   "Simge Çıtak"
+  ],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Şadi Altınay"
+  },
+  "date": "20 Ağustos 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "10 düello, 5 çeşit x 2; gecenin yemeği Muhammed ile Batuhan'ın ıspanak kökü arasında tartışıldı, sonuçsuz",
+    "name": "Zeytinyağlılar",
+    "winner": "Kırmızı 6-4"
+   }
+  ],
+  "id": "2026-08-20",
+  "immunity": {
+   "detail": "45 dk, Mavi takım; 2. Muhammed; 3. [bulunamadı]",
+   "name": "Armut",
+   "winner": "Hasan Alp Karabacak"
+  },
+  "notes": [
+   "Konsey: Simge 7, Armağan 5, Recep 5, Enes 2, Şükran 1",
+   "D3 sarma galip ismi duyuruda bozuk (Kübra olarak kaydedildi, orta güven)"
+  ],
   "pot": [
    "Ayşe Nur İnal",
    "Koray Saygı",
    "Gülbahar Meşe",
    "Simge Çıtak"
   ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Zeytinyağlılar",
-    "detail": "10 düello, 5 çeşit x 2; gecenin yemeği Muhammed ile Batuhan'ın ıspanak kökü arasında tartışıldı, sonuçsuz",
-    "winner": "Kırmızı 6-4"
-   }
-  ],
-  "immunity": {
-   "name": "Armut",
-   "winner": "Hasan Alp Karabacak",
-   "detail": "45 dk, Mavi takım; 2. Muhammed; 3. [bulunamadı]"
-  },
-  "candidates": [
-   "Gülbahar Meşe",
-   "Simge Çıtak"
-  ],
-  "notes": [
-   "Konsey: Simge 7, Armağan 5, Recep 5, Enes 2, Şükran 1",
-   "D3 sarma galip ismi duyuruda bozuk (Kübra olarak kaydedildi, orta güven)"
-  ]
- },
- {
-  "id": "2026-08-19",
-  "date": "19 Ağustos 2026",
-  "weekday": "Çarşamba",
-  "week": "2. Hafta",
-  "title": "Mangal — Kırmızı 6-3",
   "source": "transkript",
-  "summary": "2. hafta 1. takım oyunu: Mangal (9 yemek). Kırmızı 6-3 kazandı. Bireysel dokunulmazlık Paris Brest (45 dk) — kazanan Armağan Kırant; adaylar Ayşe (seçim) ve Koray (oylama, 7 oy).",
-  "captains": {
-   "blue": "Muhammed Yahya Haliloğlu",
-   "red": "Şadi Altınay"
-  },
+  "summary": "2. hafta 2. takım oyunu: Zeytinyağlılar (10 düello). Kırmızı 6-4 kazandı. Bireysel dokunulmazlık Armut (45 dk) — kazanan Hasan Alp Karabacak; adaylar Gülbahar (seçim) ve Simge (oylama, 7 oy).",
   "teams": {
    "blue": [
     "Muhammed Yahya Haliloğlu",
@@ -8442,44 +8455,44 @@ const EPISODES = [
     "Eyüp Can Güneş"
    ]
   },
+  "title": "Zeytinyağlılar — Kırmızı 6-4",
+  "week": "2. Hafta",
+  "weekday": "Perşembe"
+ },
+ {
+  "candidates": [
+   "Ayşe Nur İnal",
+   "Koray Saygı"
+  ],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Şadi Altınay"
+  },
+  "date": "19 Ağustos 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 yemek; süre duyurulmadı",
+    "name": "Mangal",
+    "winner": "Kırmızı 6-3"
+   }
+  ],
+  "id": "2026-08-19",
+  "immunity": {
+   "detail": "45 dk, Mavi takım; 2. Muhammed, 3. Enes, 4. Gülbahar",
+   "name": "Paris Brest",
+   "winner": "Armağan Kırant"
+  },
+  "notes": [
+   "Konsey: Koray 7, Şükran 5, Hasan Alp 4, Gül 1, Simge 1, Recep 1 (toplam 19/20)",
+   "D9 Yağlı kara galibi orta güven"
+  ],
   "pot": [
    "Ayşe Nur İnal",
    "Koray Saygı"
   ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Mangal",
-    "detail": "9 yemek; süre duyurulmadı",
-    "winner": "Kırmızı 6-3"
-   }
-  ],
-  "immunity": {
-   "name": "Paris Brest",
-   "winner": "Armağan Kırant",
-   "detail": "45 dk, Mavi takım; 2. Muhammed, 3. Enes, 4. Gülbahar"
-  },
-  "candidates": [
-   "Ayşe Nur İnal",
-   "Koray Saygı"
-  ],
-  "notes": [
-   "Konsey: Koray 7, Şükran 5, Hasan Alp 4, Gül 1, Simge 1, Recep 1 (toplam 19/20)",
-   "D9 Yağlı kara galibi orta güven"
-  ]
- },
- {
-  "id": "2026-08-17",
-  "date": "17 Ağustos 2026",
-  "weekday": "Pazartesi",
-  "week": "2. Hafta",
-  "title": "Kaptanlık — Tepsi pizza",
   "source": "transkript",
-  "summary": "2. hafta kaptanlık: Tepsi pizza (serbest/yaratıcı). Kazanan Muhammed Yahya Haliloğlu — Mavi kaptan; Kırmızı kaptan olarak Şadi Altınay'ı seçti.",
-  "captains": {
-   "blue": "Muhammed Yahya Haliloğlu",
-   "red": "Şadi Altınay"
-  },
+  "summary": "2. hafta 1. takım oyunu: Mangal (9 yemek). Kırmızı 6-3 kazandı. Bireysel dokunulmazlık Paris Brest (45 dk) — kazanan Armağan Kırant; adaylar Ayşe (seçim) ve Koray (oylama, 7 oy).",
   "teams": {
    "blue": [
     "Muhammed Yahya Haliloğlu",
@@ -8506,61 +8519,66 @@ const EPISODES = [
     "Eyüp Can Güneş"
    ]
   },
+  "title": "Mangal — Kırmızı 6-3",
+  "week": "2. Hafta",
+  "weekday": "Çarşamba"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Muhammed Yahya Haliloğlu",
+   "red": "Şadi Altınay"
+  },
+  "date": "17 Ağustos 2026",
+  "eliminated": null,
   "games": [
    {
-    "name": "Tepsi pizza",
     "detail": "Serbest/yaratıcı pizza; süre duyurulmadı; ilk 8: Muhammed, Eyüp Can, Ayşe, Burçin, Bahar, Şadi, Şükran, Tolga",
+    "name": "Tepsi pizza",
     "winner": "Muhammed Yahya Haliloğlu"
    }
   ],
+  "id": "2026-08-17",
   "immunity": null,
   "notes": [
    "ASR seçim sırası bozuk — final takımlar 19 Ağustos ile doğrulandı",
    "20 kişi: 19 kalan ana kadro + Recep Batur (yedek-1, 15.08.2026'da girdi)"
   ],
   "pot": [],
-  "eliminated": null,
-  "candidates": []
- },
- {
-  "id": "2026-08-16",
-  "date": "16 Ağustos 2026",
-  "weekday": "Pazar",
-  "week": "1. Hafta",
-  "title": "Eleme — Demirhan Ali Tekin elendi",
   "source": "transkript",
-  "summary": "1. hafta eleme: Tur 1 domates yaratıcılık (45 dk), Tur 2 Mehmet Şef Kırlangıç yüzgeci çorbası. Finalde Enes 3., Demirhan 4. — elenen Demirhan Ali Tekin (sezonun ilk eleneni).",
-  "captains": {
-   "blue": "Burçin Oğuz",
-   "red": "Ayşe Nur İnal"
-  },
+  "summary": "2. hafta kaptanlık: Tepsi pizza (serbest/yaratıcı). Kazanan Muhammed Yahya Haliloğlu — Mavi kaptan; Kırmızı kaptan olarak Şadi Altınay'ı seçti.",
   "teams": {
    "blue": [
-    "Burçin Oğuz",
-    "Batuhan Nazikoğlu",
-    "Bahar Kaya",
-    "Kübra Satılmış",
-    "Tolga Çakuş",
-    "Eyüp Can Güneş",
+    "Muhammed Yahya Haliloğlu",
+    "Gülbahar Meşe",
+    "Armağan Kırant",
+    "Ayşe Nur İnal",
     "Hasan Alp Karabacak",
-    "Elif Nilay Özgen",
-    "Demirhan Ali Tekin",
-    "Şiringül Kaya"
+    "Koray Saygı",
+    "Şükran Boyraz",
+    "Recep Batur",
+    "Simge Çıtak",
+    "Enes Vardar"
    ],
    "red": [
-    "Ayşe Nur İnal",
-    "Armağan Kırant",
-    "Muhammed Yahya Haliloğlu",
-    "Enes Vardar",
-    "Simge Çıtak",
-    "Şükran Boyraz",
-    "Gülbahar Meşe",
-    "Koray Saygı",
+    "Şadi Altınay",
+    "Bahar Kaya",
     "Nurten Ocak Tamer",
-    "Şadi Altınay"
+    "Tolga Çakuş",
+    "Batuhan Nazikoğlu",
+    "Elif Nilay Özgen",
+    "Kübra Satılmış",
+    "Burçin Oğuz",
+    "Şiringül Kaya",
+    "Eyüp Can Güneş"
    ]
   },
-  "pot": [
+  "title": "Kaptanlık — Tepsi pizza",
+  "week": "2. Hafta",
+  "weekday": "Pazartesi"
+ },
+ {
+  "candidates": [
    "Batuhan Nazikoğlu",
    "Demirhan Ali Tekin",
    "Burçin Oğuz",
@@ -8570,47 +8588,42 @@ const EPISODES = [
    "Simge Çıtak",
    "Enes Vardar"
   ],
+  "captains": {
+   "blue": "Burçin Oğuz",
+   "red": "Ayşe Nur İnal"
+  },
+  "date": "16 Ağustos 2026",
   "eliminated": "Demirhan Ali Tekin",
   "games": [
    {
-    "name": "Domates yaratıcılık",
     "detail": "Tur 1, 45 dk; 1. Nilay, 2. Simge, 3. Batuhan, 4. Kübra güvenli",
+    "name": "Domates yaratıcılık",
     "winner": "Elif Nilay Özgen"
    },
    {
-    "name": "Kırlangıç yüzgeci çorbası",
     "detail": "Tur 2, Mehmet Şef; 1. Tolga, 2. Burçin, 3. Enes güvenli; 4. Demirhan elendi",
+    "name": "Kırlangıç yüzgeci çorbası",
     "winner": "Tolga Çakuş"
    }
   ],
+  "id": "2026-08-16",
   "immunity": null,
-  "candidates": [
-   "Batuhan Nazikoğlu",
-   "Demirhan Ali Tekin",
-   "Burçin Oğuz",
-   "Elif Nilay Özgen",
-   "Kübra Satılmış",
-   "Tolga Çakuş",
-   "Simge Çıtak",
-   "Enes Vardar"
-  ],
   "notes": [
    "Tur 1 2./3. sıra güveni orta",
    "Açılıştaki uzun konsey tartışması 11-14 Ağustos'a aittir"
-  ]
- },
- {
-  "id": "2026-08-14",
-  "date": "14 Ağustos 2026",
-  "weekday": "Cuma",
-  "week": "1. Hafta",
-  "title": "Salatalar — Mavi 6-3",
+  ],
+  "pot": [
+   "Batuhan Nazikoğlu",
+   "Demirhan Ali Tekin",
+   "Burçin Oğuz",
+   "Elif Nilay Özgen",
+   "Kübra Satılmış",
+   "Tolga Çakuş",
+   "Simge Çıtak",
+   "Enes Vardar"
+  ],
   "source": "transkript",
-  "summary": "1. hafta 4. takım oyunu: Salatalar (10 salata, 30 dk). Mavi 6-3 kazandı — haftanın ilk Mavi galibiyeti; hafta finali Kırmızı 3-1. Bireysel dokunulmazlık Sıfır atık — kazanan Muhammed Yahya Haliloğlu; adaylar Simge (seçim) ve Enes (oylama, 9 oy).",
-  "captains": {
-   "blue": "Burçin Oğuz",
-   "red": "Ayşe Nur İnal"
-  },
+  "summary": "1. hafta eleme: Tur 1 domates yaratıcılık (45 dk), Tur 2 Mehmet Şef Kırlangıç yüzgeci çorbası. Finalde Enes 3., Demirhan 4. — elenen Demirhan Ali Tekin (sezonun ilk eleneni).",
   "teams": {
    "blue": [
     "Burçin Oğuz",
@@ -8637,6 +8650,38 @@ const EPISODES = [
     "Şadi Altınay"
    ]
   },
+  "title": "Eleme — Demirhan Ali Tekin elendi",
+  "week": "1. Hafta",
+  "weekday": "Pazar"
+ },
+ {
+  "candidates": [
+   "Simge Çıtak",
+   "Enes Vardar"
+  ],
+  "captains": {
+   "blue": "Burçin Oğuz",
+   "red": "Ayşe Nur İnal"
+  },
+  "date": "14 Ağustos 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "10 salata, 30 dk; Niçoise düellosunda puan yok (0-0); D1 ve D10 galibi orta güven",
+    "name": "Salatalar",
+    "winner": "Mavi 6-3"
+   }
+  ],
+  "id": "2026-08-14",
+  "immunity": {
+   "detail": "Kırmızı takım; süre duyurulmadı; ilk 3'e çağrılanlar Şadi ve Şükran (2./3. sırası açıklanmadı)",
+   "name": "Sıfır atık",
+   "winner": "Muhammed Yahya Haliloğlu"
+  },
+  "notes": [
+   "Konsey: Enes 9, Koray 5, Şükran 3, Şadi 1 (+2 oy net değil)",
+   "Kırmızı konsey ön anlaşması (istatistik temelli) tartışması"
+  ],
   "pot": [
    "Batuhan Nazikoğlu",
    "Demirhan Ali Tekin",
@@ -8647,40 +8692,8 @@ const EPISODES = [
    "Simge Çıtak",
    "Enes Vardar"
   ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Salatalar",
-    "detail": "10 salata, 30 dk; Niçoise düellosunda puan yok (0-0); D1 ve D10 galibi orta güven",
-    "winner": "Mavi 6-3"
-   }
-  ],
-  "immunity": {
-   "name": "Sıfır atık",
-   "winner": "Muhammed Yahya Haliloğlu",
-   "detail": "Kırmızı takım; süre duyurulmadı; ilk 3'e çağrılanlar Şadi ve Şükran (2./3. sırası açıklanmadı)"
-  },
-  "candidates": [
-   "Simge Çıtak",
-   "Enes Vardar"
-  ],
-  "notes": [
-   "Konsey: Enes 9, Koray 5, Şükran 3, Şadi 1 (+2 oy net değil)",
-   "Kırmızı konsey ön anlaşması (istatistik temelli) tartışması"
-  ]
- },
- {
-  "id": "2026-08-13",
-  "date": "13 Ağustos 2026",
-  "weekday": "Perşembe",
-  "week": "1. Hafta",
-  "title": "Meksika mutfağı — Kırmızı 5-3",
   "source": "transkript",
-  "summary": "1. hafta 3. takım oyunu: Meksika mutfağı (9 yemek). Kırmızı 5-3 kazandı. Bireysel dokunulmazlık Bıçak arası (30 dk) — kazanan Eyüp Can Güneş; adaylar Kübra (seçim) ve Tolga (oylama, 9 oy).",
-  "captains": {
-   "blue": "Burçin Oğuz",
-   "red": "Ayşe Nur İnal"
-  },
+  "summary": "1. hafta 4. takım oyunu: Salatalar (10 salata, 30 dk). Mavi 6-3 kazandı — haftanın ilk Mavi galibiyeti; hafta finali Kırmızı 3-1. Bireysel dokunulmazlık Sıfır atık — kazanan Muhammed Yahya Haliloğlu; adaylar Simge (seçim) ve Enes (oylama, 9 oy).",
   "teams": {
    "blue": [
     "Burçin Oğuz",
@@ -8707,49 +8720,49 @@ const EPISODES = [
     "Şadi Altınay"
    ]
   },
-  "pot": [
-   "Batuhan Nazikoğlu",
-   "Demirhan Ali Tekin",
-   "Elif Nilay Özgen",
-   "Burçin Oğuz",
-   "Kübra Satılmış",
-   "Tolga Çakuş"
-  ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Meksika mutfağı",
-    "detail": "9 yemek, menü formatı; mole düellosu iki takımda da tavuk çiğ olduğu için iptal; Nurten'in Chiles en Nogada'sı gecenin yemeği",
-    "winner": "Kırmızı 5-3"
-   }
-  ],
-  "immunity": {
-   "name": "Bıçak arası",
-   "winner": "Eyüp Can Güneş",
-   "detail": "30 dk, Mavi takım; 2. Tolga, 3. Bahar"
-  },
+  "title": "Salatalar — Mavi 6-3",
+  "week": "1. Hafta",
+  "weekday": "Cuma"
+ },
+ {
   "candidates": [
    "Kübra Satılmış",
    "Tolga Çakuş"
   ],
+  "captains": {
+   "blue": "Burçin Oğuz",
+   "red": "Ayşe Nur İnal"
+  },
+  "date": "13 Ağustos 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 yemek, menü formatı; mole düellosu iki takımda da tavuk çiğ olduğu için iptal; Nurten'in Chiles en Nogada'sı gecenin yemeği",
+    "name": "Meksika mutfağı",
+    "winner": "Kırmızı 5-3"
+   }
+  ],
+  "id": "2026-08-13",
+  "immunity": {
+   "detail": "30 dk, Mavi takım; 2. Tolga, 3. Bahar",
+   "name": "Bıçak arası",
+   "winner": "Eyüp Can Güneş"
+  },
   "notes": [
    "Çorba dökülmesi tartışması",
    "Mavi'nin takolarında karides yoktu (arabada kayboldu)",
    "Tamales galibi orta güven"
-  ]
- },
- {
-  "id": "2026-08-12",
-  "date": "12 Ağustos 2026",
-  "weekday": "Çarşamba",
-  "week": "1. Hafta",
-  "title": "Tulumba tatlısı — Kırmızı 7-3",
+  ],
+  "pot": [
+   "Batuhan Nazikoğlu",
+   "Demirhan Ali Tekin",
+   "Elif Nilay Özgen",
+   "Burçin Oğuz",
+   "Kübra Satılmış",
+   "Tolga Çakuş"
+  ],
   "source": "transkript",
-  "summary": "1. hafta 2. takım oyunu: Tulumba tatlısı (10 düello, 45 dk). Kırmızı 7-3 kazandı. Bireysel dokunulmazlık Semizotu — kazanan Hasan Alp Karabacak (galip çelişkisi notu ile); adaylar Nilay (seçim) ve Burçin (oylama, 7 oy).",
-  "captains": {
-   "blue": "Burçin Oğuz",
-   "red": "Ayşe Nur İnal"
-  },
+  "summary": "1. hafta 3. takım oyunu: Meksika mutfağı (9 yemek). Kırmızı 5-3 kazandı. Bireysel dokunulmazlık Bıçak arası (30 dk) — kazanan Eyüp Can Güneş; adaylar Kübra (seçim) ve Tolga (oylama, 9 oy).",
   "teams": {
    "blue": [
     "Burçin Oğuz",
@@ -8776,47 +8789,47 @@ const EPISODES = [
     "Şadi Altınay"
    ]
   },
+  "title": "Meksika mutfağı — Kırmızı 5-3",
+  "week": "1. Hafta",
+  "weekday": "Perşembe"
+ },
+ {
+  "candidates": [
+   "Elif Nilay Özgen",
+   "Burçin Oğuz"
+  ],
+  "captains": {
+   "blue": "Burçin Oğuz",
+   "red": "Ayşe Nur İnal"
+  },
+  "date": "12 Ağustos 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "10 düello, herkes aynı yemek, 45 dk; gecenin tulumbası isimlendirilmedi",
+    "name": "Tulumba tatlısı",
+    "winner": "Kırmızı 7-3"
+   }
+  ],
+  "id": "2026-08-12",
+  "immunity": {
+   "detail": "Mavi takım; 2. Kübra, 3. Nilay; süre duyurulmadı; GALİP ÇELİŞKİSİ: resmî duyuru Hasan Alp diyor ama Kübra lehine cümleler var",
+   "name": "Semizotu",
+   "winner": "Hasan Alp Karabacak"
+  },
+  "notes": [
+   "Dokunulmazlık galibi çelişkisi — Hasan Alp olarak kaydedildi, güven orta",
+   "D8/D9 galip isimleri bozuk (skor matematiğiyle çıkarım)",
+   "teams_weeks1-12.csv Hafta 1'de Batuhan yok, Ayşe yanlış takımda, Armağan yanlış kaptan"
+  ],
   "pot": [
    "Batuhan Nazikoğlu",
    "Demirhan Ali Tekin",
    "Elif Nilay Özgen",
    "Burçin Oğuz"
   ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "Tulumba tatlısı",
-    "detail": "10 düello, herkes aynı yemek, 45 dk; gecenin tulumbası isimlendirilmedi",
-    "winner": "Kırmızı 7-3"
-   }
-  ],
-  "immunity": {
-   "name": "Semizotu",
-   "winner": "Hasan Alp Karabacak",
-   "detail": "Mavi takım; 2. Kübra, 3. Nilay; süre duyurulmadı; GALİP ÇELİŞKİSİ: resmî duyuru Hasan Alp diyor ama Kübra lehine cümleler var"
-  },
-  "candidates": [
-   "Elif Nilay Özgen",
-   "Burçin Oğuz"
-  ],
-  "notes": [
-   "Dokunulmazlık galibi çelişkisi — Hasan Alp olarak kaydedildi, güven orta",
-   "D8/D9 galip isimleri bozuk (skor matematiğiyle çıkarım)",
-   "teams_weeks1-12.csv Hafta 1'de Batuhan yok, Ayşe yanlış takımda, Armağan yanlış kaptan"
-  ]
- },
- {
-  "id": "2026-08-11",
-  "date": "11 Ağustos 2026",
-  "weekday": "Salı",
-  "title": "1. Hafta 1. Takım Oyunu — Esnaf Lokantası Yaz Yemekleri",
   "source": "transkript",
-  "week": "1. Hafta",
-  "summary": "Sezonun ilk takım oyunu: esnaf lokantası yaz yemekleri (9 yemek). Kırmızı takım 6-3 kazandı; gecenin yemeği Enes'in güveçte taze fasulyesi oldu. Kaybeden Mavi takım bireysel dokunulmazlık oynadı (kızarmış pilav): Nilay kazandı ve Batuhan'ı potaya gönderdi. Konseyde Demirhan 6 oyla 2. aday oldu. Pota: Batuhan, Demirhan.",
-  "captains": {
-   "blue": "Burçin Oğuz",
-   "red": "Ayşe Nur İnal"
-  },
+  "summary": "1. hafta 2. takım oyunu: Tulumba tatlısı (10 düello, 45 dk). Kırmızı 7-3 kazandı. Bireysel dokunulmazlık Semizotu — kazanan Hasan Alp Karabacak (galip çelişkisi notu ile); adaylar Nilay (seçim) ve Burçin (oylama, 7 oy).",
   "teams": {
    "blue": [
     "Burçin Oğuz",
@@ -8843,52 +8856,52 @@ const EPISODES = [
     "Şadi Altınay"
    ]
   },
-  "pot": [
-   "Batuhan Nazikoğlu",
-   "Demirhan Ali Tekin"
-  ],
-  "eliminated": null,
-  "games": [
-   {
-    "name": "esnaf lokantası yaz yemekleri",
-    "detail": "9 yemek: soğuk ayran aşı çorbası, imam bayıldı (3 adet), güveçte taze fasulye, bahar pilavı, terbiyeli kabak dolması, etli pazı sarma (12 adet), sebzeli fırın köfte (1 tepsi), şeftali kompostosu (3 adet), vişneli muhallebi (3 adet); süre transkriptte yok; skor Kırmızı 6 - Mavi 3",
-    "winner": "Kırmızı takım"
-   },
-   {
-    "name": "kızarmış pilav (bireysel dokunulmazlık)",
-    "detail": "Çin usulü kızarmış pilav / egg fried rice; Mavi takım (10 kişi); süre transkriptte yok; ilk 3: Bahar, Eyüp Can, Demirhan; final: Demirhan vs Nilay",
-    "winner": "Elif Nilay Özgen"
-   }
-  ],
-  "immunity": {
-   "name": "kızarmış pilav",
-   "winner": "Elif Nilay Özgen",
-   "detail": "'Açık ara en iyi Fried Rice' — çıtır çıtırlık, soslar dengeli; sezonun ilk bireysel dokunulmazlığı"
-  },
+  "title": "Tulumba tatlısı — Kırmızı 7-3",
+  "week": "1. Hafta",
+  "weekday": "Çarşamba"
+ },
+ {
   "candidates": [
    "Batuhan Nazikoğlu",
    "Demirhan Ali Tekin"
   ],
+  "captains": {
+   "blue": "Burçin Oğuz",
+   "red": "Ayşe Nur İnal"
+  },
+  "date": "11 Ağustos 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "9 yemek: soğuk ayran aşı çorbası, imam bayıldı (3 adet), güveçte taze fasulye, bahar pilavı, terbiyeli kabak dolması, etli pazı sarma (12 adet), sebzeli fırın köfte (1 tepsi), şeftali kompostosu (3 adet), vişneli muhallebi (3 adet); süre transkriptte yok; skor Kırmızı 6 - Mavi 3",
+    "name": "esnaf lokantası yaz yemekleri",
+    "winner": "Kırmızı takım"
+   },
+   {
+    "detail": "Çin usulü kızarmış pilav / egg fried rice; Mavi takım (10 kişi); süre transkriptte yok; ilk 3: Bahar, Eyüp Can, Demirhan; final: Demirhan vs Nilay",
+    "name": "kızarmış pilav (bireysel dokunulmazlık)",
+    "winner": "Elif Nilay Özgen"
+   }
+  ],
+  "id": "2026-08-11",
+  "immunity": {
+   "detail": "'Açık ara en iyi Fried Rice' — çıtır çıtırlık, soslar dengeli; sezonun ilk bireysel dokunulmazlığı",
+   "name": "kızarmış pilav",
+   "winner": "Elif Nilay Özgen"
+  },
   "notes": [
    "Yemek yemek skor: ayran aşı Mavi, imam bayıldı Kırmızı, fasulye Kırmızı (gecenin yemeği), bahar pilavı Mavi, kabak dolması Kırmızı, pazı sarma Kırmızı, fırın köfte Mavi, komposto Kırmızı, muhallebi Kırmızı.",
    "❓ Ayran aşı kazananı Bahar (Mavi) — orta güven (hüküm cümlesi bozuk; skor ilerlemesi destekliyor).",
    "❓ Dokunulmazlıkta iki kimliksiz tadım (karides+tavuk oyster soslu; dana chorizo'lu) Bahar ile Eyüp Can'a ait olmalı — hangi tabağın kimin olduğu bilinmiyor.",
    "Konsey final sayımı: Demirhan 6, Tolga 5, Kübra 5, Şiringül 4 (20 oy). Bilinen oylar: Demirhan→Tolga+Kübra; Bahar→Şiringül+Demirhan; Nilay→Kübra+Demirhan; Burçin→Demirhan+Şiringül; Batuhan→Tolga+?; Eyüp Can→Kübra+Şiringül (orta); Şiringül→Tolga+Kübra (orta); Tolga→Demirhan+?; Kübra→? (Armağan'a oy verdiği söylendi — Armağan Kırmızı'da, geçersiz); Hasan Alp→? Ara sayımlar ASR'de tutarsız, final sayım esas alındı.",
    "Bölüm açılışı 10.08 özeti + Şadi tartışması — bilgiler 10.08'e aittir."
-  ]
- },
- {
-  "id": "2026-08-10",
-  "date": "10 Ağustos 2026",
-  "weekday": "Pazartesi",
-  "title": "1. Hafta Kaptanlık — Menemen",
+  ],
+  "pot": [
+   "Batuhan Nazikoğlu",
+   "Demirhan Ali Tekin"
+  ],
   "source": "transkript",
-  "week": "1. Hafta",
-  "summary": "1. haftanın kaptanlık günü. Menemen oyunu (20 dk) oynandı; 20 yarışmacı arasında Burçin Oğuz birinci oldu ve ilk Mavi kaptan seçildi. Burçin, karşısına Kırmızı kaptan olarak Ayşe Nur İnal'ı seçti. Takımlar 10'ar kişi olarak kuruldu: Mavi'de Batuhan, Bahar, Kübra, Tolga, Eyüp Can, Hasan Alp, Nilay, Demirhan, Şiringül; Kırmızı'da Armağan, Muhammed, Enes, Simge, Şükran, Gülbahar, Koray, Nurten, Şadi.",
-  "captains": {
-   "blue": "Burçin Oğuz",
-   "red": "Ayşe Nur İnal"
-  },
+  "summary": "Sezonun ilk takım oyunu: esnaf lokantası yaz yemekleri (9 yemek). Kırmızı takım 6-3 kazandı; gecenin yemeği Enes'in güveçte taze fasulyesi oldu. Kaybeden Mavi takım bireysel dokunulmazlık oynadı (kızarmış pilav): Nilay kazandı ve Batuhan'ı potaya gönderdi. Konseyde Demirhan 6 oyla 2. aday oldu. Pota: Batuhan, Demirhan.",
   "teams": {
    "blue": [
     "Burçin Oğuz",
@@ -8915,15 +8928,27 @@ const EPISODES = [
     "Şadi Altınay"
    ]
   },
+  "title": "1. Hafta 1. Takım Oyunu — Esnaf Lokantası Yaz Yemekleri",
+  "week": "1. Hafta",
+  "weekday": "Salı"
+ },
+ {
+  "candidates": [],
+  "captains": {
+   "blue": "Burçin Oğuz",
+   "red": "Ayşe Nur İnal"
+  },
+  "date": "10 Ağustos 2026",
   "eliminated": null,
   "games": [
    {
-    "name": "menemen",
     "detail": "Kaptanlık oyunu; 20 dk; iki grup (Eyüp Can + Kübra önce, 5 dk sonra diğerleri); çeşitli domatesler, salça, beyaz peynir, kaşar, iki çeşit biber",
+    "name": "menemen",
     "winner": "Burçin Oğuz"
    }
   ],
-  "candidates": [],
+  "id": "2026-08-10",
+  "immunity": null,
   "notes": [
    "Yeni sezon kuralları açıklandı: 4 takım oyunu; kaybeden takım dokunulmazlık oynar, dokunulmazlık kazananı 1 aday söyler, konsey 2. adayı oylar; pazar finali 8 kişiyle; haftada 1 kişi elenir; elenenin yerine yedek gelir.",
    "Mavi kaptan dokunulmazlık rozeti alır; Kırmızı kaptanın böyle bir dokunulmazlığı yok.",
@@ -8932,318 +8957,351 @@ const EPISODES = [
    "Şadi'nin kızlar-erkekler takımı teklifi herkes tarafından reddedildi; Ayşe 'saçma bir fikir' dedi."
   ],
   "pot": [],
-  "immunity": null
+  "source": "transkript",
+  "summary": "1. haftanın kaptanlık günü. Menemen oyunu (20 dk) oynandı; 20 yarışmacı arasında Burçin Oğuz birinci oldu ve ilk Mavi kaptan seçildi. Burçin, karşısına Kırmızı kaptan olarak Ayşe Nur İnal'ı seçti. Takımlar 10'ar kişi olarak kuruldu: Mavi'de Batuhan, Bahar, Kübra, Tolga, Eyüp Can, Hasan Alp, Nilay, Demirhan, Şiringül; Kırmızı'da Armağan, Muhammed, Enes, Simge, Şükran, Gülbahar, Koray, Nurten, Şadi.",
+  "teams": {
+   "blue": [
+    "Burçin Oğuz",
+    "Batuhan Nazikoğlu",
+    "Bahar Kaya",
+    "Kübra Satılmış",
+    "Tolga Çakuş",
+    "Eyüp Can Güneş",
+    "Hasan Alp Karabacak",
+    "Elif Nilay Özgen",
+    "Demirhan Ali Tekin",
+    "Şiringül Kaya"
+   ],
+   "red": [
+    "Ayşe Nur İnal",
+    "Armağan Kırant",
+    "Muhammed Yahya Haliloğlu",
+    "Enes Vardar",
+    "Simge Çıtak",
+    "Şükran Boyraz",
+    "Gülbahar Meşe",
+    "Koray Saygı",
+    "Nurten Ocak Tamer",
+    "Şadi Altınay"
+   ]
+  },
+  "title": "1. Hafta Kaptanlık — Menemen",
+  "week": "1. Hafta",
+  "weekday": "Pazartesi"
  },
  {
-  "id": "2026-08-08",
+  "candidates": [],
+  "captains": null,
   "date": "8 Ağustos 2026",
-  "weekday": "Cumartesi",
-  "title": "4. Grup 5. Gün — Şanlıurfa Isotu Yaratıcılık ve Crème Brûlée",
-  "source": "transkript",
-  "summary": "4. grubun son günü. Tur 1'de Şanlıurfa isotu yaratıcılık (45 dk) oynandı; 10 yarışmacıdan 7'si geçti, Tur 1'in en iyi yaratıcı tabağını İrem yaptı. Tur 2'de şef yemeği crème brûlée (35 dk) yapıldı; 7 tabaktan yalnızca Koray'ınki gerçek bir crème brûlée sayıldı — Koray Saygı 20. ve son önlüğü kazandı. Podyum yoktu. Ana kadro tamamlandı; kalan 9 yarışmacı yedek yarışmasına kaldı.",
   "eliminated": null,
   "games": [
    {
-    "name": "Şanlıurfa isotu yaratıcılık",
     "detail": "Şanlıurfa isotu yaratıcılık; 45 dk; 10 yarışmacı, 7 geçen",
+    "name": "Şanlıurfa isotu yaratıcılık",
     "winner": "İrem (Tur 1 en iyi yaratıcı tabak)"
    },
    {
-    "name": "crème brûlée",
     "detail": "Şef yemeği tatlısı crème brûlée; tencerede/benmari usulü gerekli, fırında bitirmek mantıksız; 35 dk; 7 yarışmacı; yalnızca 1 tabak geçerli sayıldı",
+    "name": "crème brûlée",
     "winner": "Koray Saygı"
    }
   ],
-  "candidates": [],
+  "id": "2026-08-08",
+  "immunity": null,
   "notes": [
    "Podyum yok: 'podyuma çıkacak bir ekip yok... ikinci 3üncü teselli ikramiyesi yok.' Jüri tahmini final ikilisi: Sercan vs Koray (resmi değil).",
    "Koray anne babasını kaybetmiş; o sabah mezarlarını ziyaret edip vedalaşmış.",
    "Berin'e tarif verildi iddiası (07.08'e dair, 08.08 sabahı gündeme geldi); 'elit grup' (1. grup) ile 4. grup arasında gerginlik; Ayşe ile Şadi tartışması."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "immunity": null
+  "source": "transkript",
+  "summary": "4. grubun son günü. Tur 1'de Şanlıurfa isotu yaratıcılık (45 dk) oynandı; 10 yarışmacıdan 7'si geçti, Tur 1'in en iyi yaratıcı tabağını İrem yaptı. Tur 2'de şef yemeği crème brûlée (35 dk) yapıldı; 7 tabaktan yalnızca Koray'ınki gerçek bir crème brûlée sayıldı — Koray Saygı 20. ve son önlüğü kazandı. Podyum yoktu. Ana kadro tamamlandı; kalan 9 yarışmacı yedek yarışmasına kaldı.",
+  "teams": null,
+  "title": "4. Grup 5. Gün — Şanlıurfa Isotu Yaratıcılık ve Crème Brûlée",
+  "weekday": "Cumartesi"
  },
  {
-  "id": "2026-08-07",
+  "candidates": [],
+  "captains": null,
   "date": "7 Ağustos 2026",
-  "weekday": "Cuma",
-  "title": "4. Grup 4. Gün — Kuru Fasulye ve Pilav ve Asma Yaprağı Yaratıcılık",
-  "source": "transkript",
-  "summary": "4. grubun dördüncü günü. Tur 1'de şef yemeği kuru fasulye ve pilav (süre net açıklanmadı) yapıldı; 11 yarışmacıdan 6'sı geçti, en iyi kuru fasulyeyi Berin yaptı. Tur 2'de asma yaprağı yaratıcılık (süre transkriptte yok) oynandı; Armağan Kırant vegan soğuk çorba ile 19. önlüğü kazandı, finalde İrem ile son ikiye kaldı.",
   "eliminated": null,
   "games": [
    {
-    "name": "kuru fasulye ve pilav",
     "detail": "Şef yemeği kuru fasulye ve pilav; süre net açıklanmadı (40/45/50 dk tartışıldı); 11 yarışmacı, 6 geçen",
+    "name": "kuru fasulye ve pilav",
     "winner": "Berin (Tur 1 en iyi kuru fasulye)"
    },
    {
-    "name": "asma yaprağı yaratıcılık",
     "detail": "Taze üzüm yaprağı; saplar yenilebilir olmalı; süre transkriptte yok; 6 yarışmacı",
+    "name": "asma yaprağı yaratıcılık",
     "winner": "Armağan Kırant"
    }
   ],
-  "candidates": [],
+  "id": "2026-08-07",
+  "immunity": null,
   "notes": [
    "❓ Tur 1 süresi net açıklanmadı — 50 dk tartışmada öneri olarak geçti, süre hanesi boş bırakıldı.",
    "Nurettin'in agar-agar olayı: markette agar-agar (ve lesitin) paketlerini cebine koyduğu ihbar edildi; jüri kameradan inceledi, 'ciddi bir sorun yok' dedi ama malzemelerin önce tezgâhta olması gerektiğini hatırlattı.",
    "Tarif verme yasağı uyarısı: bir yarışmacı diğerine yaprağı blanşe etmeyi söyledi; jüri yaratıcılık turunda tarif vermenin yasak olduğunu söyledi."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "immunity": null
+  "source": "transkript",
+  "summary": "4. grubun dördüncü günü. Tur 1'de şef yemeği kuru fasulye ve pilav (süre net açıklanmadı) yapıldı; 11 yarışmacıdan 6'sı geçti, en iyi kuru fasulyeyi Berin yaptı. Tur 2'de asma yaprağı yaratıcılık (süre transkriptte yok) oynandı; Armağan Kırant vegan soğuk çorba ile 19. önlüğü kazandı, finalde İrem ile son ikiye kaldı.",
+  "teams": null,
+  "title": "4. Grup 4. Gün — Kuru Fasulye ve Pilav ve Asma Yaprağı Yaratıcılık",
+  "weekday": "Cuma"
  },
  {
-  "id": "2026-08-06",
+  "candidates": [],
+  "captains": null,
   "date": "6 Ağustos 2026",
-  "weekday": "Perşembe",
-  "title": "4. Grup 3. Gün — Erik Yaratıcılık ve Sebzeli Gyoza",
-  "source": "transkript",
-  "summary": "4. grubun üçüncü günü. Tur 1'de erik yaratıcılık (3 çeşit erik; süre transkriptte yok) oynandı; 12 yarışmacıdan 6'sı geçti. Tur 2'de sebzeli gyoza (en az 3 adet, klasik altı kızarmış üstü buharda; süre transkriptte yok) yapıldı; Şükran Boyraz 18. önlüğü kazandı, finalde Armağan ile son ikiye kaldı, 3. Nurettin oldu.",
   "eliminated": null,
   "games": [
    {
-    "name": "erik yaratıcılık",
     "detail": "Üç çeşit erik (yeşil/can, kırmızı, sarı/Angelik); süre transkriptte yok; 12 yarışmacı, 6 geçen",
+    "name": "erik yaratıcılık",
     "winner": "Nurettin (Tur 1 en iyi, orta güven)"
    },
    {
-    "name": "sebzeli gyoza",
     "detail": "Klasik gyoza: altı kızarmış, üstü buharda; hamur %30 nişasta %70 un, sıcak su, patates nişastası; iç lahana, soğan, mantar, sarımsak, zencefil; en az 3 adet; süre transkriptte yok; 6 yarışmacı",
+    "name": "sebzeli gyoza",
     "winner": "Şükran Boyraz"
    }
   ],
-  "candidates": [],
+  "id": "2026-08-06",
+  "immunity": null,
   "notes": [
    "❓ Tur 1 en iyi konusunda çelişen iki sinyal var (Nurettin 'birincisin' vs Armağan 'ürünü en iyi kullanarak'); Nurettin orta güvenle en iyi sayıldı.",
    "❓ Tur 1 bonfile tadımcısı İrem'e atandı (dusuk güven — havuz hesabı).",
    "Asuman gyoza turunda çift tadım yaptı (soya sosunu kaşıkla iki kez tattı, Recep'in sosunu kullandı) — jüri 'bu aşamada çok büyük bir hata' dedi. Olabi tabak çıkaramadı."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "immunity": null
+  "source": "transkript",
+  "summary": "4. grubun üçüncü günü. Tur 1'de erik yaratıcılık (3 çeşit erik; süre transkriptte yok) oynandı; 12 yarışmacıdan 6'sı geçti. Tur 2'de sebzeli gyoza (en az 3 adet, klasik altı kızarmış üstü buharda; süre transkriptte yok) yapıldı; Şükran Boyraz 18. önlüğü kazandı, finalde Armağan ile son ikiye kaldı, 3. Nurettin oldu.",
+  "teams": null,
+  "title": "4. Grup 3. Gün — Erik Yaratıcılık ve Sebzeli Gyoza",
+  "weekday": "Perşembe"
  },
  {
-  "id": "2026-08-05",
+  "candidates": [],
+  "captains": null,
   "date": "5 Ağustos 2026",
-  "weekday": "Çarşamba",
-  "title": "4. Grup 2. Gün — Bal Kabağı Çorbası ve Levrek Yaratıcılık",
-  "source": "transkript",
-  "summary": "4. grubun ikinci günü; tur sırası tersine döndü. Tur 1'de şef yemeği bal kabağı çorbası (kremalı; süre transkriptte yok) yapıldı; 13 yarışmacıdan 7'si geçti, en iyi çorba Olabi ve Armağan arasında paylaşıldı (eş-birinci, sıralama yok). Tur 2'de levrek yaratıcılık (süre transkriptte yok) oynandı; Bahar Kaya balık köri ile 17. önlüğü kazandı, finalde Şükran ile son ikiye kaldı.",
   "eliminated": null,
   "games": [
    {
-    "name": "bal kabağı çorbası",
     "detail": "Kremalı bal kabağı çorbası; bal kabağını hissettirmeli; 'Masaya bir şey gelmeyecek'; süre transkriptte yok; 13 yarışmacı, 7 geçen",
+    "name": "bal kabağı çorbası",
     "winner": "Olabi ve Armağan Kırant (eş-birinci, Tur 1 en iyi çorba)"
    },
    {
-    "name": "levrek yaratıcılık",
     "detail": "Levrek merkezde yaratıcı tabak; süre transkriptte yok; 7 yarışmacı",
+    "name": "levrek yaratıcılık",
     "winner": "Bahar Kaya"
    }
   ],
-  "candidates": [],
+  "id": "2026-08-05",
+  "immunity": null,
   "notes": [
    "❓ Tur 2 üçüncüsü Sercan (orta güven).",
    "❓ Armağan'ın tabağı bir jürinin kişisel birincisiydi ama ilk 3'e girmedi."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "immunity": null
+  "source": "transkript",
+  "summary": "4. grubun ikinci günü; tur sırası tersine döndü. Tur 1'de şef yemeği bal kabağı çorbası (kremalı; süre transkriptte yok) yapıldı; 13 yarışmacıdan 7'si geçti, en iyi çorba Olabi ve Armağan arasında paylaşıldı (eş-birinci, sıralama yok). Tur 2'de levrek yaratıcılık (süre transkriptte yok) oynandı; Bahar Kaya balık köri ile 17. önlüğü kazandı, finalde Şükran ile son ikiye kaldı.",
+  "teams": null,
+  "title": "4. Grup 2. Gün — Bal Kabağı Çorbası ve Levrek Yaratıcılık",
+  "weekday": "Çarşamba"
  },
  {
-  "id": "2026-08-04",
+  "candidates": [],
+  "captains": null,
   "date": "4 Ağustos 2026",
-  "weekday": "Salı",
-  "title": "4. Grup 1. Gün — Havuç Yaratıcılık ve Bursa Pideli Köfte",
-  "source": "transkript",
-  "summary": "4. grubun ilk günü; ana kadroda 15 kişi var, 5 önlük daha verilecek. Tur 1'de havuç yaratıcılık (45 dk) oynandı; 14 yarışmacıdan 9'u geçti — grup rekoru. Tur 1'in en iyi tabağını Simge yaptı. Tur 2'de Bursa pideli köfte (45 dk, en az 5 köfte) yapıldı; Simge Çıtak 16. önlüğü kazandı, finalde Şerif ile son ikiye kaldı.",
   "eliminated": null,
   "games": [
    {
-    "name": "havuç yaratıcılık",
     "detail": "Üç çeşit havuç; havuç birkaç farklı şekilde kullanılmalı (sadece püre değil); 45 dk; 14 yarışmacı, 9 geçen (rekor)",
+    "name": "havuç yaratıcılık",
     "winner": "Simge Çıtak (Tur 1 en iyi tabak)"
    },
    {
-    "name": "Bursa pideli köfte",
     "detail": "İskender'in başka bir versiyonu; en az 5 adet köfte (~30-50 g); pide yumuşacık + İskender sos + köfte + yoğurt + domates/biber ızgara + tereyağı masada dökülür; bayat ekmek yasak; 45 dk; 9 yarışmacı",
+    "name": "Bursa pideli köfte",
     "winner": "Simge Çıtak"
    }
   ],
-  "candidates": [],
+  "id": "2026-08-04",
+  "immunity": null,
   "notes": [
    "Özel davet: Olabi (Nijeryalı Türk, Trabzonlu; daha önce bir 2. turda Tomyum çorbası yapmış — 'ikinci şans'). Abdülcelil daha önce davet edilip çıkamamış.",
    "❓ Olabi: 'Benim ismim Çağdi' transkriptte böyle geçiyor; soyadı bilinmiyor.",
    "❓ Tur 2 değerlendirmesinde geçen 'Osman' muhtemelen Asuman ASR bozukluğu."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "immunity": null
+  "source": "transkript",
+  "summary": "4. grubun ilk günü; ana kadroda 15 kişi var, 5 önlük daha verilecek. Tur 1'de havuç yaratıcılık (45 dk) oynandı; 14 yarışmacıdan 9'u geçti — grup rekoru. Tur 1'in en iyi tabağını Simge yaptı. Tur 2'de Bursa pideli köfte (45 dk, en az 5 köfte) yapıldı; Simge Çıtak 16. önlüğü kazandı, finalde Şerif ile son ikiye kaldı.",
+  "teams": null,
+  "title": "4. Grup 1. Gün — Havuç Yaratıcılık ve Bursa Pideli Köfte",
+  "weekday": "Salı"
  },
  {
-  "id": "2026-08-02",
+  "candidates": [],
+  "captains": null,
   "date": "2 Ağustos 2026",
-  "weekday": "Pazar",
-  "title": "3. Grup 5. Gün — Sumak Yaratıcılık ve Ekler",
-  "source": "transkript",
-  "summary": "3. grubun son günü. Tur 1'de sumak yaratıcılık (45 dk) oynandı; 10 yarışmacıdan 7'si geçti, Tur 1'in en iyi tabağını Tolga Han yaptı. Tur 2'de şef yemeği ekler (50 dk, 1 adet) yapıldı; Gülbahar Meşe 15. önlüğü kazandı, finalde Buse ile son ikiye kaldı. Ana kadronun ilk 15'i tamamlandı.",
   "eliminated": null,
   "games": [
    {
-    "name": "sumak yaratıcılık",
     "detail": "Sumak yaratıcılık; 45 dk; 10 yarışmacı, 7 geçen",
+    "name": "sumak yaratıcılık",
     "winner": "Tolga Han (Tur 1 en iyi tabak, orta güven)"
    },
    {
-    "name": "ekler",
     "detail": "Final tatlısı ekler, 1 adet; 50 dk; 7 yarışmacı",
+    "name": "ekler",
     "winner": "Gülbahar Meşe"
    }
   ],
-  "candidates": [],
+  "id": "2026-08-02",
+  "immunity": null,
   "notes": [
    "❓ Transkriptte 'Doğukan' olarak geçen tadımcı yarışmacı listesinde yok; havuz hesabıyla Sultan'a atandı (dusuk güven).",
    "❓ Kazanan anonsunda 'Gürcan' adı geçiyor — kimliği bilinmiyor; ilk-15 sayımında Şadi eksik (ASR/editing boşluğu).",
    "Yaren tur 2'de rahatsızlandı (kalbi sıkıştı, başı döndü, nabzı ölçüldü) — sağlık notu, tartışma değil."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "immunity": null
+  "source": "transkript",
+  "summary": "3. grubun son günü. Tur 1'de sumak yaratıcılık (45 dk) oynandı; 10 yarışmacıdan 7'si geçti, Tur 1'in en iyi tabağını Tolga Han yaptı. Tur 2'de şef yemeği ekler (50 dk, 1 adet) yapıldı; Gülbahar Meşe 15. önlüğü kazandı, finalde Buse ile son ikiye kaldı. Ana kadronun ilk 15'i tamamlandı.",
+  "teams": null,
+  "title": "3. Grup 5. Gün — Sumak Yaratıcılık ve Ekler",
+  "weekday": "Pazar"
  },
  {
-  "id": "2026-08-01",
+  "candidates": [],
+  "captains": null,
   "date": "1 Ağustos 2026",
-  "weekday": "Cumartesi",
-  "title": "3. Grup 4. Gün — Sebze Güveci ve Pazı Yaratıcılık",
-  "source": "transkript",
-  "summary": "3. grubun dördüncü günü. Tur 1'de şef yemeği sebze güveci (40 dk) yapıldı; 11 yarışmacıdan 6'sı geçti, en iyi güveci Kübra yaptı. Tur 2'de pazı yaratıcılık (45 dk) oynandı; Kübra pazı sarmalı karides ile 14. önlüğü kazandı, finalde Buse ile son ikiye kaldı.",
   "eliminated": null,
   "games": [
    {
-    "name": "sebze güveci",
     "detail": "Şef yemeği sebze güveci; 40 dk; 11 yarışmacı, 6 geçen",
+    "name": "sebze güveci",
     "winner": "Kübra Satılmış (Tur 1 en iyi güveç)"
    },
    {
-    "name": "pazı yaratıcılık",
     "detail": "Pazı yaratıcılık; 45 dk; 6 yarışmacı",
+    "name": "pazı yaratıcılık",
     "winner": "Kübra Satılmış"
    }
   ],
-  "candidates": [],
+  "id": "2026-08-01",
+  "immunity": null,
   "notes": [
    "❓ Transkriptte 'Bu oyun birinci ve kazananı >> Buse' satırları var — ASR bozukluğu; kazanan Kübra (önlük konuşması + 02.08 açılışı 'Kübra hem ilk yemekte hem ikinci yemekte birinci oldu' + web kaydı).",
    "❓ Balkonda 'Nefise' adı bir kez geçiyor — kimliği bilinmiyor.",
    "31.07 balkon kavgasının devamı: Şadi'nin balkondan yardım ettiği iddiası; Batuhan özür diledi; Demirhan 'önlük giymeyen konuşmasın' dedi."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "immunity": null
+  "source": "transkript",
+  "summary": "3. grubun dördüncü günü. Tur 1'de şef yemeği sebze güveci (40 dk) yapıldı; 11 yarışmacıdan 6'sı geçti, en iyi güveci Kübra yaptı. Tur 2'de pazı yaratıcılık (45 dk) oynandı; Kübra pazı sarmalı karides ile 14. önlüğü kazandı, finalde Buse ile son ikiye kaldı.",
+  "teams": null,
+  "title": "3. Grup 4. Gün — Sebze Güveci ve Pazı Yaratıcılık",
+  "weekday": "Cumartesi"
  },
  {
-  "id": "2026-07-31",
+  "candidates": [],
+  "captains": null,
   "date": "31 Temmuz 2026",
-  "weekday": "Cuma",
-  "title": "3. Grup 3. Gün — Kiraz Yaratıcılık ve Empanada",
-  "source": "transkript",
-  "summary": "3. grubun üçüncü günü. Tur 1'de kiraz yaratıcılık (45 dk) oynandı; 12 yarışmacıdan 6'sı geçti, Tur 1'in en iyi tabağını Ayşe yaptı (somon gravlaks, kiraz kür). Tur 2'de şef yemeği Empanada yapıldı; Ayşe Nur İnal 13. önlüğü kazandı, finalde Kübra ile son ikiye kaldı.",
   "eliminated": null,
   "games": [
    {
-    "name": "kiraz yaratıcılık",
     "detail": "Kiraz yaratıcılık; 45 dk; 12 yarışmacı, 6 geçen",
+    "name": "kiraz yaratıcılık",
     "winner": "Ayşe Nur İnal (Tur 1 en iyi tabak)"
    },
    {
-    "name": "Empanada",
     "detail": "Hamur kıyır kıyır, yumurtalı; iç kıyma, chorizo, patates, kişniş, soğan, sarımsak; yan sos domatesli sarımsaklı İspanyol sos ayrı kapta; yarım ay katlama + çimdikleme; fırında veya kızartma; süre transkriptte yok; 6 yarışmacı",
+    "name": "Empanada",
     "winner": "Ayşe Nur İnal"
    }
   ],
-  "candidates": [],
+  "id": "2026-07-31",
+  "immunity": null,
   "notes": [
    "Empanada web kaydında '[teyit edilecek — tek kaynak Instagram özet hesabı]' idi; transkript doğruladı.",
    "❓ İki kimliksiz tadım (kirazlı kek → Buse, tortellini → Türkan) eleme hesabıyla atandı (orta güven).",
    "Balkonda kavga: Celil (Abdülcelil) birini 'kötü bir insan' diye çağırdı; Şiringül önlüğünü alırken alkışlanmadığını söyledi; balkondan tarif/hint verildiği iddia edildi; Şadi suçlandı."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "immunity": null
+  "source": "transkript",
+  "summary": "3. grubun üçüncü günü. Tur 1'de kiraz yaratıcılık (45 dk) oynandı; 12 yarışmacıdan 6'sı geçti, Tur 1'in en iyi tabağını Ayşe yaptı (somon gravlaks, kiraz kür). Tur 2'de şef yemeği Empanada yapıldı; Ayşe Nur İnal 13. önlüğü kazandı, finalde Kübra ile son ikiye kaldı.",
+  "teams": null,
+  "title": "3. Grup 3. Gün — Kiraz Yaratıcılık ve Empanada",
+  "weekday": "Cuma"
  },
  {
-  "id": "2026-07-30",
+  "candidates": [],
+  "captains": null,
   "date": "30 Temmuz 2026",
-  "weekday": "Perşembe",
-  "title": "3. Grup 2. Gün — Düğün Çorbası ve Dana Kıyma Yaratıcılık",
-  "source": "transkript",
-  "summary": "3. grubun ikinci günü; tur sırası tersine döndü. Tur 1'de şef yemeği Düğün çorbası (45 dk) yapıldı; 13 yarışmacıdan 7'si geçti. Tur 2'de dana kıyma yaratıcılık (45 dk) oynandı; Muhammed köfte + kebap ile birinci olup 12. önlüğü kazandı, finalde Batuhan ile son ikiye kaldı.",
   "eliminated": null,
   "games": [
    {
-    "name": "Düğün çorbası",
     "detail": "Kuzu eti, nohut, buğday; terbiye limon+yumurta+un+yoğurt; 45 dk; 13 yarışmacı, 7 geçen",
+    "name": "Düğün çorbası",
     "winner": null
    },
    {
-    "name": "dana kıyma yaratıcılık",
     "detail": "Dana kıyma ile her şey serbest (Türk, yabancı, klasik, modern, tuzlu); 45 dk; 7 yarışmacı",
+    "name": "dana kıyma yaratıcılık",
     "winner": "Muhammed Yahya Haliloğlu"
    }
   ],
-  "candidates": [],
+  "id": "2026-07-30",
+  "immunity": null,
   "notes": [
    "❓ Tur 1 en iyi çorba Sultan ile Gül arasında çözülemedi — en iyi atanmadı.",
    "Bölüm açılışı önceki bölümün özeti ve stüdyo sohbeti (ana kadro üyeleriyle) — yarışma bilgisi değil."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "immunity": null
+  "source": "transkript",
+  "summary": "3. grubun ikinci günü; tur sırası tersine döndü. Tur 1'de şef yemeği Düğün çorbası (45 dk) yapıldı; 13 yarışmacıdan 7'si geçti. Tur 2'de dana kıyma yaratıcılık (45 dk) oynandı; Muhammed köfte + kebap ile birinci olup 12. önlüğü kazandı, finalde Batuhan ile son ikiye kaldı.",
+  "teams": null,
+  "title": "3. Grup 2. Gün — Düğün Çorbası ve Dana Kıyma Yaratıcılık",
+  "weekday": "Perşembe"
  },
  {
-  "id": "2026-07-29",
+  "candidates": [],
+  "captains": null,
   "date": "29 Temmuz 2026",
-  "weekday": "Çarşamba",
-  "title": "3. Grup 1. Gün — Bezelye Yaratıcılık ve Hatay Usulü Tepsi Kebabı",
-  "source": "transkript",
-  "summary": "3. grubun ilk günü. Tur 1'de taze bezelye yaratıcılık (45 dk) oynandı; 14 yarışmacıdan 8'i geçti, Tur 1'in en iyi tabağını Kübra yaptı. Tur 2'de Hatay usulü tepsi kebabı (40 dk) yapıldı; Tolga Çakuş 'mükemmele yakın' kebabıyla 11. önlüğü kazandı, finalde Muhammed ile son ikiye kaldı.",
   "eliminated": null,
   "games": [
    {
-    "name": "bezelye yaratıcılık",
     "detail": "Taze bezelye yıldız olmalı (garnitür değil; etli bezelye yasak); 45 dk; 14 yarışmacı, 8 geçen",
+    "name": "bezelye yaratıcılık",
     "winner": "Kübra Satılmış (Tur 1 en iyi tabak)"
    },
    {
-    "name": "Hatay usulü tepsi kebabı",
     "detail": "Dana kaburga + kuzu kol + kuzu boşluğu, zırh; Samandağ biber uyarısı; 1 adet tırnaklı pide; salçalı su; 40 dk; 8 yarışmacı",
+    "name": "Hatay usulü tepsi kebabı",
     "winner": "Tolga Çakuş"
    }
   ],
-  "candidates": [],
+  "id": "2026-07-29",
+  "immunity": null,
   "notes": [
    "❓ 3. gruptaki 'Batuhan' soyadı bilinmiyor; Batuhan Nazikoğlu değil; süre bitiminden sonra tabağı sildiği için tabağı tadılmadı (kural ihlali).",
    "❓ 'Togan/Tolgan' ASR formları = Tolga Han; Tolga Çakuş'tan ayrı kişi (30.07'de isim benzerliği doğrulandı).",
    "❓ Tur 2'de 3./4. sıra (Gül / Kübra) belirsiz; '4üncü başarılı kebap' kimliği çözülemedi."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "immunity": null
+  "source": "transkript",
+  "summary": "3. grubun ilk günü. Tur 1'de taze bezelye yaratıcılık (45 dk) oynandı; 14 yarışmacıdan 8'i geçti, Tur 1'in en iyi tabağını Kübra yaptı. Tur 2'de Hatay usulü tepsi kebabı (40 dk) yapıldı; Tolga Çakuş 'mükemmele yakın' kebabıyla 11. önlüğü kazandı, finalde Muhammed ile son ikiye kaldı.",
+  "teams": null,
+  "title": "3. Grup 1. Gün — Bezelye Yaratıcılık ve Hatay Usulü Tepsi Kebabı",
+  "weekday": "Çarşamba"
  },
  {
+  "candidates": [],
+  "captains": null,
   "date": "27 Temmuz 2026",
+  "eliminated": null,
   "games": [
    {
     "detail": "Tur 1, 45 dk. 10 yarışmacı; 6'sı üst tura geçti (Faruk, Burçin, Nesibe, Betül, Fatmanur, Ferdi). Öne çıkan tabak: Burçin'in sucuğu.",
@@ -9257,6 +9315,7 @@ const EPISODES = [
    }
   ],
   "id": "2026-07-27",
+  "immunity": null,
   "notes": [
    "Önlük 10: Burçin — 5/5 Tur 2, hep ilk 3.",
    "Nesibe 3 kez 2. oldu (24, 26, 27 Temmuz).",
@@ -9264,20 +9323,19 @@ const EPISODES = [
    "Tartışmalar: Şadi'nin alkışlanmaması; 'kral ve kraliçe' (Batuhan/Şiringül) iddiası; Eyüp Can'ın sessizliği; Fatmanur'un şarkı şikâyeti; Abdülcelil–Hasan Alp atışması; Faruk–Ferdi yer değişimi.",
    "Web kaydı (yenibahar + tiramisu) transkriptle uyumlu, çelişki yok."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "2. Grup'un son günü. 10 yarışmacı yenibahar yaratıcılıkta yarıştı, 6'sı Tur 2'ye geçti. Finalde klasik tiramisu yapıldı; Burçin hem Tur 1'de sucuk tabağıyla hem Tur 2'de tiramisu birincisiyle 10. ve son önlüğü aldı. İlk 10 tamamlandı: Batuhan, Nilay, Hasan Alp, Şiringül, Enes, Eyüp Can, Demirhan, Nurten, Şadi, Burçin.",
+  "teams": null,
   "title": "Ana Kadro Seçimi — 10. Önlük: Burçin (Yenibahar + Tiramisu)",
   "week": "0. Hafta",
-  "weekday": "Pazartesi",
-  "captains": null,
-  "teams": null,
-  "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "weekday": "Pazartesi"
  },
  {
+  "candidates": [],
+  "captains": null,
   "date": "26 Temmuz 2026",
+  "eliminated": null,
   "games": [
    {
     "detail": "Tur 1, 45 dk. 11 yarışmacı; 5'i üst tura geçti (Burçin, Betül, Nesibe, Şadi, Fatmanur). Tur 1 birincisi: Nesibe.",
@@ -9291,6 +9349,7 @@ const EPISODES = [
    }
   ],
   "id": "2026-07-26",
+  "immunity": null,
   "notes": [
    "Önlük 9: Şadi.",
    "Esra geri döndü ve özür diledi (25 Temmuz'da çekilmişti).",
@@ -9298,20 +9357,19 @@ const EPISODES = [
    "❓ Betül'ün Tur 1 enginar detayları [bulunamadı]; tortellini = Betül ❓ orta; Şadi'nin soyadı transkriptte yok.",
    "Web kaydında Şadi'nin yemekleri [bulunamadı] idi — transkriptle dolduruldu; çelişki yok."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "2. Grup 4. gün. 11 yarışmacı Ege usulü çiçek enginar dolması yaptı, 5'i Tur 2'ye geçti; Tur 1 birincisi Nesibe ('çok açık ara'). Finalde nane yaratıcılıkta Şadi'nin krep suzette'i 9. önlüğü aldı. Esra bir gün önce çekildiğini açıkladıktan sonra geri döndü ve özür diledi.",
+  "teams": null,
   "title": "Ana Kadro Seçimi — 9. Önlük: Şadi (Enginar Dolması + Nane)",
   "week": "0. Hafta",
-  "weekday": "Pazar",
-  "captains": null,
-  "teams": null,
-  "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "weekday": "Pazar"
  },
  {
+  "candidates": [],
+  "captains": null,
   "date": "25 Temmuz 2026",
+  "eliminated": null,
   "games": [
    {
     "detail": "Tur 1, 45 dk. 12 yarışmacı; 7'si üst tura geçti (Ferdi, Burçin, Betül, Nurten, Faruk, Temanur, Nesibe). Şef tabağı: Faruk ve Betül; 3. Nurten. Şadi değerlendirmeye alınmadı (süre sonrası tabak silme). Esra Tur 2 öncesi çekildi.",
@@ -9325,6 +9383,7 @@ const EPISODES = [
    }
   ],
   "id": "2026-07-25",
+  "immunity": null,
   "notes": [
    "Önlük 8: Nurten — su böreği 'textbook' bulundu.",
    "Esra Tur 2 öncesi kendi inisiyatifiyle çekildi (26 Temmuz'da geri döndü).",
@@ -9333,20 +9392,19 @@ const EPISODES = [
    "Tartışmalar: dörtlü grup iddiası (iki farklı anlatım); Esra'nın çekilmesi; Şadi'nin kural ihlali.",
    "Web kaydı (yenidünya + su böreği) transkriptle uyumlu, çelişki yok."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "2. Grup 3. gün. 12 yarışmacı yenidünya yaratıcılıkta yarıştı; Faruk ve Betül şef tabağı çıkardı, Nurten 3. oldu. Şadi süre sonrası tabağını sildiği için değerlendirmeye alınmadı. Esra Tur 2 öncesi yarışmadan çekildi. Finalde su böreğini en iyi yapan Nurten 8. önlüğü aldı.",
+  "teams": null,
   "title": "Ana Kadro Seçimi — 8. Önlük: Nurten (Yenidünya + Su Böreği)",
   "week": "0. Hafta",
-  "weekday": "Cumartesi",
-  "captains": null,
-  "teams": null,
-  "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "weekday": "Cumartesi"
  },
  {
+  "candidates": [],
+  "captains": null,
   "date": "24 Temmuz 2026",
+  "eliminated": null,
   "games": [
    {
     "detail": "Tur 1, 40 dk. 13 yarışmacı; 6'sı üst tura geçti (Nesibe, Betül, Burçin, Esra, Fatmanur, Demirhan). En başarılı çorbanın ismi ASR'da yakalanamadı [bulunamadı]; Demirhan en iyi 3'teydi.",
@@ -9360,6 +9418,7 @@ const EPISODES = [
    }
   ],
   "id": "2026-07-24",
+  "immunity": null,
   "notes": [
    "Önlük 7: Demirhan.",
    "Eyüp Can ve Abdülcelil barıştı (çiğ köfte; künefe Urfa'nın şakası; başkanlık devri).",
@@ -9367,20 +9426,19 @@ const EPISODES = [
    "❓ Esra/Burçin Tur 1 tadım segmentleri yok (detay [bulunamadı]); Esra'nın 'yükseliş' tabağı ❓ orta; 'duy' segmenti = Faruk ❓ orta; parmağını kesen kişi bilinmiyor.",
    "Web kaydında Demirhan'ın yemekleri [bulunamadı] idi — transkriptle dolduruldu; çelişki yok."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "2. Grup 2. gün. 13 yarışmacı yüksük çorbası yaptı, 6'sı Tur 2'ye geçti. Finalde kuzu ciğeri yaratıcılıkta Demirhan'ın ciğer pate elmalı tabağı 'açık ara en iyi tabak' seçildi ve 7. önlüğü aldı. Nesibe 2. oldu.",
+  "teams": null,
   "title": "Ana Kadro Seçimi — 7. Önlük: Demirhan (Yüksük Çorbası + Kuzu Ciğeri)",
   "week": "0. Hafta",
-  "weekday": "Cuma",
-  "captains": null,
-  "teams": null,
-  "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "weekday": "Cuma"
  },
  {
+  "candidates": [],
+  "captains": null,
   "date": "23 Temmuz 2026",
+  "eliminated": null,
   "games": [
    {
     "detail": "Tur 1, 45 dk. 14 yarışmacı; 7'si üst tura geçti (Ferdi, Fatmanur, Eyüp Can, Şadi, Burçin, Faruk, Demirhan). Şef tabağı: Demirhan + 2 isim ASR'da kayıp. 4 Tur 1 tabağı isimsiz kaldı (atama bilinmiyor).",
@@ -9394,6 +9452,7 @@ const EPISODES = [
    }
   ],
   "id": "2026-07-23",
+  "immunity": null,
   "notes": [
    "Önlük 6: Eyüp Can.",
    "2. Grup kadrosu: Nesibe, Fatmanur, Burçin, Demirhan, Esra, Nurten, Abdülcelil (davetle döndü), Eyüp Can, Betül, Temanur, Ferdi, Furkan, Şadi, Faruk.",
@@ -9401,20 +9460,19 @@ const EPISODES = [
    "❓ İlk tanıtım segmentindeki yarışmacı = Nesibe ❓ orta; 4 isimsiz Tur 1 tabağı atanamadı; Abdülcelil'in tam adı 'Mehmet Abdülcelil' olabilir ❓ orta.",
    "Web kaydı (Ayşe Kadın fasulyesi + Altı Ezmeli Kebap) transkriptle uyumlu, çelişki yok."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "2. Grup 1. gün. 14 yarışmacı taze fasulye (Ayşe Kadın + çalı) yaratıcılıkta yarıştı, 7'si Tur 2'ye geçti. Finalde Altı Ezmeli Kebap'ı en iyi yapan Eyüp Can 6. önlüğü aldı; Burçin 2., Demirhan 3. oldu.",
+  "teams": null,
   "title": "Ana Kadro Seçimi — 6. Önlük: Eyüp Can (Taze Fasulye + Altı Ezmeli Kebap)",
   "week": "0. Hafta",
-  "weekday": "Perşembe",
-  "captains": null,
-  "teams": null,
-  "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "weekday": "Perşembe"
  },
  {
+  "candidates": [],
+  "captains": null,
   "date": "21 Temmuz 2026",
+  "eliminated": null,
   "games": [
    {
     "detail": "Tur 1, 45 dk. 10 yarışmacı; 6'sı üst tura geçti (Fazlı, Hatice, Fatma, Enes, Hami Efe, Emre). En başarılı 2 tabak: Enes ve Hami Efe (sıra anonsu ASR'da bozuk ❓ orta).",
@@ -9428,26 +9486,26 @@ const EPISODES = [
    }
   ],
   "id": "2026-07-21",
+  "immunity": null,
   "notes": [
    "Önlük 5: Enes Vardar — 1. Grup tamamlandı (Batuhan, Nilay, Hasan Alp, Şiringül, Enes).",
    "Jüri planı: 3 grup × 5 = 15 ana kadro (söylendiği gibi kaydedildi, doğrulanmadı).",
    "Fazlı ilk kez Tur 2'ye çıktı.",
    "Web kaydı (kimyon + kazandibi; finalde Emre ile son ikiye kaldı) transkriptle uyumlu, çelişki yok."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "1. Grup son günü. 10 yarışmacı kimyon yaratıcılıkta yarıştı, 6'sı Tur 2'ye geçti; Enes ve Hami Efe Tur 1'in en başarılı 2 tabağını yaptı. Finalde kazan dibini en iyi yapan Enes 5. önlüğü aldı; 1. Grup tamamlandı.",
+  "teams": null,
   "title": "Ana Kadro Seçimi — 5. Önlük: Enes (Kimyon + Kazan Dibi)",
   "week": "0. Hafta",
-  "weekday": "Salı",
-  "captains": null,
-  "teams": null,
-  "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "weekday": "Salı"
  },
  {
+  "candidates": [],
+  "captains": null,
   "date": "20 Temmuz 2026",
+  "eliminated": null,
   "games": [
    {
     "detail": "Tur 1, 40 dk. 11 yarışmacı; 7'si üst tura geçti (Enes, Mine, Şiringül, Beyhan, Cansu, Hatice, Nevzat). Tur 1 birincisi: Cansu.",
@@ -9461,26 +9519,26 @@ const EPISODES = [
    }
   ],
   "id": "2026-07-20",
+  "immunity": null,
   "notes": [
    "Önlük 4: Şiringül Kaya.",
    "Mine 3/3 Tur 2 görünümüyle tek yarışmacı (açılışta söylendi).",
    "❓ Tur 2'de 4.-7. sıralar açıklanmadı.",
    "Web kaydı (falafel + kuzu kulağı) transkriptle uyumlu, çelişki yok."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "1. Grup 4. gün. 11 yarışmacı falafel yaptı, 7'si Tur 2'ye geçti; Tur 1 birincisi Cansu, en güzel falafel Mine'ninkiydi ama sos hatası nedeniyle 1. olamadı. Finalde kuzu kulağı yaratıcılıkta Şiringül'ün dana dili 4. önlüğü aldı.",
+  "teams": null,
   "title": "Ana Kadro Seçimi — 4. Önlük: Şiringül (Falafel + Kuzu Kulağı)",
   "week": "0. Hafta",
-  "weekday": "Pazartesi",
-  "captains": null,
-  "teams": null,
-  "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "weekday": "Pazartesi"
  },
  {
+  "candidates": [],
+  "captains": null,
   "date": "19 Temmuz 2026",
+  "eliminated": null,
   "games": [
    {
     "detail": "Tur 1, 45 dk. 12 yarışmacı; 5'i üst tura geçti (Beyhan, Mine, Hasan Alp, Şiringül, Emre). Tur 1 birincisi: Hasan Alp. Cansu'nun yemeği [bulunamadı] (satır açılmadı).",
@@ -9494,26 +9552,26 @@ const EPISODES = [
    }
   ],
   "id": "2026-07-19",
+  "immunity": null,
   "notes": [
    "Önlük 3: Hasan Alp Karabacak.",
    "Nevzat 1 dakika geç başlama cezası aldı (dolap açık bıraktı).",
    "❓ Poğaça atfı = Beyhan ❓ dusuk; kayısı dolması atfı = Fazlı ❓ orta; Cansu'nun Tur 1 yemeği [bulunamadı].",
    "Web kaydı (Hasan Alp önlüğü) doğrulandı; yemek detayları transkriptle dolduruldu; çelişki yok."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "1. Grup 3. gün. 12 yarışmacı kayısı yaratıcılıkta yarıştı, 5'i Tur 2'ye geçti; Tur 1 birincisi Hasan Alp (levrek + kayısı turşusu). Finalde lazanyayı en iyi yapan Hasan Alp 3. önlüğü aldı. Nevzat 1 dakika geç başlama cezası aldı.",
+  "teams": null,
   "title": "Ana Kadro Seçimi — 3. Önlük: Hasan Alp (Kayısı + Lazanya)",
   "week": "0. Hafta",
-  "weekday": "Pazar",
-  "captains": null,
-  "teams": null,
-  "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "weekday": "Pazar"
  },
  {
+  "candidates": [],
+  "captains": null,
   "date": "18 Temmuz 2026",
+  "eliminated": null,
   "games": [
    {
     "detail": "Tur 1, 45 dk. 13 yarışmacı; 6'sı üst tura geçti (Nilay, Mine, Hami Efe, Nevzat, Hasan Alp, Cansu). Tur 1 birincisi: Nevzat. Hatice kural hatası yaptı (süre sonrası ekmek koydu, tabağı değerlendirmeye alınmadı).",
@@ -9527,25 +9585,25 @@ const EPISODES = [
    }
   ],
   "id": "2026-07-18",
+  "immunity": null,
   "notes": [
    "Önlük 2: Elif Nilay Özgen.",
    "'41 tabak' doğrulaması bu bölümde geçiyor (14+8+13+6).",
    "Web kaydında 18 Temmuz'un bireysel tabak detayları yoktu — transkript doldurdu; webdeki Tur 2 'katildi' sonuçları sıralı sonuçlarla düzeltildi. Çelişki yok."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "1. Grup 2. gün. 13 yarışmacı Fransız usulü soğan çorbası yaptı, 6'sı Tur 2'ye geçti; Tur 1 birincisi Nevzat ('açık ara'). Finalde tavuk yaratıcılıkta Nilay'ın tavuk sarması 2. önlüğü aldı.",
+  "teams": null,
   "title": "Ana Kadro Seçimi — 2. Önlük: Nilay (Soğan Çorbası + Tavuk)",
   "week": "0. Hafta",
-  "weekday": "Cumartesi",
-  "captains": null,
-  "teams": null,
-  "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "weekday": "Cumartesi"
  },
  {
+  "candidates": [],
+  "captains": null,
   "date": "17 Temmuz 2026",
+  "eliminated": null,
   "games": [
    {
     "detail": "Tur 1, 45 dk. 14 yarışmacı; 8'i üst tura geçti (Batuhan, Nilay, Emre, Fatma, Hami Efe, Hasan Alp, Hatice, Mine). Tur 1 birincisi: Mine (tuzlu pataşu).",
@@ -9559,26 +9617,26 @@ const EPISODES = [
    }
   ],
   "id": "2026-07-17",
+  "immunity": null,
   "notes": [
    "Önlük 1: Batuhan Nazikoğlu.",
    "RECONCILE: LISTE.md ile tam uyum. Veri setindeki 2 çıkarım satırı (Batuhan — Somon bayıldı; Şiringül — Ciğer) bu transkriptle doğrulandı, güven orta → yuksek.",
    "Elenenler ertesi gün geri döner ('yarın sizin için tabii ki de şans devam ediyor').",
    "CSV'de yalnızca 2 düzeltme satırı var; 17 Temmuz'un geri kalanı veri setinde zaten mevcut."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "1. Grup 1. gün. 14 yarışmacı biber yaratıcılıkta yarıştı, 8'i Tur 2'ye geçti; Tur 1 birincisi Mine (tuzlu pataşu). Finalde Ali Nazik'i kurallara uygun yapan tek yarışmacı Batuhan 1. önlüğü aldı. LISTE.md ile tam uyum (RECONCILE).",
+  "teams": null,
   "title": "Ana Kadro Seçimi — 1. Önlük: Batuhan (Biber + Ali Nazik)",
   "week": "0. Hafta",
-  "weekday": "Cuma",
-  "captains": null,
-  "teams": null,
-  "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "weekday": "Cuma"
  },
  {
+  "candidates": [],
+  "captains": null,
   "date": "16 Temmuz 2026",
+  "eliminated": null,
   "games": [
    {
     "detail": "Üçlü düello. Sıralama: 1. Batuhan Dağlı, 2. Amin Sasani, 3. Burak Yıldız. Süre transkriptte belirtilmemiş [bulunamadı].",
@@ -9601,26 +9659,26 @@ const EPISODES = [
    }
   ],
   "id": "2026-07-16",
+  "immunity": null,
   "notes": [
    "3. tura geçenler: Batuhan Dağlı, Nurten Ocak Tamer, Tolga.",
    "Ahmet Taylan Duman motosiklet kazası (ciddi kol kırıkları) nedeniyle çekildi; seneye 2. tura davetli.",
    "❓ Sufle düellosundaki Uşaklı yarışmacının ismi [bulunamadı]; Ayça'nın soyadı [bulunamadı]; Miray/Mirac ilk isim ❓ dusuk; Tolga'nın soyadı transkriptte yok.",
    "Tur 1 geri dönüşleri daha erken bir tarihe aittir (tarih transkriptte belirtilmiyor)."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "Seçim 2. turu: 4 üçlü düello, 12 yarışmacı. Kazananlar 3. tura (ana kadro seçimi) geçti: Batuhan Dağlı (hamburger), Nurten Ocak Tamer (çiğ börek), Tolga (Bursa Cantık pidesi). Çikolatalı sufle düellosunda üç yarışmacı da standartı tutturamadı, kimse geçemedi. Ahmet Taylan Duman motosiklet kazası nedeniyle çekildi.",
+  "teams": null,
   "title": "2. Tur — Üçlü Düello (Hamburger, Sufle, Çiğ Börek, Cantık)",
   "week": "0. Hafta",
-  "weekday": "Perşembe",
-  "captains": null,
-  "teams": null,
-  "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "weekday": "Perşembe"
  },
  {
+  "candidates": [],
+  "captains": null,
   "date": "15 Temmuz 2026",
+  "eliminated": null,
   "games": [
    {
     "detail": "Üçlü düello, 20 dk. Sıralama: 1. Enes, 2. Yakup Yıldız, 3. Levent Odabaş.",
@@ -9644,468 +9702,464 @@ const EPISODES = [
    }
   ],
   "id": "2026-07-15",
+  "immunity": null,
   "notes": [
    "3. tura geçenler: Enes, Temanur Korkmaz, Türkan Arı, Mehmet.",
    "❓ Mehmet'in soyadı ❓ dusuk ('Mehmet Şerifiz' / 'Mehmet Ense'); Enes'in Tur 1 yemeği adı ASR'da bozuk ('Burdu soslu bonfile', muhtemelen Bordelaise).",
    "Tur 1 geri dönüşleri daha erken bir tarihe aittir (tarih transkriptte belirtilmiyor)."
   ],
+  "pot": [],
   "source": "transkript",
   "summary": "Seçim 2. turu: 4 üçlü düello, 12 yarışmacı. Kazananlar 3. tura (ana kadro seçimi) geçti: Enes (Sezar Salata), Temanur Korkmaz (karidesli avokadolu tako), Türkan Arı (irmik helvası), Mehmet (Beyti Kebabı).",
+  "teams": null,
   "title": "2. Tur — Üçlü Düello (Sezar Salata, Tako, İrmik Helvası, Beyti)",
   "week": "0. Hafta",
-  "weekday": "Çarşamba",
-  "captains": null,
-  "teams": null,
-  "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "weekday": "Çarşamba"
  },
  {
-  "id": "2026-07-14",
+  "candidates": [],
+  "captains": null,
   "date": "14 Temmuz 2026",
-  "weekday": "Salı",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Gözleme, Terbiye Balık Çorbası, Çüros ve Patlıcan Kebabı Düelloları",
-  "source": "transkript",
-  "summary": "1. turda 9 yarışmacı geçti; 4 üçlü düello yapıldı. Koray Saygı (gözleme), Hatice Yurttaş Demir (terbiyeli balık çorbası), Simge (çüros) ve Yalçın Ballı (patlıcan kebabı, ❓ orta) 3. tura çıktı. Gülşen çüros çıkaramadı.",
+  "eliminated": null,
   "games": [
    {
-    "name": "Kıymalı kaşarlı gözleme",
     "detail": "25 dk",
+    "name": "Kıymalı kaşarlı gözleme",
     "winner": "Koray Saygı"
    },
    {
-    "name": "Terbiyeli balık çorbası",
     "detail": "30 dk; herkes kendi balığını seçti",
+    "name": "Terbiyeli balık çorbası",
     "winner": "Hatice Yurttaş Demir"
    },
    {
-    "name": "Çüros + acı çikolata sos",
     "detail": "Min 3 adet; süre [bulunamadı]",
+    "name": "Çüros + acı çikolata sos",
     "winner": "Simge"
    },
    {
-    "name": "Patlıcan kebabı + lavaş",
     "detail": "40 dk, mangalda",
+    "name": "Patlıcan kebabı + lavaş",
     "winner": "Yalçın Ballı"
    }
   ],
+  "id": "2026-07-14",
+  "immunity": null,
   "notes": [
    "Düello 4 kazanan anonsu ASR'de çelişkili (Hasan/Yalçın) — geri bildirim Yalçın'ı destekliyor, ❓ orta.",
    "Gülşen düelloda tabak çıkaramadı."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "source": "transkript",
+  "summary": "1. turda 9 yarışmacı geçti; 4 üçlü düello yapıldı. Koray Saygı (gözleme), Hatice Yurttaş Demir (terbiyeli balık çorbası), Simge (çüros) ve Yalçın Ballı (patlıcan kebabı, ❓ orta) 3. tura çıktı. Gülşen çüros çıkaramadı.",
+  "teams": null,
+  "title": "Seçim Turu — Gözleme, Terbiye Balık Çorbası, Çüros ve Patlıcan Kebabı Düelloları",
+  "week": "0. Hafta",
+  "weekday": "Salı"
  },
  {
-  "id": "2026-07-13",
+  "candidates": [],
+  "captains": null,
   "date": "13 Temmuz 2026",
-  "weekday": "Pazartesi",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Süt Helvası, Sakızlı Ahtapot, Menemen ve Fettuccine Alfredo Düelloları",
-  "source": "transkript",
-  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Beyrin Demirkol (süt helvası), Üveys Kürşat Eroğlu (sakızlı ahtapot), Gökçe (menemen) ve Demirhan Eltekin (fettuccine Alfredo) 3. tura çıktı. Masya Tırpan KAŞIK hediyesi aldı.",
+  "eliminated": null,
   "games": [
    {
-    "name": "Süt helvası",
     "detail": "Süre [bulunamadı]",
+    "name": "Süt helvası",
     "winner": "Beyrin Demirkol"
    },
    {
-    "name": "Sakızlı ahtapot",
     "detail": "30 dk; Mehmet Şef'in imza yemeği",
+    "name": "Sakızlı ahtapot",
     "winner": "Üveys Kürşat Eroğlu"
    },
    {
-    "name": "Menemen",
     "detail": "15 dk",
+    "name": "Menemen",
     "winner": "Gökçe"
    },
    {
-    "name": "Fettuccine Alfredo",
     "detail": "30 dk; taze makarna, parmesan sos",
+    "name": "Fettuccine Alfredo",
     "winner": "Demirhan Eltekin"
    }
   ],
+  "id": "2026-07-13",
+  "immunity": null,
   "notes": [
    "Masya Tırpan 1. turda KAŞIK hediyesi aldı."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "source": "transkript",
+  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Beyrin Demirkol (süt helvası), Üveys Kürşat Eroğlu (sakızlı ahtapot), Gökçe (menemen) ve Demirhan Eltekin (fettuccine Alfredo) 3. tura çıktı. Masya Tırpan KAŞIK hediyesi aldı.",
+  "teams": null,
+  "title": "Seçim Turu — Süt Helvası, Sakızlı Ahtapot, Menemen ve Fettuccine Alfredo Düelloları",
+  "week": "0. Hafta",
+  "weekday": "Pazartesi"
  },
  {
-  "id": "2026-07-12",
+  "candidates": [],
+  "captains": null,
   "date": "12 Temmuz 2026",
-  "weekday": "Pazar",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Kadın Budu Köfte, Künefe, Etli Yaprak Sarma ve Viyana Şnitzel Düelloları",
-  "source": "transkript",
-  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Fatmanur Yazıcı (kadın budu köfte), Alkan Sapmaz (künefe), Çiğdem Korkmaz Gülkan (etli yaprak sarma) ve Emre Can Ilkilmez (Viyana şnitzel) 3. tura çıktı. Acarkan Yukarı olası yedek olarak not edildi.",
+  "eliminated": null,
   "games": [
    {
-    "name": "Kadın budu köfte",
     "detail": "35 dk",
+    "name": "Kadın budu köfte",
     "winner": "Fatmanur Yazıcı"
    },
    {
-    "name": "Künefe",
     "detail": "25 dk; 1 porsiyon, kendi kabında",
+    "name": "Künefe",
     "winner": "Alkan Sapmaz"
    },
    {
-    "name": "Etli yaprak sarma",
     "detail": "40 dk; min 10 adet",
+    "name": "Etli yaprak sarma",
     "winner": "Çiğdem Korkmaz Gülkan"
    },
    {
-    "name": "Viyana şnitzel",
     "detail": "35 dk; baby patates + Bavyera patates salatası",
+    "name": "Viyana şnitzel",
     "winner": "Emre Can Ilkilmez"
    }
   ],
+  "id": "2026-07-12",
+  "immunity": null,
   "notes": [
    "Janet Kayar'a gelecek yıl ön elemesiz 1. tur hakkı teklif edildi.",
    "Acarkan Yukarı olası yedek olarak not edildi.",
    "Zümrüt Sarıgül ve Şükran Boyraz annelerinin anısına pişirdi."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "source": "transkript",
+  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Fatmanur Yazıcı (kadın budu köfte), Alkan Sapmaz (künefe), Çiğdem Korkmaz Gülkan (etli yaprak sarma) ve Emre Can Ilkilmez (Viyana şnitzel) 3. tura çıktı. Acarkan Yukarı olası yedek olarak not edildi.",
+  "teams": null,
+  "title": "Seçim Turu — Kadın Budu Köfte, Künefe, Etli Yaprak Sarma ve Viyana Şnitzel Düelloları",
+  "week": "0. Hafta",
+  "weekday": "Pazar"
  },
  {
-  "id": "2026-07-11",
+  "candidates": [],
+  "captains": null,
   "date": "11 Temmuz 2026",
-  "weekday": "Cumartesi",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Risotto, Edirne Tava Ciğeri, Panna Cotta ve Kilis Tava Düelloları",
-  "source": "transkript",
-  "summary": "1. turda 10 yarışmacı geçti; 4 düello yapıldı ama panna cotta düellosunda üç yarışmacı da tabak çıkaramadı ve kazanan olmadı. İrem Güven (risotto), Elif (Edirne tava ciğeri) ve Eyüp Can (Kilis tava) 3. tura çıktı — bu bölümden sadece 3 kişi geçti. Abdulcelil Erkan olası yedek olarak not edildi.",
+  "eliminated": null,
   "games": [
    {
-    "name": "Porcini mantarlı risotto",
     "detail": "Süre [bulunamadı]",
+    "name": "Porcini mantarlı risotto",
     "winner": "İrem Güven"
    },
    {
-    "name": "Edirne tava ciğeri + fasulye piyazı",
     "detail": "30 dk",
+    "name": "Edirne tava ciğeri + fasulye piyazı",
     "winner": "Elif"
    },
    {
-    "name": "Beyaz çikolatalı orman meyveli soslu panna cotta",
     "detail": "Kazanan yok — üç yarışmacı da tabak çıkaramadı",
+    "name": "Beyaz çikolatalı orman meyveli soslu panna cotta",
     "winner": null
    },
    {
-    "name": "Kilis tava + tırnaklı pide",
     "detail": "40 dk",
+    "name": "Kilis tava + tırnaklı pide",
     "winner": "Eyüp Can"
    }
   ],
+  "id": "2026-07-11",
+  "immunity": null,
   "notes": [
    "Panna cotta düellosu: Mehmet, Aziz, Enes — üçü de elendi, kazanan yok.",
    "Abdulcelil Erkan olası yedek olarak not edildi."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "source": "transkript",
+  "summary": "1. turda 10 yarışmacı geçti; 4 düello yapıldı ama panna cotta düellosunda üç yarışmacı da tabak çıkaramadı ve kazanan olmadı. İrem Güven (risotto), Elif (Edirne tava ciğeri) ve Eyüp Can (Kilis tava) 3. tura çıktı — bu bölümden sadece 3 kişi geçti. Abdulcelil Erkan olası yedek olarak not edildi.",
+  "teams": null,
+  "title": "Seçim Turu — Risotto, Edirne Tava Ciğeri, Panna Cotta ve Kilis Tava Düelloları",
+  "week": "0. Hafta",
+  "weekday": "Cumartesi"
  },
  {
-  "id": "2026-07-10",
+  "candidates": [],
+  "captains": null,
   "date": "10 Temmuz 2026",
-  "weekday": "Cuma",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Levrek Buğlama, Gnocchi, Ekşili Kuru Dolma ve Soğanlama Düelloları",
-  "source": "transkript",
-  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Tolga Han Özden (levrek buğlama), Kübra Satılmış (gnocchi), Armağan Kant (ekşili kuru dolma) ve Nevzat Güzel (soğanlama) 3. tura çıktı. Cihan Günay yemeğini tamamlayamadı, Onur Güven Yalçın yemeği ocakta bıraktığı için kural gereği elendi.",
+  "eliminated": null,
   "games": [
    {
-    "name": "Terbiyeli levrek buğlama",
     "detail": "30 dk",
+    "name": "Terbiyeli levrek buğlama",
     "winner": "Tolga Han Özden"
    },
    {
-    "name": "Pesto soslu gnocchi Genovese",
     "detail": "30 dk",
+    "name": "Pesto soslu gnocchi Genovese",
     "winner": "Kübra Satılmış"
    },
    {
-    "name": "Ekşili kuru dolma",
     "detail": "40 dk",
+    "name": "Ekşili kuru dolma",
     "winner": "Armağan Kant"
    },
    {
-    "name": "Soğanlama",
     "detail": "20 dk; saray mutfağı aşçı alım yemeği",
+    "name": "Soğanlama",
     "winner": "Nevzat Güzel"
    }
   ],
+  "id": "2026-07-10",
+  "immunity": null,
   "notes": [
    "Cihan Günay yemeğini tahtada bıraktı — tadım dışı elendi.",
    "Onur Güven Yalçın yemeği ocakta bıraktı — kural gereği elendi.",
    "Ekşili kuru dolma düellosunda 2./3. sıra ayrışmadı ❓."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "source": "transkript",
+  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Tolga Han Özden (levrek buğlama), Kübra Satılmış (gnocchi), Armağan Kant (ekşili kuru dolma) ve Nevzat Güzel (soğanlama) 3. tura çıktı. Cihan Günay yemeğini tamamlayamadı, Onur Güven Yalçın yemeği ocakta bıraktığı için kural gereği elendi.",
+  "teams": null,
+  "title": "Seçim Turu — Levrek Buğlama, Gnocchi, Ekşili Kuru Dolma ve Soğanlama Düelloları",
+  "week": "0. Hafta",
+  "weekday": "Cuma"
  },
  {
-  "id": "2026-07-09",
+  "candidates": [],
+  "captains": null,
   "date": "09 Temmuz 2026",
-  "weekday": "Perşembe",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Kalamar Dolması, Ratatouille, Tagliatelle Bolognese ve Etli Bamya Çorbası Düelloları",
-  "source": "transkript",
-  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Sercan Okyay (kalamar dolması), Hüseyin Kekeçim (ratatouille), Ayşe Nur İnal (tagliatelle Bolognese) ve Hatice Azman (etli bamya çorbası) 3. tura çıktı.",
+  "eliminated": null,
   "games": [
    {
-    "name": "Kalamar dolması",
     "detail": "35 dk",
+    "name": "Kalamar dolması",
     "winner": "Sercan Okyay"
    },
    {
-    "name": "Ratatouille",
     "detail": "35 dk; film versiyonu",
+    "name": "Ratatouille",
     "winner": "Hüseyin Kekeçim"
    },
    {
-    "name": "Tagliatelle Bolognese",
     "detail": "Süre [bulunamadı]",
+    "name": "Tagliatelle Bolognese",
     "winner": "Ayşe Nur İnal"
    },
    {
-    "name": "Etli bamya çorbası",
     "detail": "45 dk; Konya mutfağı, kuru bamya",
+    "name": "Etli bamya çorbası",
     "winner": "Hatice Azman"
    }
   ],
+  "id": "2026-07-09",
+  "immunity": null,
   "notes": [
    "Ceylan pişirme sırasında Hatice Azman'dan bamya tavsiyesi istedi; jüriler Hatice'nin karakterini övdü.",
    "Hatice Azman'ın kazanan ünvanı ASR'de bozuk ('Kısıkurda' ❓)."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "source": "transkript",
+  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Sercan Okyay (kalamar dolması), Hüseyin Kekeçim (ratatouille), Ayşe Nur İnal (tagliatelle Bolognese) ve Hatice Azman (etli bamya çorbası) 3. tura çıktı.",
+  "teams": null,
+  "title": "Seçim Turu — Kalamar Dolması, Ratatouille, Tagliatelle Bolognese ve Etli Bamya Çorbası Düelloları",
+  "week": "0. Hafta",
+  "weekday": "Perşembe"
  },
  {
-  "id": "2026-07-08",
+  "candidates": [],
+  "captains": null,
   "date": "08 Temmuz 2026",
-  "weekday": "Çarşamba",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Fish & Chips, Gyoza, Peynirli Pide ve Tom Yam Kung Düelloları",
-  "source": "transkript",
-  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Fazlı Bulut (fish & chips), Betül Altay (gyoza), Beyhan Aysal (peynirli pide) ve Olabi Laval (Tom Yam Kung) 3. tura çıktı. Hasan Alp Karabacak olası yedek olarak konuşuldu.",
+  "eliminated": null,
   "games": [
    {
-    "name": "Fish & chips",
     "detail": "35 dk; fish fingers + tarator sos",
+    "name": "Fish & chips",
     "winner": "Fazlı Bulut"
    },
    {
-    "name": "Gyoza",
     "detail": "35 dk; 3 adet",
+    "name": "Gyoza",
     "winner": "Betül Altay"
    },
    {
-    "name": "Peynirli pide",
     "detail": "35 dk; beyaz peynir + gravyer + kaşar",
+    "name": "Peynirli pide",
     "winner": "Beyhan Aysal"
    },
    {
-    "name": "Tom Yam Kung",
     "detail": "35 dk",
+    "name": "Tom Yam Kung",
     "winner": "Olabi Laval"
    }
   ],
+  "id": "2026-07-08",
+  "immunity": null,
   "notes": [
    "Hasan Alp Karabacak olası yedek olarak konuşuldu.",
    "Tom Yam Kung düellosunda 2./3. sıra çıkarım (❓ orta)."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "source": "transkript",
+  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Fazlı Bulut (fish & chips), Betül Altay (gyoza), Beyhan Aysal (peynirli pide) ve Olabi Laval (Tom Yam Kung) 3. tura çıktı. Hasan Alp Karabacak olası yedek olarak konuşuldu.",
+  "teams": null,
+  "title": "Seçim Turu — Fish & Chips, Gyoza, Peynirli Pide ve Tom Yam Kung Düelloları",
+  "week": "0. Hafta",
+  "weekday": "Çarşamba"
  },
  {
-  "id": "2026-07-07",
+  "candidates": [],
+  "captains": null,
   "date": "07 Temmuz 2026",
-  "weekday": "Salı",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Buffalo Wings, Çökertme Kebabı, Şıhıl Mahşi ve Kabak Çiçeği Dolması Düelloları",
-  "source": "transkript",
-  "summary": "Bölüm düello ortasında açılıyor; Düello 1 katılımcılarının 1. tur tabakları bu bölümün transkript parçasında yok. 4 düello yapıldı: Furkan (Buffalo Wings), Gülbahar ❓ (çökertme kebabı), Esra (Şıhıl Mahşi) ve Mine (kabak çiçeği dolması) 3. tura çıktı. Deniz Canan Pamukçu çift tadım kural ihlaliyle diskalifiye oldu. Şıhıl Mahşi'nin yöresi (Kilis vs Diyarbakır) tartışması yaşandı.",
+  "eliminated": null,
   "games": [
    {
-    "name": "Buffalo Wings",
     "detail": "Min 6 kanat; süre [bulunamadı]",
+    "name": "Buffalo Wings",
     "winner": "Furkan"
    },
    {
-    "name": "Çökertme kebabı",
     "detail": "35 dk, klasik",
+    "name": "Çökertme kebabı",
     "winner": "Gülbahar"
    },
    {
-    "name": "Şıhıl Mahşi",
     "detail": "45 dk; Kilis coğrafi işaretli",
+    "name": "Şıhıl Mahşi",
     "winner": "Esra"
    },
    {
-    "name": "Kabak çiçeği dolması",
     "detail": "35 dk; 5 adet",
+    "name": "Kabak çiçeği dolması",
     "winner": "Mine"
    }
   ],
+  "id": "2026-07-07",
+  "immunity": null,
   "notes": [
    "Bölüm düello ortasında açılıyor — Düello 1 katılımcılarının 1. tur tabakları [bulunamadı].",
    "Deniz Canan Pamukçu çift tadım nedeniyle diskalifiye oldu.",
    "Şıhıl Mahşi'nin yöresi tartışması: Esra Diyarbakır dedi, Kilis çıktı; Somer Şef şapka çıkardı.",
    "Gülbahar ismi ASR'de çok varyantlı (Gülbar/Gülbari/Gülbağa, anons 'Gülens') ❓ orta."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "source": "transkript",
+  "summary": "Bölüm düello ortasında açılıyor; Düello 1 katılımcılarının 1. tur tabakları bu bölümün transkript parçasında yok. 4 düello yapıldı: Furkan (Buffalo Wings), Gülbahar ❓ (çökertme kebabı), Esra (Şıhıl Mahşi) ve Mine (kabak çiçeği dolması) 3. tura çıktı. Deniz Canan Pamukçu çift tadım kural ihlaliyle diskalifiye oldu. Şıhıl Mahşi'nin yöresi (Kilis vs Diyarbakır) tartışması yaşandı.",
+  "teams": null,
+  "title": "Seçim Turu — Buffalo Wings, Çökertme Kebabı, Şıhıl Mahşi ve Kabak Çiçeği Dolması Düelloları",
+  "week": "0. Hafta",
+  "weekday": "Salı"
  },
  {
-  "id": "2026-07-06",
+  "candidates": [],
+  "captains": null,
   "date": "06 Temmuz 2026",
-  "weekday": "Pazartesi",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Ravioli, İslim Kebabı, Steak Tartare ve Karnıyarık Düelloları",
-  "source": "transkript",
-  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Bahar Kaya (ravioli), Hami Efe (İslim kebabı), Ferdi Yaka (steak tartare) ve Asuman Esmeray (karnıyarık) 3. tura çıktı. Asuman geçen sene elenmiş, ikinci denemesinde 3. tura çıktı.",
+  "eliminated": null,
   "games": [
    {
-    "name": "Ravioli",
     "detail": "35 dk; 5 adet, domates soslu + parmesan",
+    "name": "Ravioli",
     "winner": "Bahar Kaya"
    },
    {
-    "name": "İslim kebabı",
     "detail": "Süre [bulunamadı]; klasik köfteli versiyon",
+    "name": "İslim kebabı",
     "winner": "Hami Efe"
    },
    {
-    "name": "Steak tartare",
     "detail": "Süre [bulunamadı]",
+    "name": "Steak tartare",
     "winner": "Ferdi Yaka"
    },
    {
-    "name": "Karnıyarık + pilav",
     "detail": "40 dk",
+    "name": "Karnıyarık + pilav",
     "winner": "Asuman Esmeray"
    }
   ],
+  "id": "2026-07-06",
+  "immunity": null,
   "notes": [
    "İslim kebabı düellosunda 2./3. sıra ayrışmadı ❓.",
    "Katarina ismi ASR'de 'Katzıcı' diye de geçti ❓ orta.",
    "Hami Efe ve Ferdi Yaka isimleri ASR varyantlı ❓ orta."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "source": "transkript",
+  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Bahar Kaya (ravioli), Hami Efe (İslim kebabı), Ferdi Yaka (steak tartare) ve Asuman Esmeray (karnıyarık) 3. tura çıktı. Asuman geçen sene elenmiş, ikinci denemesinde 3. tura çıktı.",
+  "teams": null,
+  "title": "Seçim Turu — Ravioli, İslim Kebabı, Steak Tartare ve Karnıyarık Düelloları",
+  "week": "0. Hafta",
+  "weekday": "Pazartesi"
  },
  {
-  "id": "2026-07-05",
+  "candidates": [],
+  "captains": null,
   "date": "05 Temmuz 2026",
-  "weekday": "Pazar",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Avcı Böreği, Kalamar Tava, Paella ve Pizza Margherita Düelloları",
-  "source": "transkript",
-  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Fatma Yılmaz (avcı böreği), Nurettin ❓ (kalamar tava), Muhammed Yahya Haliloğlu (paella) ve Buse (pizza Margherita) 3. tura çıktı. Gülçin Baygın pizza çıkaramadığı için düello ortasında elendi.",
+  "eliminated": null,
   "games": [
    {
-    "name": "Avcı böreği",
     "detail": "3 adet; süre [bulunamadı]",
+    "name": "Avcı böreği",
     "winner": "Fatma Yılmaz"
    },
    {
-    "name": "Kalamar tava + cevizli tarator",
     "detail": "30 dk",
+    "name": "Kalamar tava + cevizli tarator",
     "winner": "Nurettin"
    },
    {
-    "name": "Paella",
     "detail": "35 dk; safran tek istenen baharat",
+    "name": "Paella",
     "winner": "Muhammed Yahya Haliloğlu"
    },
    {
-    "name": "Pizza Margherita",
     "detail": "30 dk",
+    "name": "Pizza Margherita",
     "winner": "Buse"
    }
   ],
+  "id": "2026-07-05",
+  "immunity": null,
   "notes": [
    "Gülçin Baygın pizza çıkaramadı — düello ortasında elendi.",
    "Kalamar tava düellosunun kazananı açıkça anons edilmedi; Nurettin çıkarım (❓ orta).",
    "Buse'nin giriş cümlesi ASR'de bozuk ('Museş'tan') ❓ orta."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "source": "transkript",
+  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Fatma Yılmaz (avcı böreği), Nurettin ❓ (kalamar tava), Muhammed Yahya Haliloğlu (paella) ve Buse (pizza Margherita) 3. tura çıktı. Gülçin Baygın pizza çıkaramadığı için düello ortasında elendi.",
+  "teams": null,
+  "title": "Seçim Turu — Avcı Böreği, Kalamar Tava, Paella ve Pizza Margherita Düelloları",
+  "week": "0. Hafta",
+  "weekday": "Pazar"
  },
  {
-  "id": "2026-07-04",
+  "candidates": [],
+  "captains": null,
   "date": "04 Temmuz 2026",
-  "weekday": "Cumartesi",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Hokkien Fried Rice, İçli Köfte, Minestrone ve Kadayıf Dolması Düelloları",
-  "source": "transkript",
-  "summary": "1. turda 15 yarışmacı geçti; 4 üçlü düello yapıldı. Mertcan Şirin (Hokkien Fried Rice), Sultan Yılmaz (içli köfte), Burçin (Minestrone) ve Şadi (kadayıf dolması) 3. tura çıktı. Tayyar süre bitiminde tabağını tezgâha koyamadığı için kural gereği elendi. Kadayıf dolması düellosunda jüriler 2-1 ayrıştı, kararı Mehmet Şef verdi.",
+  "eliminated": null,
   "games": [
    {
-    "name": "Hokkien Fried Rice",
     "detail": "Tayvan; yasemin pirinci, wok; süre [bulunamadı]",
+    "name": "Hokkien Fried Rice",
     "winner": "Mertcan Şirin"
    },
    {
-    "name": "İçli köfte",
     "detail": "40 dk; 3 adet",
+    "name": "İçli köfte",
     "winner": "Sultan Yılmaz"
    },
    {
-    "name": "Minestrone çorbası",
     "detail": "40 dk",
+    "name": "Minestrone çorbası",
     "winner": "Burçin"
    },
    {
-    "name": "Kadayıf dolması",
     "detail": "3 adet; süre [bulunamadı]",
+    "name": "Kadayıf dolması",
     "winner": "Şadi"
    }
   ],
+  "id": "2026-07-04",
+  "immunity": null,
   "notes": [
    "Tayyar kural ihlaliyle elendi (süre bitiminde tabak tezgâhta değildi); önlüğü kızı Hanzade'ye hediye edildi.",
    "Kadayıf dolması düellosunda jüriler 2-1 ayrıştı; karar Mehmet Şef'e kaldı.",
@@ -10113,70 +10167,56 @@ const EPISODES = [
    "Hakan Beyoğlu'na küçük bir yedek umudu bırakıldı.",
    "Dörtyol'da yaşayan enginar yarışmacısının adı transkriptte söylenmedi."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "source": "transkript",
+  "summary": "1. turda 15 yarışmacı geçti; 4 üçlü düello yapıldı. Mertcan Şirin (Hokkien Fried Rice), Sultan Yılmaz (içli köfte), Burçin (Minestrone) ve Şadi (kadayıf dolması) 3. tura çıktı. Tayyar süre bitiminde tabağını tezgâha koyamadığı için kural gereği elendi. Kadayıf dolması düellosunda jüriler 2-1 ayrıştı, kararı Mehmet Şef verdi.",
+  "teams": null,
+  "title": "Seçim Turu — Hokkien Fried Rice, İçli Köfte, Minestrone ve Kadayıf Dolması Düelloları",
+  "week": "0. Hafta",
+  "weekday": "Cumartesi"
  },
  {
-  "id": "2026-07-03",
+  "candidates": [],
+  "captains": null,
   "date": "03 Temmuz 2026",
-  "weekday": "Cuma",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Tatlı Ekşi Soslu Tavuk, Otlu Mücver, İzmir Köfte ve Saç Tava Düelloları",
-  "source": "transkript",
-  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Faruk Garip (tatlı ekşi soslu tavuk), Cansu Şöhret (otlu mücver), Nesibe Yalçın (İzmir köfte) ve Batuhan Nazikoğlu (saç tava) 3. tura çıktı. Nesibe önlüğünü imzalatıp oğlu Efe'ye gönderdi.",
+  "eliminated": null,
   "games": [
    {
-    "name": "Tatlı ekşi soslu tavuk",
     "detail": "Ananas, Sriracha, bal, sirke, soya sos; wok; süre [bulunamadı]",
+    "name": "Tatlı ekşi soslu tavuk",
     "winner": "Faruk Garip"
    },
    {
-    "name": "Otlu mücver",
     "detail": "Ege usulü; 3 adet çay tabağı; domates sos + sarımsaklı limonlu yoğurt; süre [bulunamadı]",
+    "name": "Otlu mücver",
     "winner": "Cansu Şöhret"
    },
    {
-    "name": "İzmir köfte + pirinç pilavı",
     "detail": "45 dk; üç yarışmacı da İzmirli",
+    "name": "İzmir köfte + pirinç pilavı",
     "winner": "Nesibe Yalçın"
    },
    {
-    "name": "Saç tava + meyane pilavı",
     "detail": "Süre [bulunamadı]",
+    "name": "Saç tava + meyane pilavı",
     "winner": "Batuhan Nazikoğlu"
    }
   ],
+  "id": "2026-07-03",
+  "immunity": null,
   "notes": [
    "Özlem Bozkaya'nın empanada ataması eleme yoluyla ❓ orta.",
    "Nesibe Yalçın önlüğünü imzalatıp oğlu Efe'ye gönderdi."
   ],
-  "captains": null,
-  "teams": null,
   "pot": [],
-  "eliminated": null,
-  "immunity": null,
-  "candidates": []
+  "source": "transkript",
+  "summary": "1. turda 12 yarışmacı geçti; 4 üçlü düello yapıldı. Faruk Garip (tatlı ekşi soslu tavuk), Cansu Şöhret (otlu mücver), Nesibe Yalçın (İzmir köfte) ve Batuhan Nazikoğlu (saç tava) 3. tura çıktı. Nesibe önlüğünü imzalatıp oğlu Efe'ye gönderdi.",
+  "teams": null,
+  "title": "Seçim Turu — Tatlı Ekşi Soslu Tavuk, Otlu Mücver, İzmir Köfte ve Saç Tava Düelloları",
+  "week": "0. Hafta",
+  "weekday": "Cuma"
  },
  {
-  "id": "2026-07-02",
-  "date": "2 Temmuz 2026",
-  "weekday": "Perşembe",
-  "week": "0. Hafta",
-  "title": "Seçim Turu — Son Önlükler",
-  "source": "transkript",
-  "summary": "Seçim turunun son önlükleri: 15 aday yemek yaptı, 9'u ikinci tura geçti, 6'sı elendi. Hatice Tuncay'ın 2 yıldır herkese yazarak başvurması, Aleyna Sena Övündür'ün çok tuzlu sosu ve Mirsat'ın sınırdan geçişi öne çıktı.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "9 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Tuğçe",
    "İbrahim",
@@ -10188,32 +10228,32 @@ const EPISODES = [
    "Mert Can Şirin",
    "Mirsat"
   ],
+  "captains": null,
+  "date": "2 Temmuz 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "9 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-07-02",
+  "immunity": null,
   "notes": [
    "Aleyna Sena Övündür 1 evet 2 hayır ile elendi (bir hayır 'hayır demek için yeterli bir sebep' ifadesiyle ima ediliyor).",
    "Mirsat'ın geçişi 'sınır' ifadesiyle ❓ orta güven.",
    "Tuğçe'nin soyadı net değil ❓; İbrahim'in soyadı ve yemek adı çıkarımla ❓."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "Seçim turunun son önlükleri: 15 aday yemek yaptı, 9'u ikinci tura geçti, 6'sı elendi. Hatice Tuncay'ın 2 yıldır herkese yazarak başvurması, Aleyna Sena Övündür'ün çok tuzlu sosu ve Mirsat'ın sınırdan geçişi öne çıktı.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu — Son Önlükler",
+  "week": "0. Hafta",
+  "weekday": "Perşembe"
  },
  {
-  "id": "2026-07-01",
-  "date": "1 Temmuz 2026",
-  "weekday": "Çarşamba",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "14 aday yemek yaptı, 10'u ikinci tura geçti, 4'ü elendi. Emine Dolg elendi ama annesi Ruki Akbel Yay'a 1,5 saatlik ikinci şans verildi; Ruki de elendi. Cem Çam basketbol ribaund oyununu kazanıp önlüğü aldı. Neslihan Tokay 4 evetle (3 şef + kızı) geçti.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "10 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Zübeyde Hanım Altınkeser",
    "Tayyar Seçkin",
@@ -10226,31 +10266,31 @@ const EPISODES = [
    "Neslihan Tokay",
    "Koray Saygı"
   ],
+  "captains": null,
+  "date": "1 Temmuz 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "10 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-07-01",
+  "immunity": null,
   "notes": [
    "Tayyar Seçkin ve Aslı Çelik'in yemek adları transkriptte yakalanamadı [bulunamadı].",
    "Emine Dolg 1 evet 2 hayır ile elendi."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "14 aday yemek yaptı, 10'u ikinci tura geçti, 4'ü elendi. Emine Dolg elendi ama annesi Ruki Akbel Yay'a 1,5 saatlik ikinci şans verildi; Ruki de elendi. Cem Çam basketbol ribaund oyununu kazanıp önlüğü aldı. Neslihan Tokay 4 evetle (3 şef + kızı) geçti.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Çarşamba"
  },
  {
-  "id": "2026-06-30",
-  "date": "30 Haziran 2026",
-  "weekday": "Salı",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "11 aday yemek yaptı, 9'u ikinci tura geçti, 2'si elendi. Mukaddes Sargut'un kararı 11 yaşındaki oğlu Ulaş'ın yanında açıklanmak istenmedi; Ulaş'a hediye önlük verildi. Hakkı Kanat'ın kardeşi Ayaz önlüğü bağladı.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "9 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Ayça Çelik",
    "Türkan Arı",
@@ -10262,31 +10302,31 @@ const EPISODES = [
    "Batuhan Nazikoğlu",
    "Gülçin Baygın"
   ],
+  "captains": null,
+  "date": "30 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "9 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-30",
+  "immunity": null,
   "notes": [
    "Mukaddes Sargut 1 evet 1 hayır sonrası Mehmet Şef'in 'biraz daha çalışın' sözüyle elendi (karar Ulaş'ın yanında açıklanmadı).",
    "Ayça Çelik'in yemek adı transkriptte yakalanamadı [bulunamadı]."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "11 aday yemek yaptı, 9'u ikinci tura geçti, 2'si elendi. Mukaddes Sargut'un kararı 11 yaşındaki oğlu Ulaş'ın yanında açıklanmak istenmedi; Ulaş'a hediye önlük verildi. Hakkı Kanat'ın kardeşi Ayaz önlüğü bağladı.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Salı"
  },
  {
-  "id": "2026-06-29",
-  "date": "29 Haziran 2026",
-  "weekday": "Pazartesi",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "14 aday yemek yaptı, 11'i ikinci tura geçti, 3'ü elendi. Taylan Duman'ın 'private şef' tanımı şeflerle tartışma yarattı.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "11 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Ceylan Danışmaz",
    "Taylan Duman",
@@ -10300,31 +10340,31 @@ const EPISODES = [
    "Doğukan Akkuş",
    "Onur Güven Yalçın"
   ],
+  "captains": null,
+  "date": "29 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "11 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-29",
+  "immunity": null,
   "notes": [
    "Şengül Karapınar'ın yemek adı transkriptte yakalanamadı [bulunamadı].",
    "Onur Güven Yalçın'ın yemeği 'Karmaç + et' olarak çıkarımla ❓."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "14 aday yemek yaptı, 11'i ikinci tura geçti, 3'ü elendi. Taylan Duman'ın 'private şef' tanımı şeflerle tartışma yarattı.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Pazartesi"
  },
  {
-  "id": "2026-06-28",
-  "date": "28 Haziran 2026",
-  "weekday": "Pazar",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "14 aday yemek yaptı, 9'u ikinci tura geçti, 5'i elendi. Tokatlı pastacı Ahmet'in tabağı Sezer'in geçen seneki tabağına benzetildi; 'Kaybol' sözüyle elendi.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "9 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Pelin Peker",
    "Feride Dalkesen",
@@ -10336,32 +10376,32 @@ const EPISODES = [
    "Üveyis Kürşatoğlu",
    "Kezban Çintaş Çolak"
   ],
+  "captains": null,
+  "date": "28 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "9 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-28",
+  "immunity": null,
   "notes": [
    "Erzurumlu öğrencinin adı şeflerin hitabıyla 'Enes' ❓, soyadı bilinmiyor; 3 hayır ile elendi.",
    "Ahmet'in soyadı ASR'da 'Hamfanedan' gibi duyuluyor ❓.",
    "Kezban Çintaş Çolak'ın yemek adı transkriptte yakalanamadı [bulunamadı]."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "14 aday yemek yaptı, 9'u ikinci tura geçti, 5'i elendi. Tokatlı pastacı Ahmet'in tabağı Sezer'in geçen seneki tabağına benzetildi; 'Kaybol' sözüyle elendi.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Pazar"
  },
  {
-  "id": "2026-06-27",
-  "date": "27 Haziran 2026",
-  "weekday": "Cumartesi",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "19 aday yemek yaptı, 14'ü ikinci tura geçti, 5'i elendi. Zeliha Kahraman 2 evet 1 hayır ile geçti. Nursena'nın ailesi segmentinde 'tabağa dokundu, iptal etti' ifadesi geçiyor; ayrı bir yarışmacı sayılmadı.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "14 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Gülten Bayram",
    "Birkan",
@@ -10378,31 +10418,31 @@ const EPISODES = [
    "Mehmet Şerif Filiz",
    "Ömer Aydın"
   ],
+  "captains": null,
+  "date": "27 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "14 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-27",
+  "immunity": null,
   "notes": [
    "Sena, Armağan Kant ve Mehmet Şerif Filiz'in yemek adları transkriptte yakalanamadı [bulunamadı].",
    "Nursena ailesi segmentindeki 'iptal' ifadesi belirsiz ❓."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "19 aday yemek yaptı, 14'ü ikinci tura geçti, 5'i elendi. Zeliha Kahraman 2 evet 1 hayır ile geçti. Nursena'nın ailesi segmentinde 'tabağa dokundu, iptal etti' ifadesi geçiyor; ayrı bir yarışmacı sayılmadı.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Cumartesi"
  },
  {
-  "id": "2026-06-26",
-  "date": "26 Haziran 2026",
-  "weekday": "Cuma",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "13 aday yemek yaptı, 12'si ikinci tura geçti, 1'i elendi. Umut Mavi yarışmadan elendi ama Danilo Şef İzmir restoranına iş teklifi yaptı. Nesibe Mutlu Erken'in kızlarına 'annen kazanmadı' şakası yapıldı — aslında geçti. Vural Çelik oğlak örme kokoreç ile geçti.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "12 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Tolga Döker",
    "Nesibe Mutlu Erken",
@@ -10417,31 +10457,31 @@ const EPISODES = [
    "Deniz Canan Pamukçu",
    "Ayşe Nur İnal"
   ],
+  "captains": null,
+  "date": "26 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "12 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-26",
+  "immunity": null,
   "notes": [
    "Nurettin Erçoğun ve Ali Sinan Can Arslan'ın yemek adları transkriptte yakalanamadı [bulunamadı].",
    "Alper Arsanbaş 2 evet 1 hayır ile geçti ('Hadi bir daha görelim seni')."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "13 aday yemek yaptı, 12'si ikinci tura geçti, 1'i elendi. Umut Mavi yarışmadan elendi ama Danilo Şef İzmir restoranına iş teklifi yaptı. Nesibe Mutlu Erken'in kızlarına 'annen kazanmadı' şakası yapıldı — aslında geçti. Vural Çelik oğlak örme kokoreç ile geçti.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Cuma"
  },
  {
-  "id": "2026-06-25",
-  "date": "25 Haziran 2026",
-  "weekday": "Perşembe",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "11 aday yemek yaptı, 10'u ikinci tura geçti, 1'i elendi. Nesibe Yalçın'ın hamur dolması (annesi Kütahyalı, babası Antalyalı; 'Meles' lakabı) ikinci turu geçti. Furkan Genç'e 'Numaranı aldım oğlum senin' denilerek önlük verildi.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "10 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Hüseyin Kekeç",
    "Berin Demirkol",
@@ -10454,32 +10494,32 @@ const EPISODES = [
    "Furkan Genç",
    "Berinay Palamut"
   ],
+  "captains": null,
+  "date": "25 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "10 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-25",
+  "immunity": null,
   "notes": [
    "Hamur dolması yarışmacısı ile Nesibe Yalçın aynı kişidir (bloklar birleştirildi).",
    "Furkan Genç'in geçişi 'Numaranı aldım' ifadesiyle ❓ orta güven.",
    "Hüseyin Kekeç'in yemek adı transkriptte yakalanamadı [bulunamadı]."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "11 aday yemek yaptı, 10'u ikinci tura geçti, 1'i elendi. Nesibe Yalçın'ın hamur dolması (annesi Kütahyalı, babası Antalyalı; 'Meles' lakabı) ikinci turu geçti. Furkan Genç'e 'Numaranı aldım oğlum senin' denilerek önlük verildi.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Perşembe"
  },
  {
-  "id": "2026-06-24",
-  "date": "24 Haziran 2026",
-  "weekday": "Çarşamba",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "13 aday yemek yaptı, 10'u ikinci tura geçti, 3'ü elendi. Enes Vardar 140 kilodan 90 kiloya düştüğünü anlattı. Gökhan Gökpınar'a 'seneye öngörüşmeden seni direkt alalım' denilerek elendi.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "10 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Selinay Kocaer",
    "Hasan Emanet",
@@ -10492,31 +10532,31 @@ const EPISODES = [
    "Hatice Yurttaş Demir",
    "Ferit Altıntop"
   ],
+  "captains": null,
+  "date": "24 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "10 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-24",
+  "immunity": null,
   "notes": [
    "Mine, Enes Vardar ve Ferit Altıntop'un yemek adları transkriptte yakalanamadı [bulunamadı].",
    "Hasan Emanet'in yemek adı 'Nocetto/Nojetto Pollo' ASR ❓."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "13 aday yemek yaptı, 10'u ikinci tura geçti, 3'ü elendi. Enes Vardar 140 kilodan 90 kiloya düştüğünü anlattı. Gökhan Gökpınar'a 'seneye öngörüşmeden seni direkt alalım' denilerek elendi.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Çarşamba"
  },
  {
-  "id": "2026-06-23",
-  "date": "23 Haziran 2026",
-  "weekday": "Salı",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "16 aday yemek yaptı, 11'i ikinci tura geçti, 5'i elendi. Tolga 'ilk etabın açık ara en etkileyici performansı' övgüsünü aldı. Fatma Aşlar 6 yıldır bekleyip katıldı ama elendi.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "11 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Emel Kübra Tayanç",
    "Veysel Kaş",
@@ -10530,32 +10570,32 @@ const EPISODES = [
    "Yıldız",
    "Emre İlkililmez"
   ],
+  "captains": null,
+  "date": "23 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "11 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-23",
+  "immunity": null,
   "notes": [
    "Fatma Aşlar'ın soyadı ham kontrolden: 'Fatma Aşlar', Nevşehir Avanos doğumlu; yemeği tavuk (adı verilmedi) — CSV'de yok.",
    "Arda Mutlu, Tolga ve Yıldız'ın yemek adları transkriptte yakalanamadı [bulunamadı].",
    "Burak'ın yemeği 'Robes Pier' ASR ❓."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "16 aday yemek yaptı, 11'i ikinci tura geçti, 5'i elendi. Tolga 'ilk etabın açık ara en etkileyici performansı' övgüsünü aldı. Fatma Aşlar 6 yıldır bekleyip katıldı ama elendi.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Salı"
  },
  {
-  "id": "2026-06-22",
-  "date": "22 Haziran 2026",
-  "weekday": "Pazartesi",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "11 aday yemek yaptı, 9'u ikinci tura geçti, 2'si elendi. Emin Uslu'ya 'ana kadroya girmezsen şaşırım' denildi. Hüsne geçen sene kadayıf dolmasıyla katılmış, üçlü düelloda Rukiye'ye elenmiş; bu sene 3 evetle geçti.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "9 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Amin Sasani",
    "Hüsne",
@@ -10567,31 +10607,31 @@ const EPISODES = [
    "Şeyma Çalık",
    "Eyüp Can Güneş"
   ],
+  "captains": null,
+  "date": "22 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "9 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-22",
+  "immunity": null,
   "notes": [
    "Hüsne'nin soyadı ve yemek adı transkriptte yakalanamadı [bulunamadı]; isim 'Hüsne' ❓ orta güven.",
    "Emin Uslu'nun yemek adı transkriptte yakalanamadı [bulunamadı]."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "11 aday yemek yaptı, 9'u ikinci tura geçti, 2'si elendi. Emin Uslu'ya 'ana kadroya girmezsen şaşırım' denildi. Hüsne geçen sene kadayıf dolmasıyla katılmış, üçlü düelloda Rukiye'ye elenmiş; bu sene 3 evetle geçti.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Pazartesi"
  },
  {
-  "id": "2026-06-21",
-  "date": "21 Haziran 2026",
-  "weekday": "Pazar",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "19 aday yemek yaptı, 13'ü ikinci tura geçti, 6'sı elendi. Melih Yılmaz'a ustası Araz Şef'in ahilik önlük töreni anlatıldı. Asuman Esmeray geçen sene de katılmıştı; bu sene de elendi. Baran'ın levrek simidi sonuçlanmadı.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "13 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Tuğba Karayaka",
    "Gülzar Kutluk",
@@ -10607,32 +10647,32 @@ const EPISODES = [
    "Melih Yılmaz",
    "Recep"
   ],
+  "captains": null,
+  "date": "21 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "13 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-21",
+  "immunity": null,
   "notes": [
    "Hacı Erkan Yukarı ham kontrolden geçti ('bir kez daha görmek istiyorum. Evet diyorum').",
    "Asuman Esmeray 'yetenekler maalesef daha ileriye gidemiyor' sözüyle elendi.",
    "Janet Kayar, Harun Üzen ve Melih Yılmaz'ın yemek adları transkriptte yakalanamadı [bulunamadı]; Recep'in yemeği 'kelle' çıkarımla ❓."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "19 aday yemek yaptı, 13'ü ikinci tura geçti, 6'sı elendi. Melih Yılmaz'a ustası Araz Şef'in ahilik önlük töreni anlatıldı. Asuman Esmeray geçen sene de katılmıştı; bu sene de elendi. Baran'ın levrek simidi sonuçlanmadı.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Pazar"
  },
  {
-  "id": "2026-06-20",
-  "date": "20 Haziran 2026",
-  "weekday": "Cumartesi",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "13 aday yemek yaptı, 10'u ikinci tura geçti, 3'ü elendi. Sezer Odavaş horoz billuru ile geçti. Fatma Nur Yazıcı'ya Danilo Şef restoranında eğitim teklifi de geçti. Simge Çıtak 3 evetle geçti.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "10 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Zeynep Çelik",
    "Zeynep Gözde Soytemiz",
@@ -10645,31 +10685,31 @@ const EPISODES = [
    "Sezer Odavaş",
    "Simge Çıtak"
   ],
+  "captains": null,
+  "date": "20 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "10 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-20",
+  "immunity": null,
   "notes": [
    "Batuhan Dağlı 1 evet 2 hayır ile elendi.",
    "Abdulcelil Erkan'ın adı ASR'da 'Abdulcel/Abdulce Erkan' ❓; Arif Semet Asar'ın yemeği 'Şifle' ASR ❓; Simge Çıtak'ın yemek adı transkriptte yakalanamadı [bulunamadı]."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "13 aday yemek yaptı, 10'u ikinci tura geçti, 3'ü elendi. Sezer Odavaş horoz billuru ile geçti. Fatma Nur Yazıcı'ya Danilo Şef restoranında eğitim teklifi de geçti. Simge Çıtak 3 evetle geçti.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Cumartesi"
  },
  {
-  "id": "2026-06-14",
-  "date": "14 Haziran 2026",
-  "weekday": "Pazar",
-  "week": "0. Hafta",
-  "title": "Seçim Turu",
-  "source": "transkript",
-  "summary": "11 aday yemek yaptı, 8'i ikinci tura geçti, 3'ü elendi. Gülbahar Meşe 3 evetle geçti; oğlu Mustafa Batuhan'ın doğum günüydü. Hande Dalyler'in çikolatalı tatlısının kapağı kırıldı; 'yolculuğum burada sona eriyor' diyerek elendi.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "8 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Kazya Çalık",
    "Gökçe",
@@ -10680,32 +10720,32 @@ const EPISODES = [
    "Tolga Han Özden",
    "Faruk Önder"
   ],
+  "captains": null,
+  "date": "14 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "8 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-14",
+  "immunity": null,
   "notes": [
    "Kazya Çalık'ın adı 'Kadriye Çalık' olarak da duyuluyor ❓.",
    "Gökçe ve Faruk Önder'in yemek adları transkriptte yakalanamadı [bulunamadı]; Faruk'un tatlısı lokma temalı ❓.",
    "Hande Dalyler 1 evet 1 hayır sonrası Mehmet Şef'in kararıyla elendi."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "11 aday yemek yaptı, 8'i ikinci tura geçti, 3'ü elendi. Gülbahar Meşe 3 evetle geçti; oğlu Mustafa Batuhan'ın doğum günüydü. Hande Dalyler'in çikolatalı tatlısının kapağı kırıldı; 'yolculuğum burada sona eriyor' diyerek elendi.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Seçim Turu",
+  "week": "0. Hafta",
+  "weekday": "Pazar"
  },
  {
-  "id": "2026-06-13",
-  "date": "13 Haziran 2026",
-  "weekday": "Cumartesi",
-  "week": "0. Hafta",
-  "title": "Sezon Prömiyeri — Seçim Turu (İllere Gidiş)",
-  "source": "transkript",
-  "summary": "Sezon prömiyeri: şefler ilk kez merkez illere gidip adayların ayağına gitti. 12 aday yemek yaptı, 11'i ikinci tura geçti, 1'i elendi. Filiz Aksoy'un önlüğünü kızı taktı; Olab Laval (Trabzonlu/Nijeryalı, futbolcuların özel aşçısı) Jollof rice ile geçti; Hasan Alp Karabacak'ın önlüğünü ablası taktı.",
-  "pot": [],
-  "games": [
-   {
-    "name": "Seçim",
-    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
-    "winner": "11 aday ikinci tura geçti"
-   }
-  ],
   "candidates": [
    "Filiz Aksoy",
    "Cihan Günay",
@@ -10719,13 +10759,28 @@ const EPISODES = [
    "Erkan",
    "Hasan Alp Karabacak"
   ],
+  "captains": null,
+  "date": "13 Haziran 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Her aday 5 dakikada bir yemek yapar; 2+ evet ikinci tura geçirir.",
+    "name": "Seçim",
+    "winner": "11 aday ikinci tura geçti"
+   }
+  ],
+  "id": "2026-06-13",
+  "immunity": null,
   "notes": [
    "Hasan Temiz'in kararı transkriptte yarım kalıyor; yumurta çiğ + hollandez olmamış + 'olmaması lazımdı' ifadeleriyle elendi ❓ yuksek güven.",
    "Cihan Günay'ın adı 'Can Günay' olarak da duyuluyor ❓; Nilay Özgen ve Erkan'ın yemek adları transkriptte yakalanamadı [bulunamadı]; Levent Odabaş'ın yemeği kuzu (adı verilmedi)."
   ],
-  "captains": null,
+  "pot": [],
+  "source": "transkript",
+  "summary": "Sezon prömiyeri: şefler ilk kez merkez illere gidip adayların ayağına gitti. 12 aday yemek yaptı, 11'i ikinci tura geçti, 1'i elendi. Filiz Aksoy'un önlüğünü kızı taktı; Olab Laval (Trabzonlu/Nijeryalı, futbolcuların özel aşçısı) Jollof rice ile geçti; Hasan Alp Karabacak'ın önlüğünü ablası taktı.",
   "teams": null,
-  "eliminated": null,
-  "immunity": null
+  "title": "Sezon Prömiyeri — Seçim Turu (İllere Gidiş)",
+  "week": "0. Hafta",
+  "weekday": "Cumartesi"
  }
 ];
