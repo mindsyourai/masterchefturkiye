@@ -230,7 +230,7 @@ const SITE = {
   "6 Kasım 2026",
   "7 Kasım 2026"
  ],
- "updated": "20 Aralık 2026"
+ "updated": "21 Aralık 2026"
 };
 
 /* Yarışmacılar — wins: yalnızca kaynaklarda açıkça yazan galibiyetler.
@@ -709,6 +709,35 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": null,
+  "date": "21 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "1. tur: Armağan 20, Tolgahan 20, Bahar 19,5, Enes 19,5, Ayşe 18,5, Muhammed 17, Tolga 16,5. 2. tur (konuk şef Rafet): Armağan 30,5, Tolga 27,5, Bahar 26,5, Muhammed 25,5, Tolgahan 23,5, Ayşe 22,5, Enes 16,5. Toplam: Armağan 50,5, Bahar 46, Tolga 44, Tolgahan 43,5, Muhammed 42,5, Ayşe 41, Enes 36. İlk ceketi Armağan aldı.",
+    "name": "Ceket oyunu",
+    "winner": "Armağan Kırant"
+   }
+  ],
+  "id": "2026-12-21",
+  "immunity": null,
+  "notes": [
+   "İlk ceket oyunu: Armağan toplam 50,5 puanla ilk ceketi aldı",
+   "1. tur: Armağan ve Tolgahan 20 ile zirvede",
+   "2. tur konuk şef Rafet: Armağan 30,5 (8/8/7,5/7), Enes 16,5 ile çöktü",
+   "Kalan 6 kişi 4 ceket için yarışacak"
+  ],
+  "pot": [],
+  "source": "MK",
+  "summary": "21 Aralık ilk ceket oyunu: Armağan toplam 50,5 puanla ilk ceketi aldı. 1. tur Armağan/Tolgahan 20, Bahar/Enes 19,5, Ayşe 18,5, Muhammed 17, Tolga 16,5. 2. tur (konuk şef Rafet) Armağan 30,5, Tolga 27,5, Bahar 26,5, Muhammed 25,5, Tolgahan 23,5, Ayşe 22,5, Enes 16,5. Kalan 6 kişi 4 ceket için yarışacak.",
+  "teams": null,
+  "title": "İlk ceket Armağan'ın (50,5)",
+  "week": "20. Hafta",
+  "weekday": "Pazartesi"
+ },
  {
   "candidates": [],
   "captainRedPoint": false,
