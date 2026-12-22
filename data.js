@@ -230,7 +230,7 @@ const SITE = {
   "6 Kasım 2026",
   "7 Kasım 2026"
  ],
- "updated": "21 Aralık 2026"
+ "updated": "22 Aralık 2026"
 };
 
 /* Yarışmacılar — wins: yalnızca kaynaklarda açıkça yazan galibiyetler.
@@ -709,6 +709,35 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": null,
+  "date": "22 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "1. tur: Muhammed 30,5, Bahar 27,5, Enes 26,5, Tolgahan 25, Ayşe 20, Tolga 20. 2. tur: Ayşe 24, Bahar 23, Tolga 21,5, Tolgahan 20,5, Enes 20, Muhammed 18. Toplam: Bahar 50,5, Muhammed 48,5, Enes 46,5, Tolgahan 45,5, Ayşe 44, Tolga 41,5. İkinci ceketi Bahar aldı.",
+    "name": "Ceket oyunu 2. gün",
+    "winner": "Bahar Kaya"
+   }
+  ],
+  "id": "2026-12-22",
+  "immunity": null,
+  "notes": [
+   "İkinci ceket oyunu: Bahar toplam 50,5 puanla ikinci ceketi aldı",
+   "1. tur lideri Muhammed (30,5) 2. turda 18 ile geriledi",
+   "Ayşe 2. turda 24 ile en iyiydi ama toplamda 5. oldu",
+   "Armağan + Bahar ceketli; kalan 5 kişi 3 ceket için yarışacak"
+  ],
+  "pot": [],
+  "source": "MK",
+  "summary": "22 Aralık ikinci ceket oyunu: Bahar toplam 50,5 puanla ikinci ceketi aldı. Muhammed 48,5, Enes 46,5, Tolgahan 45,5, Ayşe 44, Tolga 41,5. Armağan ve Bahar ceketli; kalan 5 kişi 3 ceket için yarışacak.",
+  "teams": null,
+  "title": "İkinci ceket Bahar'ın (50,5)",
+  "week": "20. Hafta",
+  "weekday": "Salı"
+ },
  {
   "candidates": [],
   "captainRedPoint": false,
