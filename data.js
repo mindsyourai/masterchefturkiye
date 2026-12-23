@@ -230,7 +230,7 @@ const SITE = {
   "6 Kasım 2026",
   "7 Kasım 2026"
  ],
- "updated": "22 Aralık 2026"
+ "updated": "23 Aralık 2026"
 };
 
 /* Yarışmacılar — wins: yalnızca kaynaklarda açıkça yazan galibiyetler.
@@ -709,6 +709,34 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": null,
+  "date": "23 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "1. tur: Muhammed 22, Enes 21,5, Ayşe 21, Tolgahan 20, Tolga 18,5. 2. tur: Muhammed 30, Tolga 30, Ayşe 25, Tolgahan 23, Enes 22. Toplam: Muhammed 52, Tolga 48,5, Ayşe 46, Enes 43,5, Tolgahan 43. Üçüncü ceketi Muhammed aldı.",
+    "name": "Ceket oyunu 3. gün",
+    "winner": "Muhammed Yahya Haliloğlu"
+   }
+  ],
+  "id": "2026-12-23",
+  "immunity": null,
+  "notes": [
+   "Üçüncü ceket oyunu: Muhammed toplam 52 puanla üçüncü ceketi aldı",
+   "Tolga 2. turda Muhammed'le aynı puanı aldı (30) ama 1. tur farkı yetmedi",
+   "Armağan + Bahar + Muhammed ceketli; kalan 4 kişi son 2 ceket için yarışacak"
+  ],
+  "pot": [],
+  "source": "MK",
+  "summary": "23 Aralık üçüncü ceket oyunu: Muhammed toplam 52 puanla üçüncü ceketi aldı. Tolga 48,5, Ayşe 46, Enes 43,5, Tolgahan 43. Armağan, Bahar ve Muhammed ceketli; kalan 4 kişi son 2 ceket için yarışacak.",
+  "teams": null,
+  "title": "Üçüncü ceket Muhammed'in (52)",
+  "week": "20. Hafta",
+  "weekday": "Çarşamba"
+ },
  {
   "candidates": [],
   "captainRedPoint": false,
