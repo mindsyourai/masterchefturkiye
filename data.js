@@ -230,7 +230,7 @@ const SITE = {
   "6 Kasım 2026",
   "7 Kasım 2026"
  ],
- "updated": "23 Aralık 2026"
+ "updated": "24 Aralık 2026"
 };
 
 /* Yarışmacılar — wins: yalnızca kaynaklarda açıkça yazan galibiyetler.
@@ -709,6 +709,34 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": null,
+  "date": "24 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "1. tur: Ayşe 23,5, Tolgahan 22, Tolga 21, Enes 21. 2. tur: Ayşe 32,5, Tolga 31,5, Enes 27,5, Tolgahan 27. Toplam: Ayşe 56, Tolga 52,5, Tolgahan 49, Enes 48,5. Dördüncü ceketi Ayşe aldı.",
+    "name": "Ceket oyunu 4. gün",
+    "winner": "Ayşe Nur İnal"
+   }
+  ],
+  "id": "2026-12-24",
+  "immunity": null,
+  "notes": [
+   "Dördüncü ceket oyunu: Ayşe toplam 56 puanla dördüncü ceketi aldı (ceket oyunlarının en yüksek puanı)",
+   "Ayşe iki turu da kazandı: 23,5 + 32,5",
+   "Armağan + Bahar + Muhammed + Ayşe ceketli; son ceket için Tolga, Tolgahan, Enes"
+  ],
+  "pot": [],
+  "source": "MK",
+  "summary": "24 Aralık dördüncü ceket oyunu: Ayşe toplam 56 puanla dördüncü ceketi aldı. Tolga 52,5, Tolgahan 49, Enes 48,5. Son ceket için Tolga, Tolgahan ve Enes yarışacak.",
+  "teams": null,
+  "title": "Dördüncü ceket Ayşe'nin (56)",
+  "week": "20. Hafta",
+  "weekday": "Perşembe"
+ },
  {
   "candidates": [],
   "captainRedPoint": false,
