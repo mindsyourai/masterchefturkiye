@@ -230,7 +230,7 @@ const SITE = {
   "6 Kasım 2026",
   "7 Kasım 2026"
  ],
- "updated": "24 Aralık 2026"
+ "updated": "25 Aralık 2026"
 };
 
 /* Yarışmacılar — wins: yalnızca kaynaklarda açıkça yazan galibiyetler.
@@ -709,6 +709,34 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": null,
+  "date": "25 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "1. tur: Tolga 19, Tolgahan 19, Enes 18,5. 2. tur: Tolga 30, Tolgahan 29, Enes 24,5. Toplam: Tolga 49, Tolgahan 48, Enes 43. Son ceketi Tolga aldı.",
+    "name": "Ceket oyunu son gün",
+    "winner": "Tolga Çakuş"
+   }
+  ],
+  "id": "2026-12-25",
+  "immunity": null,
+  "notes": [
+   "Son ceket oyunu: Tolga toplam 49 puanla son ceketi aldı",
+   "Tolgahan 48 ile 1 puanla kaçırdı, Enes 43",
+   "Ceketliler: Armağan, Bahar, Muhammed, Ayşe, Tolga — final beşlisi belli"
+  ],
+  "pot": [],
+  "source": "MK",
+  "summary": "25 Aralık son ceket oyunu: Tolga toplam 49 puanla son ceketi aldı. Tolgahan 48, Enes 43. Final beşlisi: Armağan, Bahar, Muhammed, Ayşe ve Tolga.",
+  "teams": null,
+  "title": "Son ceket Tolga'nın (49) — final beşlisi belli",
+  "week": "20. Hafta",
+  "weekday": "Cuma"
+ },
  {
   "candidates": [],
   "captainRedPoint": false,
