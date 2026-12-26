@@ -230,7 +230,7 @@ const SITE = {
   "6 Kasım 2026",
   "7 Kasım 2026"
  ],
- "updated": "25 Aralık 2026"
+ "updated": "26 Aralık 2026"
 };
 
 /* Yarışmacılar — wins: yalnızca kaynaklarda açıkça yazan galibiyetler.
@@ -709,6 +709,34 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": null,
+  "date": "26 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Yeşil başlangıç, kırmızı ana yemek, beyaz tatlı. Muhammed 70 (24+19+27), Bahar 68,5, Armağan 63,5, Tolga 59,5, Ayşe 57,5.",
+    "name": "İlk 3 seçimi — finale giden yol",
+    "winner": "Muhammed Haliloğlu"
+   }
+  ],
+  "id": "2026-12-26",
+  "immunity": null,
+  "notes": [
+   "Muhammed toplam 70 puanla ilk 3'e ilk giren oldu",
+   "Tatlı turunda 27 puan (9 / 9,5 / 8,5) gecenin zirvesi",
+   "Bahar 68,5, Armağan 63,5, Tolga 59,5, Ayşe 57,5"
+  ],
+  "pot": [],
+  "source": "MK",
+  "summary": "26 Aralık ilk 3 seçimi: Muhammed toplam 70 puanla ilk 3'e ilk giren oldu. Bahar 68,5, Armağan 63,5, Tolga 59,5, Ayşe 57,5.",
+  "teams": null,
+  "title": "İlk 3'e ilk giren Muhammed (70)",
+  "week": "Final",
+  "weekday": "Cumartesi"
+ },
  {
   "candidates": [],
   "captainRedPoint": false,
