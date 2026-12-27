@@ -230,7 +230,7 @@ const SITE = {
   "6 Kasım 2026",
   "7 Kasım 2026"
  ],
- "updated": "26 Aralık 2026"
+ "updated": "27 Aralık 2026"
 };
 
 /* Yarışmacılar — wins: yalnızca kaynaklarda açıkça yazan galibiyetler.
@@ -709,6 +709,34 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": null,
+  "date": "27 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Armağan 68 (23+22+23), Bahar 67, Ayşe 61, Tolga 58,5.",
+    "name": "İkinci yarı finalist gecesi",
+    "winner": "Armağan Kırant"
+   }
+  ],
+  "id": "2026-12-27",
+  "immunity": null,
+  "notes": [
+   "Armağan toplam 68 puanla ikinci yarı finalist oldu",
+   "Bahar 67 ile 1 puanla kaçırdı, Ayşe 61, Tolga 58,5",
+   "Yarı finalistler: Muhammed + Armağan"
+  ],
+  "pot": [],
+  "source": "MK",
+  "summary": "27 Aralık ikinci yarı finalist gecesi: Armağan toplam 68 puanla yarı finale çıktı. Bahar 67, Ayşe 61, Tolga 58,5.",
+  "teams": null,
+  "title": "İkinci yarı finalist Armağan (68)",
+  "week": "Final",
+  "weekday": "Pazar"
+ },
  {
   "candidates": [],
   "captainRedPoint": false,
