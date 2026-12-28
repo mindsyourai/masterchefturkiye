@@ -230,7 +230,7 @@ const SITE = {
   "6 Kasım 2026",
   "7 Kasım 2026"
  ],
- "updated": "27 Aralık 2026"
+ "updated": "28 Aralık 2026"
 };
 
 /* Yarışmacılar — wins: yalnızca kaynaklarda açıkça yazan galibiyetler.
@@ -709,6 +709,34 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": null,
+  "date": "28 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Bahar 67,5 (21,5+22+24), Ayşe 64,5, Tolga 57. Şeflerin sevdiği yemekler.",
+    "name": "Üçüncü yarı finalist gecesi",
+    "winner": "Bahar Kaya"
+   }
+  ],
+  "id": "2026-12-28",
+  "immunity": null,
+  "notes": [
+   "Bahar toplam 67,5 puanla üçüncü yarı finalist oldu",
+   "Ayşe 64,5, Tolga 57 — ikisi de veda etti",
+   "Yarı finalistler: Muhammed + Armağan + Bahar"
+  ],
+  "pot": [],
+  "source": "MK",
+  "summary": "28 Aralık üçüncü yarı finalist gecesi: Bahar toplam 67,5 puanla yarı finale çıktı. Ayşe 64,5, Tolga 57.",
+  "teams": null,
+  "title": "Üçüncü yarı finalist Bahar (67,5)",
+  "week": "Final",
+  "weekday": "Pazartesi"
+ },
  {
   "candidates": [],
   "captainRedPoint": false,
