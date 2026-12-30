@@ -230,7 +230,7 @@ const SITE = {
   "6 Kasım 2026",
   "7 Kasım 2026"
  ],
- "updated": "28 Aralık 2026"
+ "updated": "29 Aralık 2026"
 };
 
 /* Yarışmacılar — wins: yalnızca kaynaklarda açıkça yazan galibiyetler.
@@ -709,6 +709,33 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": null,
+  "date": "29 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Muhammed 89 (24+16,5+24+24,5), Armağan 86,5, Bahar 83. Et restoranı menüsü.",
+    "name": "Yarı final",
+    "winner": "Muhammed Haliloğlu"
+   }
+  ],
+  "id": "2026-12-29",
+  "immunity": null,
+  "notes": [
+   "Muhammed 89 puanla ilk finalist oldu",
+   "Armağan 86,5, Bahar 83 — 30 Aralık'ta ikinci finalist için yarışacaklar"
+  ],
+  "pot": [],
+  "source": "GZT + Onedio",
+  "summary": "29 Aralık yarı final: Muhammed 89 puanla ilk finalist. Armağan 86,5, Bahar 83.",
+  "teams": null,
+  "title": "İlk finalist Muhammed (89)",
+  "week": "Final",
+  "weekday": "Salı"
+ },
  {
   "candidates": [],
   "captainRedPoint": false,
