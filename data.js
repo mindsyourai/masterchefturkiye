@@ -230,7 +230,7 @@ const SITE = {
   "6 Kasım 2026",
   "7 Kasım 2026"
  ],
- "updated": "29 Aralık 2026"
+ "updated": "30 Aralık 2026"
 };
 
 /* Yarışmacılar — wins: yalnızca kaynaklarda açıkça yazan galibiyetler.
@@ -709,6 +709,34 @@ const CONTESTANTS = [
 
 /* Bölümler — EN SON önce. source: "transkript" | "web" | "teyit" */
 const EPISODES = [
+ {
+  "candidates": [],
+  "captainRedPoint": false,
+  "captains": null,
+  "date": "30 Aralık 2026",
+  "eliminated": null,
+  "games": [
+   {
+    "detail": "Bahar 97,5, Armağan 90,5. Balık restoranı menüsü. İki kaşık: Armağan (Mehmet Şef, 3. tur) ve Bahar (3. tur).",
+    "name": "İkinci finalist gecesi",
+    "winner": "Bahar Kaya"
+   }
+  ],
+  "id": "2026-12-30",
+  "immunity": null,
+  "notes": [
+   "Bahar 97,5 puanla ikinci finalist oldu",
+   "Final: Muhammed vs Bahar",
+   "Armağan 3. turda Mehmet Şef'ten kaşık aldı; Bahar kaşık alan 3. isim"
+  ],
+  "pot": [],
+  "source": "MK",
+  "summary": "30 Aralık ikinci finalist gecesi: Bahar 97,5 puanla finale çıktı. Final Muhammed vs Bahar.",
+  "teams": null,
+  "title": "Final: Muhammed vs Bahar",
+  "week": "Final",
+  "weekday": "Çarşamba"
+ },
  {
   "candidates": [],
   "captainRedPoint": false,
